@@ -4,11 +4,11 @@
 - phase_number: `287`
 - objective: Phase286의 fail-closed 결론과 운영 기준선을 보존하면서 Phase52 BuildingHUB pagination을 수정·완전 재수집하고, 독립 outcome·공식 공간귀속·historical vintage를 outcome-blind하게 복구해 단일 route를 사전등록·평가하거나 증거부족을 확정한다.
 - bounded_end_states: `validated_and_adoptable`, `validated_limited_candidate`, `validated_rejected`, `blocked_by_missing_outcome`, `blocked_by_missing_spatial_attribution`, `blocked_by_missing_historical_vintage`, `blocked_by_api_or_source_failure`, `data_quality_fix_only`
-- current_checkpoint: `최종 handoff·scoped Git`
-- progress_pct: `96%`
+- current_checkpoint: `완료`
+- progress_pct: `100%`
 - current_git_branch: `codex/pohang-phase287-evidence-recovery`
-- current_head: `724fe37ac4369781d4fd6511bb9a658e200a9931`
-- active_agents: `experiment_director`
+- current_head: `cd47e6f47335f0ade72a4be55a0191cd35121b84` (`pushed_evidence_head`; 본 상태마감 문서는 후속 close commit)
+- active_agents: `none`
 - last_sol_decision: `no-performance-route; DQ-BH52-COMPLETE-REINGESTION approved as data_quality_repair_only`
 - last_red_team_status: `Phase287 blocked_by_missing_evidence; BuildingHUB pagination fix approve_with_limits; performance/final cube not approved`
 
@@ -39,6 +39,7 @@
 - 재현성·회계·Git 감사는 pagination test 15개, 전체 pytest 188개, 모든 verifier, Phase283 회계 27/27, poster, protected 26개와 staged 11개 불변을 확인해 PASS했다. Phase287 성능은 별도로 NOT_ESTIMABLE이다.
 - red-team 지적을 반영해 BuildingHUB verifier가 raw JSON에서 universe set, response metadata, schema, PK, query-item 행정코드, cross-partition overlap과 `totArea` 유효성을 직접 재계산하도록 보강했다. 73,008행/PK, overlap 0, area positive 64,950·zero 8,058·missing 0으로 PASS했다.
 - `reports/pohang_next_experiment_handoff_phase287.md`에 MDIS/RDC schema-only 문의를 다음 단일 아이디어로 고정하고 재개 hard gate와 실행 프롬프트를 작성했다.
+- Phase287를 5개 scoped commit으로 분리해 `origin/codex/pohang-phase287-evidence-recovery`에 push했고, 각 commit 뒤 기존 전국 staged 11개가 정확히 보존됨을 확인했다.
 
 ## open_blockers
 
@@ -61,7 +62,7 @@
 
 ## next_single_action
 
-최종 전체 검증을 재실행한 뒤 Phase287 파일만 scoped commit·push하고 Done Contract를 요구사항별로 감사한다.
+Goal 내부 필수작업은 완료했다. 다음 외부 단일 행동은 사용자 또는 담당자가 `DRAFT_NOT_SENT` MDIS/RDC schema-only 문의를 승인·발송하는 것이다. 서면 H1 PASS 전에는 성능 실험을 재개하지 않는다.
 
 ## progress_log
 
@@ -76,4 +77,4 @@
 | outcome-blind preregistration | 75% | 완료 | skeleton NOT_LOCKED, H1 FAIL 시 numeric 금지 계약 |
 | 선택 경로 평가 또는 fail-closed | 88% | 완료 | holdout 0·prediction 0·numeric metric 0, verifier PASS |
 | red-team·회계·재현성 | 96% | 완료 | red-team 기록, 재현성·회계·Git PASS, 성능 NOT_ESTIMABLE |
-| 최종 handoff·Git | 100% | 대기 | 최종 단계 |
+| 최종 handoff·Git | 100% | 완료 | scoped commits 및 원격 branch push, 기존 staged 11 보존 |

@@ -3,8 +3,8 @@
 갱신일: 2026-08-11  
 현재 브랜치: `codex/pohang-phase287-evidence-recovery`  
 기준 HEAD: `724fe37ac4369781d4fd6511bb9a658e200a9931`  
-현재 Checkpoint: `최종 handoff·scoped Git`  
-현재 진척률: `96%`  
+현재 Checkpoint: `완료`
+현재 진척률: `100%`
 현재 판정: **데이터 품질 복구 완료 / 예측성능은 독립 정답 부재로 평가 불가**  
 최종 bounded end state: `data_quality_fix_only`  
 성능 판정: `NOT_ESTIMABLE / blocked_by_missing_outcome`  
@@ -97,7 +97,7 @@ Phase286은 성능 개선 실험의 성공이 아니라, F41과 F37을 현재 �
 | outcome-blind 사전등록 | 75% | 완료 | skeleton NOT_LOCKED, H1 FAIL 시 수치평가 금지 |
 | 선택 경로 평가 또는 fail-closed | 88% | 완료 | holdout 0·prediction 0·numeric metric 0, verifier PASS |
 | red-team·회계·재현성 감사 | 96% | 완료 | 재현성·회계·Git PASS, red-team `blocked_by_missing_evidence` |
-| 최종 handoff·scoped Git | 100% | 대기 | 모든 검증 이후 |
+| 최종 handoff·scoped Git | 100% | 완료 | 5개 scoped commit 및 원격 branch push, 기존 staged 11 보존 |
 
 ### 독립 전문가 검토 현황
 
@@ -233,12 +233,13 @@ Phase286은 성능 개선 실험의 성공이 아니라, F41과 F37을 현재 �
 
 ## 10. 남은 작업과 다음 실험 재개조건
 
-### 현재 Phase287 마감 작업
+### 현재 Phase287 마감 상태
 
-1. 최종 fail-closed runner/verifier와 전체 회귀검증 재실행
-2. 다음 실험 handoff와 상태 문서 최종 hash 고정
-3. Phase287 path만 scoped commit하고 기존 staged 11개 보존
-4. `codex/pohang-phase287-evidence-recovery` 브랜치 push
+- 최종 fail-closed runner/verifier와 전체 회귀검증 재실행 완료
+- 다음 실험 handoff와 재개 프롬프트 작성 완료
+- Phase287 path만 scoped commit하고 기존 staged 11개 보존 완료
+- `codex/pohang-phase287-evidence-recovery` 브랜치 push 완료
+- Goal 내부 잔여 작업 없음
 
 ### 다음 성능 실험을 열기 위한 P0 조건
 
@@ -298,6 +299,6 @@ Phase287은 다음 중 하나로만 종료한다.
 
 현재 모델의 예측 성능이 개선됐다고 말할 수 없다. Phase287의 확정 성과는 기존 건축자료가 31.881%만 수집된 원인을 고치고 73,008행을 회수했으며, 그 복구 결과를 독립 성능처럼 해석하지 않도록 격리한 것이다. F41·F37·대체업종에는 동일한 공식자료·공간귀속·시점·독립 actual gate를 적용했고, H1 독립 outcome PASS가 0개이므로 모든 성능 route를 무점수로 닫았다.
 
-현재 Phase287의 남은 일은 **전체 최종 재검증 → scoped commit/push → 완료 감사**다.
+Phase287의 내부 작업은 완료됐다. 다음 단계는 `DRAFT_NOT_SENT`인 MDIS/RDC schema-only 문의를 사용자 또는 담당자가 승인·발송하는 외부 절차다.
 
 다음 성능 개선 실험은 MDIS/RDC의 서면 회신으로 H1이 PASS하고, 실제 값 비열람 상태에서 사전등록이 hash-lock된 뒤에만 재개한다.
