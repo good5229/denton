@@ -33,3 +33,11 @@
 - Claim contract: actual inquiry and accuracy evaluation are prohibited; the prior Phase287 request is preserved but classified `archived_not_actionable_due_to_permanent_unavailability` through a Phase288 sidecar contract.
 - Guardrails: preserve the pre-existing staged 11, Phase279, final cube, Phase287 raw/provenance, and all protected hashes; use one Sol-approved Route A/B/C only.
 - Status source: `reports/pohang_phase288_goal_status.md`.
+
+## 2026-08-11 — Pohang Phase289 upper-actual analog validation
+
+- Objective: improve the EMD × KSIC subclass × month estimation operators where possible, targeting an average error within 5% only on official upper-resolution actual tasks and never fabricating fine-resolution actual.
+- Branch: `codex/pohang-phase289-upper-actual-analog-validation` from Phase288 closure `89e42f376c400ae3fe586978beef1f0f71d8411f`.
+- Issue/backlog: none supplied; this entry is the minimum record required by `AGENTS.md`. The repository has no `docs/index.md`.
+- Guardrails: freeze candidates, folds, metrics, cutoffs and stop rules before outer actual evaluation; preserve Phase279, final cube, protected 26 paths and the pre-existing nationwide staged 11.
+- Status source: `reports/pohang_phase289_goal_status.md`.
