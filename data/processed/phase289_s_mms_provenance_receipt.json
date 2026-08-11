@@ -1,0 +1,192 @@
+{
+  "schema_version": "phase289_s_mms_provenance_receipt_v1",
+  "batch_id": "E1_S_MMS_SURVEY_VA_METADATA_PROVENANCE_SEAL",
+  "created_at_utc": "2026-08-11T13:16:26Z",
+  "custodian_role": "F_data_provenance_vintage_guard",
+  "source": {
+    "institution": "KOSIS",
+    "org_id": "101",
+    "table_id": "DT_1FS1001_S",
+    "reference_archives": [
+      "2020",
+      "2021",
+      "2022"
+    ]
+  },
+  "scope_contract": {
+    "raw_only": true,
+    "collection_mode": "provider_byte_stream_without_value_or_schema_parser",
+    "archive_decompression_performed": false,
+    "tabular_read_performed": false,
+    "target_value_output_rows": 0,
+    "normalized_target_artifacts_created": 0,
+    "out_of_scope_source_pivoted": false
+  },
+  "value_access_summary": {
+    "target_value_read_attempts": 0,
+    "target_value_read_success": 0,
+    "value_parser_runs": 0,
+    "schema_parser_runs_on_provider_archives": 0,
+    "archive_list_or_decompression_runs": 0
+  },
+  "listing_request": {
+    "method": "GET",
+    "request_url": "https://kosis.kr/statisticsList/mass/mass_list.jsp?org_id=101&process=statHtml&tbl_id=DT_1FS1001_S&vw_cd=MT_ZTITLE",
+    "final_url": "https://kosis.kr/statisticsList/mass/mass_list.jsp?org_id=101&process=statHtml&tbl_id=DT_1FS1001_S&vw_cd=MT_ZTITLE",
+    "retrieved_at_utc": "2026-08-11T13:15:14Z",
+    "http_status": 200,
+    "redirect_chain": [],
+    "response_headers": {
+      "date": "Tue, 11 Aug 2026 13:15:14 GMT",
+      "server": "Apache",
+      "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
+      "cache_control": "no-cache",
+      "content_length": "11836",
+      "content_type": "text/html;charset=utf-8"
+    },
+    "cookie_headers_redacted": true
+  },
+  "download_endpoint": {
+    "method": "POST",
+    "request_url": "https://kosis.kr/file_mass/file_down.jsp",
+    "form_contract": {
+      "org_id": "101",
+      "tbl_id": "DT_1FS1001_S",
+      "file_type": "ONE",
+      "vw_cd": "MT_ZTITLE",
+      "page": "kosis"
+    },
+    "session_or_sequence_tokens_stored": false
+  },
+  "closed_raw_inventory": {
+    "root": "data/raw/phase289_upper_actual/S_KOSIS_MMS_KSIC10_2020_2022/provider_original",
+    "expected_reference_years": [
+      2020,
+      2021,
+      2022
+    ],
+    "expected_file_count": 3,
+    "observed_file_count": 3,
+    "missing_file_count": 0,
+    "unexpected_file_count": 0,
+    "inventory_closed": true,
+    "filename_source": "HTTP_Content-Disposition"
+  },
+  "files": [
+    {
+      "reference_year": 2020,
+      "provider_listing_filename": "101_DT_1FS1001_S_Y_2020",
+      "provider_file_number": "8012",
+      "provider_listing_size_label": "168K",
+      "provider_generation_date": "2023-02-01",
+      "request_url": "https://kosis.kr/file_mass/file_down.jsp",
+      "final_url": "https://kosis.kr/file_mass/file_down.jsp",
+      "retrieved_at_utc": "2026-08-11T13:15:44Z",
+      "http_status": 200,
+      "redirect_chain": [],
+      "response_headers": {
+        "date": "Tue, 11 Aug 2026 13:15:44 GMT",
+        "server": "Apache",
+        "content_disposition": "attachment;filename=101_DT_1FS1001_S_Y_2020.zip;",
+        "transfer_encoding": "chunked",
+        "content_type": "application/octet-stream; charset=UTF-8",
+        "content_length": null,
+        "etag": null,
+        "last_modified": null
+      },
+      "provider_filename": "101_DT_1FS1001_S_Y_2020.zip",
+      "local_path": "data/raw/phase289_upper_actual/S_KOSIS_MMS_KSIC10_2020_2022/provider_original/101_DT_1FS1001_S_Y_2020.zip",
+      "byte_size": 172927,
+      "sha256": "b99e815c968c589ad380a30018d4ed9c47e0481886e2759b64e0fbe4c7022c23",
+      "content_inspected": false,
+      "archive_decompressed": false,
+      "target_value_read_success": 0
+    },
+    {
+      "reference_year": 2021,
+      "provider_listing_filename": "101_DT_1FS1001_S_Y_2021",
+      "provider_file_number": "8013",
+      "provider_listing_size_label": "170K",
+      "provider_generation_date": "2023-02-01",
+      "request_url": "https://kosis.kr/file_mass/file_down.jsp",
+      "final_url": "https://kosis.kr/file_mass/file_down.jsp",
+      "retrieved_at_utc": "2026-08-11T13:15:44Z",
+      "http_status": 200,
+      "redirect_chain": [],
+      "response_headers": {
+        "date": "Tue, 11 Aug 2026 13:15:44 GMT",
+        "server": "Apache",
+        "content_disposition": "attachment;filename=101_DT_1FS1001_S_Y_2021.zip;",
+        "transfer_encoding": "chunked",
+        "content_type": "application/octet-stream; charset=UTF-8",
+        "content_length": null,
+        "etag": null,
+        "last_modified": null
+      },
+      "provider_filename": "101_DT_1FS1001_S_Y_2021.zip",
+      "local_path": "data/raw/phase289_upper_actual/S_KOSIS_MMS_KSIC10_2020_2022/provider_original/101_DT_1FS1001_S_Y_2021.zip",
+      "byte_size": 174621,
+      "sha256": "e9a19805f58b8b339ded2d8cef1025295911a8c97964e9e1a630820ec6cb73a2",
+      "content_inspected": false,
+      "archive_decompressed": false,
+      "target_value_read_success": 0
+    },
+    {
+      "reference_year": 2022,
+      "provider_listing_filename": "101_DT_1FS1001_S_Y_2022",
+      "provider_file_number": "8409",
+      "provider_listing_size_label": "180K",
+      "provider_generation_date": "2024-01-31",
+      "request_url": "https://kosis.kr/file_mass/file_down.jsp",
+      "final_url": "https://kosis.kr/file_mass/file_down.jsp",
+      "retrieved_at_utc": "2026-08-11T13:15:32Z",
+      "http_status": 200,
+      "redirect_chain": [],
+      "response_headers": {
+        "date": "Tue, 11 Aug 2026 13:15:32 GMT",
+        "server": "Apache",
+        "content_disposition": "attachment;filename=101_DT_1FS1001_S_Y_2022.zip;",
+        "transfer_encoding": "chunked",
+        "content_type": "application/octet-stream; charset=UTF-8",
+        "content_length": null,
+        "etag": null,
+        "last_modified": null
+      },
+      "provider_filename": "101_DT_1FS1001_S_Y_2022.zip",
+      "local_path": "data/raw/phase289_upper_actual/S_KOSIS_MMS_KSIC10_2020_2022/provider_original/101_DT_1FS1001_S_Y_2022.zip",
+      "byte_size": 175126,
+      "sha256": "b7a2ef8b536b53df9a2ae3a51671bac15ea10ac5cca8b8f333ea3561372c542b",
+      "content_inspected": false,
+      "archive_decompressed": false,
+      "target_value_read_success": 0
+    }
+  ],
+  "hash_contract": {
+    "algorithm": "SHA-256",
+    "hash_scope": "exact_provider_response_body_bytes_after_HTTP_transfer_decoding",
+    "provider_archives_rehashed_after_final_placement": true,
+    "all_rehashes_match": true
+  },
+  "release_revision_assessment": {
+    "provider_generation_dates_captured": true,
+    "generation_date_is_first_release": "UNPROVEN",
+    "first_release_status": "UNPROVEN",
+    "revision_date_status": "UNKNOWN",
+    "historical_as_of_status": "PARTIAL_ARCHIVED_YEAR_FILES_NOT_FIRST_RELEASE_PROVEN",
+    "notes": "Listing generation dates are preserved as provider metadata and are not promoted to first-release or revision dates."
+  },
+  "protection_validation": {
+    "phase288_route_c_verifier": "PASS",
+    "protected_path_count": 26,
+    "staged_11_unchanged": true,
+    "final_cube_modified": false
+  },
+  "errors": [],
+  "fail_closed_status": {
+    "raw_provenance_collection": "PASS",
+    "sol_reconsideration_eligibility": "NOT_DECIDED_BY_CUSTODIAN",
+    "outer_value_unseal_authorized": false,
+    "model_training_authorized": false,
+    "stop_no_pivot_observed": true
+  }
+}
