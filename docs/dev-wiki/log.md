@@ -41,3 +41,11 @@
 - Issue/backlog: none supplied; this entry is the minimum record required by `AGENTS.md`. The repository has no `docs/index.md`.
 - Guardrails: freeze candidates, folds, metrics, cutoffs and stop rules before outer actual evaluation; preserve Phase279, final cube, protected 26 paths and the pre-existing nationwide staged 11.
 - Status source: `reports/pohang_phase289_goal_status.md`.
+
+## 2026-08-12 — Pohang Phase290 retrospective operator benchmark
+
+- Objective: reclassify prior-exposed/latest-revised upper actual as development-only evidence and benchmark spatial, industry, and temporal allocation operators with nested blocked validation and cross-panel transfer tests.
+- Branch: `codex/pohang-phase290-retrospective-operator-benchmark` from Phase289 closure `a5bd70f940b7585db24d31979ff721ddf674d1f0`.
+- Issue/backlog: none supplied; this entry is the minimum record required by `AGENTS.md`. The repository still has no `docs/index.md`.
+- Guardrails: no clean-confirmation or fine-accuracy claim, no pseudo-actual, no final-cube change, no outcome-driven candidate expansion, and preserve the pre-existing nationwide staged 11.
+- Status source: `reports/pohang_phase290_goal_status.md`.
