@@ -23,3 +23,13 @@
 - Safety result: no candidate, target opening, numeric metric, route pivot, Phase279 replacement, or final-cube wiring occurred. Final red-team is `blocked_by_missing_evidence`; the current retrieval fix alone is approved with limits.
 - Verification: pagination tests, raw semantic BuildingHUB verifier, fail-closed validation verifier, existing performance/submission verifiers, Phase283 accounting 27/27, poster verifier, full pytest, Git diff checks, protected 26 paths, and pre-existing staged 11 preservation passed.
 - Restart contract: `reports/pohang_next_experiment_handoff_phase287.md`; the next single idea is a value-blind MDIS/RDC schema/access request, currently `DRAFT_NOT_SENT`.
+
+## 2026-08-11 — Pohang Phase288 no-actual proxy evidence
+
+- Objective: accept permanent unavailability of general-gu × KSIC-division × annual sales actual and evaluate only F41/F37 construct, spatial attribution, cross-proxy coherence, controls, sensitivity, and uncertainty metadata.
+- Branch: `codex/pohang-phase288-no-actual-proxy-evidence`.
+- Issue/backlog: none supplied; this entry is the minimum record required by the repository `AGENTS.md`.
+- Documentation index: repository `docs/index.md` is absent; the Phase288 Goal attachment and Phase287 committed evidence are authoritative.
+- Claim contract: actual inquiry and accuracy evaluation are prohibited; the prior Phase287 request is preserved but classified `archived_not_actionable_due_to_permanent_unavailability` through a Phase288 sidecar contract.
+- Guardrails: preserve the pre-existing staged 11, Phase279, final cube, Phase287 raw/provenance, and all protected hashes; use one Sol-approved Route A/B/C only.
+- Status source: `reports/pohang_phase288_goal_status.md`.
