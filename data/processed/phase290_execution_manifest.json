@@ -1,0 +1,1258 @@
+{
+  "actual_parser_runs": 1,
+  "archive_decompression_runs": 0,
+  "axis_numeric_status": {
+    "industry": "NOT_ESTIMABLE_SCHEMA",
+    "spatial": "NOT_ESTIMABLE_SCHEMA",
+    "temporal": "EXECUTED_LIMITED_LATEST_REVISED_WITHIN_FAMILY"
+  },
+  "baseline_lock_receipt": {
+    "current_content_may_change": true,
+    "path": "reports/pohang_phase290_goal_status.md",
+    "role": "LOCK_TIME_STATUS_SNAPSHOT_HASH_ONLY",
+    "sha256": "668ac0735257ed4ccaa5f96dfde78836f6d0c663afb12cf91853ea63b2c52b46"
+  },
+  "branch": "codex/pohang-phase290-retrospective-operator-benchmark",
+  "clean_confirmation_created": false,
+  "code_hashes": {
+    "scripts/run_phase290_cross_panel_transfer.py": "06b4d935a82cdacaf675cdc955b046df73bb4992bf662ab092260426b6bfa8f2",
+    "scripts/run_phase290_industry_benchmark.py": "e8456c8be76d7f009f743c08bffda6bfed591db03417146a9fdfc4404fdcf568",
+    "scripts/run_phase290_pohang_retrospective_multiresolution_operator_benchmark.py": "9982b80399dd8892993eda3fad172ce9c284c34efb45c18ce7d552a2c768c859",
+    "scripts/run_phase290_spatial_benchmark.py": "dc0fd8f082799346cfe597fade87987c596148be129859d4488764533fb0708f",
+    "scripts/run_phase290_temporal_benchmark.py": "5f73fad89e9f832e8591ccbaba1a0016663bcbd0377d8e989ae9d5f2fe97852e",
+    "scripts/verify_phase290_pohang_retrospective_multiresolution_operator_benchmark.py": "4d987b6bf5f2992b62f031ca63977ebddca5bbbe66a5c720e42902a9d3893546",
+    "tests/test_phase290_pohang_retrospective_multiresolution_operator_benchmark.py": "8272c6223bbace0f30d51e33d3273a243e786762b41559d0ec731d691ce9790c"
+  },
+  "environment": {
+    "csv_encoding": "utf-8",
+    "numpy": "2.2.6",
+    "platform": "macOS-14.5-arm64-arm-64bit",
+    "python": "3.10.2"
+  },
+  "final_cube_modified": false,
+  "five_percent_claim_created": false,
+  "forbidden_numeric_artifact_absence": {
+    "data/processed/phase290_metrics.csv": true,
+    "data/processed/phase290_model_results.json": true,
+    "data/processed/phase290_outer_predictions.csv": true,
+    "data/processed/phase290_shadow_cube.parquet": true,
+    "data/processed/phase290_transfer_results.csv": true
+  },
+  "generated_at_utc": "2026-08-11T16:45:36.160407+00:00",
+  "git_head": "a5bd70f940b7585db24d31979ff721ddf674d1f0",
+  "gitignored_data_paths": {
+    "data/processed/phase290_axis_metrics.csv": true,
+    "data/processed/phase290_candidate_grades.csv": true,
+    "data/processed/phase290_candidate_implementation_receipt.csv": true,
+    "data/processed/phase290_cross_panel_transfer.csv": true,
+    "data/processed/phase290_dependency_status.csv": true,
+    "data/processed/phase290_execution_manifest.json": true,
+    "data/processed/phase290_industry_predictions.csv": true,
+    "data/processed/phase290_joint_metrics.csv": true,
+    "data/processed/phase290_negative_controls.csv": true,
+    "data/processed/phase290_preregistration_amendment_log.jsonl": true,
+    "data/processed/phase290_schema_expansion_industry.csv": true,
+    "data/processed/phase290_schema_expansion_spatial.csv": true,
+    "data/processed/phase290_schema_expansion_temporal.csv": true,
+    "data/processed/phase290_schema_key_manifest.csv": true,
+    "data/processed/phase290_spatial_predictions.csv": true,
+    "data/processed/phase290_temporal_predictions.csv": true
+  },
+  "integration": {
+    "owner": "scripts/run_phase290_pohang_retrospective_multiresolution_operator_benchmark.py",
+    "wrapper_mode": "FAIL_CLOSED_STATUS_ONLY_NO_OFFICIAL_OPERATOR_EXECUTION",
+    "wrappers": {
+      "industry": "scripts/run_phase290_industry_benchmark.py",
+      "spatial": "scripts/run_phase290_spatial_benchmark.py",
+      "temporal": "scripts/run_phase290_temporal_benchmark.py",
+      "transfer": "scripts/run_phase290_cross_panel_transfer.py"
+    }
+  },
+  "joint_numeric_authorized": false,
+  "legacy16_rows_used": 0,
+  "lock_id": "PHASE290_SOL_LOCK_1",
+  "lock_status": "GO_FOR_CONTRACT_SCHEMA_IMPLEMENTATION_AND_SYNTHETIC_TESTS_ONLY",
+  "loop1_temporal_receipt": {
+    "aliases": {},
+    "authorized_route": "T_GRDP_CROSSREGION_EXPOST_LV",
+    "best_candidate_by_reconciled_wmape": "T0",
+    "best_decision": "RETAIN_BASELINE",
+    "best_grade": "BASELINE",
+    "candidate_allowlist": [
+      "T0",
+      "T1",
+      "T2",
+      "T3",
+      "T4"
+    ],
+    "candidate_grid_fold_changed": false,
+    "control_gate": true,
+    "fit_attempt_count": 95249,
+    "loop2": true,
+    "loop2_bugfixes": [
+      "outer_train_size_bins_and_near_small_nonworse_gate",
+      "seven_outer_year_primary_bootstrap",
+      "mechanical_negative_control_veto",
+      "baseline_grade_not_applicable",
+      "fit_attempt_and_spec_evaluation_naming",
+      "post_review_artifact_role_separation"
+    ],
+    "metric_rows": 40,
+    "operator_block_evaluation_count": 8330,
+    "outer_folds": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "parsed_value_rows": 10472,
+    "prediction_hashes": {
+      "T0": {
+        "raw": "f27bcb94ebe9dcc08f806306316f458f76d441158ad108d670c291c3e9f69526",
+        "reconciled": "f27bcb94ebe9dcc08f806306316f458f76d441158ad108d670c291c3e9f69526"
+      },
+      "T1": {
+        "raw": "e88fda8137ad6e1944805c0c6bfe3e550b428226c59c42f46a2ce3749a5e541b",
+        "reconciled": "7e7656ed513fda76828e56d56cd336e3e0ec550a6d28088e3935296c4b98893c"
+      },
+      "T2": {
+        "raw": "577895c2d9e894744aee2c22d9e9bd519afdf9985022c0331a5369503e60ade0",
+        "reconciled": "a5bb143cd1f03aa96a79cfb39dc4db03961999ec952228e157fdd24cfd9a851d"
+      },
+      "T3": {
+        "raw": "4ed5654327e68e54eeea5b47f6a77d4396234effb92e3c29c747b3c5bb9d3e72",
+        "reconciled": "c9499ec50451e083bf2ef6a478fe07bf78800f49499705aaba63606288183cef"
+      },
+      "T4": {
+        "raw": "d6234d7f6936078bfaf55d51e5d7b5628116df6775e84d73be656871e54d5464",
+        "reconciled": "d6234d7f6936078bfaf55d51e5d7b5628116df6775e84d73be656871e54d5464"
+      }
+    },
+    "prediction_rows": 33320,
+    "processed_target_sha256": "2c1bc950186ba8451cf2cd460d0f9865784ed536e5a49315e80484fbde822a0e",
+    "size_bin_outer_train_thresholds": {
+      "2019": {
+        "q10": 280.52770000000004,
+        "q25": 494.802,
+        "q75": 1771.5205
+      },
+      "2020": {
+        "q10": 283.6406,
+        "q25": 498.44,
+        "q75": 1789.8595
+      },
+      "2021": {
+        "q10": 282.1236,
+        "q25": 499.33875,
+        "q75": 1796.11675
+      },
+      "2022": {
+        "q10": 283.074,
+        "q25": 503.83325,
+        "q75": 1813.356
+      },
+      "2023": {
+        "q10": 285.7165,
+        "q25": 508.67775,
+        "q75": 1829.768
+      },
+      "2024": {
+        "q10": 289.1876,
+        "q25": 512.62275,
+        "q75": 1844.47175
+      },
+      "2025": {
+        "q10": 292.4502,
+        "q25": 516.258,
+        "q75": 1865.011
+      }
+    },
+    "spec_evaluation_count": 700,
+    "target_parser_runs": 1,
+    "tuning": {
+      "T2": {
+        "2019": 0.9,
+        "2020": 0.9,
+        "2021": 0.9,
+        "2022": 0.9,
+        "2023": 0.9,
+        "2024": 0.9,
+        "2025": 0.9
+      },
+      "T4": {
+        "2019": 1.0,
+        "2020": 1.0,
+        "2021": 1.0,
+        "2022": 1000.0,
+        "2023": 1000.0,
+        "2024": 1.0,
+        "2025": 1.0
+      }
+    }
+  },
+  "metric_rows": 40,
+  "mutable_status_artifact_receipts": [
+    {
+      "path": "reports/pohang_phase290_goal_status.md",
+      "policy": "OBSERVED_CURRENT_AT_EXECUTION_NOT_PREREG_AUTHORITY",
+      "sha256": "79a9a71a6acdd46cc1d8f62aa39b31407ef80c76dcb009453cf80e1ca97bd7eb"
+    }
+  ],
+  "numeric_authorized": false,
+  "numeric_status": "ROUTE_LEVEL_LIMITED_NUMERIC_EXECUTED",
+  "official_fit_attempt_count": 95249,
+  "outer_result_rows": 33320,
+  "output_hashes": {
+    "data/processed/phase290_axis_metrics.csv": "8b574ab9d7f28c4bd0c453117e9d682b864d453b3ee287f843ecbd94f330dcda",
+    "data/processed/phase290_candidate_grades.csv": "6c9e8a4c5826ca03e37747130cc2dac2bda88b185aa79e6f0b03892c2a2c49e8",
+    "data/processed/phase290_candidate_implementation_receipt.csv": "6dbf6cdbfe0c670be270db0f42315e3db8b1d3855ac5ae16b1e8d2cd59640ba4",
+    "data/processed/phase290_cross_panel_transfer.csv": "810b88aee843df9826c5552771e40e7991ca4e9509f8d75efff05f4e69742b58",
+    "data/processed/phase290_dependency_status.csv": "33433d42c5d1059562aba097d5e34d584b6a9c47ed5ee68fd626efec026a76fe",
+    "data/processed/phase290_industry_predictions.csv": "02dcd6547e7393b72acc225607150904d6c0369de9aef827f6142af65329cad6",
+    "data/processed/phase290_joint_metrics.csv": "a85861ce391c81e3a131bcd5d9880e4a66737bb91c9230591d90b64bee1b07e4",
+    "data/processed/phase290_negative_controls.csv": "485444b64ce1ebb0e1ca7aec6ae32acd683f2c2b5276893ad2397bd7d641f5b6",
+    "data/processed/phase290_schema_expansion_industry.csv": "9276efb6d6e3eddee7a48fcd538287d953c0c567fba5f4ec9bf7dbadf3a50b84",
+    "data/processed/phase290_schema_expansion_spatial.csv": "afd8d0738380851c6c7e57dfe868638f1bf2c1c45a871fb107e1c827a1266d6e",
+    "data/processed/phase290_schema_expansion_temporal.csv": "8dd0c87eb12c49ed3a1eb1b59b7a9cfd105b7d466701441256ab114fc987e4e4",
+    "data/processed/phase290_schema_key_manifest.csv": "f58f2eee9ec41e5eaf9385327dbbc19417fb16a671ba773ab7e0b0c924c42957",
+    "data/processed/phase290_spatial_predictions.csv": "02dcd6547e7393b72acc225607150904d6c0369de9aef827f6142af65329cad6",
+    "data/processed/phase290_temporal_predictions.csv": "4c2ac6c55a4eb5f5293b8921f303f581e52ef2a46e5a4920d60c321de12eb63b",
+    "reports/pohang_phase290_cross_panel_transfer.md": "2d67b9a4d40702a9b1712fad0229c285702aa667bbf006179d4353a3cf4a7a50",
+    "reports/pohang_phase290_industry_operator_benchmark.md": "ec80117e144e9c3490edb15d95bce20df13fe69487200fd5eb7e6f6492c71f2b",
+    "reports/pohang_phase290_joint_operator_benchmark.md": "edd3aaee9ccae222f7ceafc32ad1e8570929fdaaee7b3967396a1b07292ffe98",
+    "reports/pohang_phase290_negative_controls.md": "e5c6951a3098d3b33d67821fe05cc45a79c20e45d63a2d93135938670849d893",
+    "reports/pohang_phase290_schema_expansion_audit.md": "a8357c8e0b7e5db03ec5433c6e029ceffaf970773183db16966bce1c57ffb456",
+    "reports/pohang_phase290_schema_key_closure.md": "47d1db4e9fef491e5c430bb6167b38497487572587847ffdf80adf3ff8c86704",
+    "reports/pohang_phase290_spatial_operator_benchmark.md": "b2f94e724722550ceb5a36de2e89739a5db74915623182ff973df4d67cd1e523",
+    "reports/pohang_phase290_temporal_operator_benchmark.md": "7a3faa8f4401171a7a00feb0f048ef242ea0256401676cdc03a3d4847ae0a802"
+  },
+  "output_row_counts": {
+    "data/processed/phase290_axis_metrics.csv": 40,
+    "data/processed/phase290_candidate_grades.csv": 5,
+    "data/processed/phase290_candidate_implementation_receipt.csv": 22,
+    "data/processed/phase290_cross_panel_transfer.csv": 0,
+    "data/processed/phase290_dependency_status.csv": 7,
+    "data/processed/phase290_industry_predictions.csv": 0,
+    "data/processed/phase290_joint_metrics.csv": 0,
+    "data/processed/phase290_negative_controls.csv": 9,
+    "data/processed/phase290_schema_expansion_industry.csv": 30,
+    "data/processed/phase290_schema_expansion_spatial.csv": 75,
+    "data/processed/phase290_schema_expansion_temporal.csv": 45,
+    "data/processed/phase290_schema_key_manifest.csv": 1448,
+    "data/processed/phase290_spatial_predictions.csv": 0,
+    "data/processed/phase290_temporal_predictions.csv": 33320,
+    "reports/pohang_phase290_cross_panel_transfer.md": 0,
+    "reports/pohang_phase290_industry_operator_benchmark.md": 0,
+    "reports/pohang_phase290_joint_operator_benchmark.md": 0,
+    "reports/pohang_phase290_negative_controls.md": 0,
+    "reports/pohang_phase290_schema_expansion_audit.md": 0,
+    "reports/pohang_phase290_schema_key_closure.md": 0,
+    "reports/pohang_phase290_spatial_operator_benchmark.md": 0,
+    "reports/pohang_phase290_temporal_operator_benchmark.md": 0
+  },
+  "panel_schema_receipts": {
+    "I_MMS_NATIONAL_2020_2024": {
+      "axis": "industry",
+      "numeric_gate": "BLOCKED_SOL_LOCK_1",
+      "physical_family": "PF_KOSIS_MMS_SUCCESSOR",
+      "schema_blocked": true,
+      "source_hash_status": "VERIFIED_RAW_PROVIDER_RECURSIVE_AND_DERIVATIVE_LINEAGE"
+    },
+    "I_MMS_POHANG_2020_2024": {
+      "axis": "industry",
+      "numeric_gate": "BLOCKED_SOL_LOCK_1",
+      "physical_family": "PF_KOSIS_MMS_SUCCESSOR",
+      "schema_blocked": true,
+      "source_hash_status": "VERIFIED_RAW_PROVIDER_RECURSIVE_AND_DERIVATIVE_LINEAGE"
+    },
+    "S_EMD_BUSINESS_2023": {
+      "axis": "spatial",
+      "numeric_gate": "BLOCKED_SOL_LOCK_1",
+      "physical_family": "PF_POHANG_BUSINESS_SURVEY",
+      "schema_blocked": true,
+      "source_hash_status": "VERIFIED_FILE_HASH"
+    },
+    "S_GRVA_REAL_2019_2023": {
+      "axis": "spatial",
+      "numeric_gate": "BLOCKED_SOL_LOCK_1",
+      "physical_family": "PF_KOSIS_SIGUNGU_GRVA",
+      "schema_blocked": true,
+      "source_hash_status": "VERIFIED_FILE_HASH"
+    },
+    "S_GU_SALES_2024": {
+      "axis": "spatial",
+      "numeric_gate": "BLOCKED_SOL_LOCK_1",
+      "physical_family": "PF_POHANG_BUSINESS_SURVEY",
+      "schema_blocked": true,
+      "source_hash_status": "VERIFIED_FILE_HASH"
+    },
+    "S_MMS_EXACT_2020_2022": {
+      "axis": "spatial",
+      "numeric_gate": "BLOCKED_SOL_LOCK_1",
+      "physical_family": "PF_KOSIS_MMS_EXACT_ARCHIVE",
+      "schema_blocked": true,
+      "source_hash_status": "VERIFIED_PROVIDER_DIRECTORY_HASH_NO_ARCHIVE_OPEN"
+    },
+    "S_MMS_SUCCESSOR_2020_2024": {
+      "axis": "spatial",
+      "numeric_gate": "BLOCKED_SOL_LOCK_1",
+      "physical_family": "PF_KOSIS_MMS_SUCCESSOR",
+      "schema_blocked": true,
+      "source_hash_status": "VERIFIED_RAW_PROVIDER_RECURSIVE_AND_DERIVATIVE_LINEAGE"
+    },
+    "T_PHASE20_PROXY": {
+      "axis": "temporal",
+      "numeric_gate": "BLOCKED_SOL_LOCK_1",
+      "physical_family": "PF_PHASE20_PROJECT_PROXY",
+      "schema_blocked": true,
+      "source_hash_status": "NONCANONICAL_OR_EXCLUDED_BLOCKING"
+    },
+    "T_SIDO_GRDP_2015_2025": {
+      "axis": "temporal",
+      "numeric_gate": "BLOCKED_SOL_LOCK_1",
+      "physical_family": "PF_MODS_QUARTERLY_GRDP",
+      "schema_blocked": true,
+      "source_hash_status": "VERIFIED_FILE_HASH"
+    },
+    "T_SIDO_GRDP_FIRST_RELEASE_2025_2026": {
+      "axis": "temporal",
+      "numeric_gate": "BLOCKED_SOL_LOCK_1",
+      "physical_family": "PF_MODS_FIRST_RELEASE_PDF",
+      "schema_blocked": true,
+      "source_hash_status": "NONCANONICAL_OR_EXCLUDED_BLOCKING"
+    }
+  },
+  "performance_claim_created": false,
+  "phase": 290,
+  "phase279_modified": false,
+  "post_review_artifact_role_separation": {
+    "paths": [
+      "reports/red_team_review_290.md",
+      "reports/reproducibility_git_audit_290.md",
+      "reports/pohang_phase290_sol_decision.md",
+      "reports/pohang_phase290_final_handoff.md"
+    ],
+    "runner_owns_content": false,
+    "sentinel": "EXTERNAL_POST_REVIEW_ARTIFACTS_NOT_GENERATED_OR_HASHED_BY_BENCHMARK_RUNNER"
+  },
+  "preregistration_amendment_receipt": {
+    "latest_amendment_id": "PHASE290_DELTA3_MUTABLE_GOAL_STATUS_ROLE_SPLIT",
+    "path": "data/processed/phase290_preregistration_amendment_log.jsonl",
+    "rows": 3,
+    "sha256": "82938f979df4038d9649ac9193e319e337c7a6010f91b5dea73464021026c1cf"
+  },
+  "preregistration_hash_receipt": {
+    "baseline_lock_receipt": {
+      "current_content_may_change": true,
+      "path": "reports/pohang_phase290_goal_status.md",
+      "role": "LOCK_TIME_STATUS_SNAPSHOT_HASH_ONLY",
+      "sha256": "668ac0735257ed4ccaa5f96dfde78836f6d0c663afb12cf91853ea63b2c52b46"
+    },
+    "checked_hashes": {
+      "/Users/bellhundred/git-repo/AGENTS.md": "931d70c2a1962d3e8eb1699961fa7e489aa31e5c356c861ed6ff28a758d8a6b0",
+      "ATTACHMENT/phase290_goal": "e2b09ecf4d39d5bfacf307817b356ec9b43b3df3d106bdc3a1f6ea14d898f598",
+      "data/processed/phase290_candidate_registry.csv": "08ca4db0b1fd5d5f9423f41fbf016bd07cc7e0dc029bab053fcedf3cd5735fba",
+      "data/processed/phase290_fold_registry.csv": "e94ae74dc2d6d1c822a58e4f05841abb68c41b419ff56f24e7019738c156fd52",
+      "data/processed/phase290_numeric_route_authorization.csv": "cd9b4b04ca2193a2d789febeb0261c6d558865341548cfe74f8cb91bc512ce74",
+      "data/processed/phase290_prior_exposure_ledger.csv": "592ccd065946ea452b1e605a50a88ad1e4f9d0ee65ea4350976c24a1216279d5",
+      "data/processed/phase290_resolution_contract.csv": "3ea7f24a888b60f2be999c905b1104b7a81211a1e39467ac0a2be75a7e95a63d",
+      "data/processed/phase290_upper_panel_registry.csv": "a2f208f9170d09261ae5cfae7c05f1fda3e7fa897eaec26878fdc198b8e6ee74",
+      "reports/phase290_agent_memos/B_upper_panel_architect.md": "0904e39907ba17e24c54fcbb28f18f6692d890a5a6c7df6d2572ba5979e7d535",
+      "reports/phase290_agent_memos/C_F_G_spatial_construct_validation.md": "c022050e59f2938e2f6fe721e1511ed2a8a609367d7c784e4c64b84ed415edbf",
+      "reports/phase290_agent_memos/D_industry_operator.md": "a6892d2dba86ee5e077d5c8dd5efb60a3e51796740f46ab6f9a31c5b2a814217",
+      "reports/phase290_agent_memos/E_temporal_vintage.md": "2c2c8e70a2d1e6e50bc946a283093e8f1a01025b4d5b782aea0de9d50aaba3f3",
+      "reports/phase290_cross_reviews/B_upper_panel__on__H_vintage.md": "29de9f39ee60df1fcee8e9f3fc971166d399952ea7ebffdb70cd7bc04686623c",
+      "reports/phase290_cross_reviews/G_validation__on__C_F_spatial_construct.md": "c48a1c05185babd626647acef4d991c51842fdc85ac1a64cfbe46dfc725011e2",
+      "reports/phase290_cross_reviews/G_validation__on__D_industry.md": "a3062ddbfd521b87c136ab4e4bf45d794b4dec8314f0397341a9c50e6abbf200",
+      "reports/phase290_cross_reviews/G_validation__on__E_temporal.md": "5b66ee5afd5741ae80a2eb6192aebbc8330c15b611989a15a9c43424e6ee5bce",
+      "reports/phase290_cross_reviews/H_vintage__on__B_upper_panel.md": "c652dbd36b1a46a3de93f001855955e4db51e31a27b8e62b2b8928594222462c",
+      "reports/phase290_cross_reviews/H_vintage__on__D_industry.md": "cd4f9a757c8dd1b41e702cb0b73196124d0ea9c3f093c8e310824c16d9b701c3",
+      "reports/pohang_phase290_agent_council.md": "1295dfee76b22bdf26bc05ebe8ab529adc0a0d0dc551e1d2a44f85ba185fe8fe",
+      "reports/pohang_phase290_claim_contract.md": "df9e6b5ae85c6fe3b77ca8bc78cd2da8ef066526d86afea608fa5178b1d8f961",
+      "reports/pohang_phase290_preregistration.md": "3fcf8363ebffe4da9d55d3baa149c813d54083742b71707fe48db3c56260fc89",
+      "reports/pohang_phase290_sol_delta_lock_2.md": "b306ec9e2c4a7cfe3ab8dc3e0573d0180b01621ee80fa4a133f935a81e83021b",
+      "reports/pohang_phase290_upper_panel_registry.md": "99b9c9a108edf7df57944dc21fadfc6554943b6c4bb3e1615584a3816db7ce04"
+    },
+    "checked_path_count": 23,
+    "lock_id": "PHASE290_SOL_LOCK_1",
+    "lock_status": "GO_FOR_CONTRACT_SCHEMA_IMPLEMENTATION_AND_SYNTHETIC_TESTS_ONLY",
+    "mutable_status_artifact_receipts": [
+      {
+        "path": "reports/pohang_phase290_goal_status.md",
+        "policy": "OBSERVED_CURRENT_AT_EXECUTION_NOT_PREREG_AUTHORITY",
+        "sha256": "79a9a71a6acdd46cc1d8f62aa39b31407ef80c76dcb009453cf80e1ca97bd7eb"
+      }
+    ],
+    "numeric_authorized": false,
+    "physical_sources": {
+      "PF_KOSIS_MMS_EXACT_ARCHIVE": {
+        "declared_sha256": "4d5f5050814b06b0722911a4e067cba08db9b0327c90c8d3a097d5e5949ad5e8",
+        "family_count": 1,
+        "file_count": 3,
+        "hash_status": "REGISTRY_DIRECTORY_DIGEST_FIRST_RELEASE_UNPROVEN",
+        "observed_sha256": "4d5f5050814b06b0722911a4e067cba08db9b0327c90c8d3a097d5e5949ad5e8",
+        "path": "data/raw/phase289_upper_actual/S_KOSIS_MMS_KSIC10_2020_2022/provider_original/",
+        "verification": "VERIFIED_PROVIDER_DIRECTORY_HASH"
+      },
+      "PF_KOSIS_MMS_SUCCESSOR": {
+        "declared_sha256": "91d4f82ce3eb72f4350bcff4d5d7928ba7becba786acea83c81365de1b14ead4",
+        "family_count": 1,
+        "file_count": 933,
+        "hash_status": "VERIFIED_RAW_DIRECTORY_AND_PROCESSED_DERIVATIVE_SEPARATE",
+        "path": "data/raw/expanded_manufacturing_sigungu_by_code/",
+        "processed_path": "data/processed/expanded_manufacturing_sigungu_ksic.csv",
+        "processed_sha256": "f19c4920d0b2b17f62e7e432a59aee24781bc506320b3965f1f863c6f2840d41",
+        "provider_hash_algorithm": "SHA256_SORTED_DIRECT_PROVIDER_FILENAME_NUL_FILE_SHA256_LF",
+        "provider_sha256": "91d4f82ce3eb72f4350bcff4d5d7928ba7becba786acea83c81365de1b14ead4",
+        "recursive_hash_algorithm": "SHA256_SORTED_RECURSIVE_RELATIVE_PATH_NUL_FILE_SHA256_JOIN_LF_NO_TRAILING_LF",
+        "recursive_sha256": "9475c74e502f18c1968ac0de6758d04005ca8306ce9e7ef58be094af4c766feb",
+        "verification": "VERIFIED_RAW_PROVIDER_RECURSIVE_AND_DERIVATIVE_LINEAGE"
+      },
+      "PF_KOSIS_SIGUNGU_GRVA": {
+        "declared_sha256": "9e1bbfd7c2329135aa14083074ac49ba680f65f77b3aab9fbc5db8a05475060a",
+        "family_count": 1,
+        "hash_status": "VERIFIED_REGISTRY",
+        "observed_sha256": "9e1bbfd7c2329135aa14083074ac49ba680f65f77b3aab9fbc5db8a05475060a",
+        "path": "data/raw/expanded_sigungu_grva_real.json",
+        "verification": "VERIFIED_FILE_HASH"
+      },
+      "PF_MODS_FIRST_RELEASE_PDF": {
+        "declared_sha256": "PER_FILE_SHA_IN_CHECKSUMS",
+        "family_count": 1,
+        "hash_status": "NONCANONICAL_BLOCKING",
+        "path": "data/raw/official_quarterly_grdp",
+        "verification": "NONCANONICAL_OR_EXCLUDED_BLOCKING"
+      },
+      "PF_MODS_QUARTERLY_GRDP": {
+        "declared_sha256": "5b129a6b4fad128a48cb8a0a98ad27d6278573ca908405d5908fb32b41bc29c7",
+        "family_count": 1,
+        "hash_status": "VERIFIED_REGISTRY_CANONICAL_PATH",
+        "observed_sha256": "5b129a6b4fad128a48cb8a0a98ad27d6278573ca908405d5908fb32b41bc29c7",
+        "path": "data/raw/sido_quarterly/2026년_1분기_실질_지역내총생산(잠정).xlsx",
+        "verification": "VERIFIED_FILE_HASH"
+      },
+      "PF_PHASE20_PROJECT_PROXY": {
+        "declared_sha256": "NOT_ACQUIRED",
+        "family_count": 0,
+        "hash_status": "EXCLUDED",
+        "path": "data/raw/phase20_official_quarterly_grdp",
+        "verification": "NONCANONICAL_OR_EXCLUDED_BLOCKING"
+      },
+      "PF_POHANG_BUSINESS_SURVEY": {
+        "declared_sha256": "5d95e158863e2b15648efe29c019ebf24b0a483623d158c5345215b3bf62c5a5",
+        "family_count": 1,
+        "hash_status": "VERIFIED_REGISTRY",
+        "observed_sha256": "5d95e158863e2b15648efe29c019ebf24b0a483623d158c5345215b3bf62c5a5",
+        "path": "data/raw/phase42_pohang/pohang_business_survey_2024.zip",
+        "verification": "VERIFIED_FILE_HASH"
+      }
+    },
+    "semantic_sha256": "aa95d4aba1b6fa7ca8ae7d133f3a060a9845472ce3e6ee75d03eaab08a186e2d"
+  },
+  "protection": {
+    "post": {
+      "protected": {
+        "P0_final_cube": {
+          "path": "data/processed/partial_stats_phase45_pohang_final_multiresolution_cube.parquet",
+          "sha256": "372abf8ac70386fdc6e17eaedf51ed1a2785c8191d58fbf957751461e5399f63"
+        },
+        "P1_phase279": {
+          "files": 3,
+          "path": "data/processed/phase279_pohang_gu_sales_full_nested_cv",
+          "sha256": "b46500343d8fd4a48fc09842c69a0acc16b20999c2cf72b04cda8b794bdd21c3"
+        },
+        "protected_map_sha256": "f2045e9c7b91362aed5ba630838eb2187c241edf3274d201dd3eb5606d8e15d7",
+        "protected_path_count": 26,
+        "protected_paths": {
+          "data/processed/partial_stats_phase45_pohang_final_accounting.csv": {
+            "files": 1,
+            "sha256": "1311e76235b19e01c18d67b0aa8879efdf3783609687a7be79927fadb7edf5af",
+            "status": "PRESENT"
+          },
+          "data/processed/partial_stats_phase45_pohang_final_multiresolution_cube.parquet": {
+            "files": 1,
+            "sha256": "372abf8ac70386fdc6e17eaedf51ed1a2785c8191d58fbf957751461e5399f63",
+            "status": "PRESENT"
+          },
+          "data/processed/partial_stats_phase45_pohang_status.json": {
+            "files": 1,
+            "sha256": "6aa2c1a7b0a458884173d416c7a970151f439f5d83fe9eb31d384161e2e412fd",
+            "status": "PRESENT"
+          },
+          "data/processed/partial_stats_phase52_building_permit_collection_manifest.csv": {
+            "files": 1,
+            "sha256": "7147b6d69ede256b66c8fe1d3bf6d058e56eecaa8f80d170598c92eceff15c46",
+            "status": "PRESENT"
+          },
+          "data/processed/partial_stats_phase52_building_permit_events_goyang_pohang.csv": {
+            "files": 1,
+            "sha256": "dd726060fad6572cf871f8958aefebd782fb39638cf987ece49b9c42fd2ddf00",
+            "status": "PRESENT"
+          },
+          "data/processed/partial_stats_phase52_building_permit_legal_dong_monthly.csv": {
+            "files": 1,
+            "sha256": "32d29bb8cff6d8cef0a1c8d2c3ca34f6e059541836ecbbfe6f5653db511908e9",
+            "status": "PRESENT"
+          },
+          "data/processed/partial_stats_phase52_status.json": {
+            "files": 1,
+            "sha256": "b19ee15700d095d1a9c2d93f4cbfb46fd3d2a2550babc443abda8691dd3589ef",
+            "status": "PRESENT"
+          },
+          "data/processed/phase277_pohang_operational_candidate_registry/execution_manifest.json": {
+            "files": 1,
+            "sha256": "a3b5cd00356898305355bce55df46762e594c7bf1330f39dac516c54c649982f",
+            "status": "PRESENT"
+          },
+          "data/processed/phase277_pohang_operational_candidate_registry/phase277_operational_candidate_registry.csv": {
+            "files": 1,
+            "sha256": "3f461f586eee54711126cfb0ddd3ba603ab08fab9bea74cd90f5f33e16602bc3",
+            "status": "PRESENT"
+          },
+          "data/processed/phase279_pohang_gu_sales_full_nested_cv": {
+            "files": 3,
+            "sha256": "b46500343d8fd4a48fc09842c69a0acc16b20999c2cf72b04cda8b794bdd21c3",
+            "status": "PRESENT"
+          },
+          "data/processed/phase282_pohang_operational_release_bundle/execution_manifest.json": {
+            "files": 1,
+            "sha256": "3101b8bd52c48276371a3a4e8ce21cbba8452c3676c392641601805b05d386e0",
+            "status": "PRESENT"
+          },
+          "data/processed/phase282_pohang_operational_release_bundle/phase282_accuracy_claim_matrix.csv": {
+            "files": 1,
+            "sha256": "1a3632164ea0864f3189c2930214a2e6944fb5da77d2e10ae2178c8c7427affa",
+            "status": "PRESENT"
+          },
+          "data/processed/phase285_pohang_historical_backtest_source_and_family_gate": {
+            "files": 9,
+            "sha256": "6aa348978e62bfd1a613eb21ed00f4af2613a154c21c87dc28c44ff0dc5e000b",
+            "status": "PRESENT"
+          },
+          "data/raw/phase52_building_permit_events": {
+            "files": 380,
+            "sha256": "d752ff3af7ba14cdac08bee19fa14dfaf2953791547baa81939c106689a77998",
+            "status": "PRESENT"
+          },
+          "reports/partial_statistics_estimation_phase279_pohang_gu_sales_full_nested_cv.md": {
+            "files": 1,
+            "sha256": "dba54987d4bb197b92fbf856e2c51ba70a31fdf883c1370dcb508df89574d0b5",
+            "status": "PRESENT"
+          },
+          "reports/partial_statistics_estimation_phase285_pohang_historical_backtest_source_and_family_gate.md": {
+            "files": 1,
+            "sha256": "42befc19e9f5f678bbf3e525ac64ecfbb26f6bfc919fe742a2e367d840dab3ad",
+            "status": "PRESENT"
+          },
+          "reports/partial_statistics_estimation_phase52_building_permit_events.md": {
+            "files": 1,
+            "sha256": "d9e5ab5671454d74c00e599f7e3baaef0f61480c23925b6b6fea9073014c8361",
+            "status": "PRESENT"
+          },
+          "scripts/run_partial_statistics_phase45_gva.py": {
+            "files": 1,
+            "sha256": "43ffb118aa47b0d4e4ca665ef22e5a914017c97fb04f9ee7f190567110e87a71",
+            "status": "PRESENT"
+          },
+          "scripts/run_partial_statistics_phase52_building_permit_events.py": {
+            "files": 1,
+            "sha256": "f545ebe2cf1fa217873de1ef4f5ec6b97eff649b9e3c8fca5eb2fbf335b81ce3",
+            "status": "PRESENT"
+          },
+          "scripts/run_phase277_pohang_operational_candidate_registry.py": {
+            "files": 1,
+            "sha256": "99406c67c391e33210ba6bc808ac2ad1d53e283556ce1067ce8cca15b522350e",
+            "status": "PRESENT"
+          },
+          "scripts/run_phase279_pohang_gu_sales_full_nested_cv.py": {
+            "files": 1,
+            "sha256": "98a6ade2da3b24a87c33ad930a63df916cb2a346a27d5b5efd8e024b5b69e828",
+            "status": "PRESENT"
+          },
+          "scripts/run_phase282_pohang_operational_release_bundle.py": {
+            "files": 1,
+            "sha256": "d7b846b81acf3d3fe28e9ad67ab395d48b32c5f44ed622ef306acdc434f019d2",
+            "status": "PRESENT"
+          },
+          "scripts/run_phase285_pohang_historical_backtest_source_and_family_gate.py": {
+            "files": 1,
+            "sha256": "594a635f518de45d5c0320fcc17973923f24436f14de3417edfbb5bfff4855e6",
+            "status": "PRESENT"
+          },
+          "scripts/verify_partial_statistics_phase45_gva.py": {
+            "files": 1,
+            "sha256": "cde0b55e9d1becd0e0d31470b72ed7b541e8b2fafb9f62c88667cb0ea0df09fc",
+            "status": "PRESENT"
+          },
+          "scripts/verify_partial_statistics_phase52_building_permit_events.py": {
+            "files": 1,
+            "sha256": "1d75225bbd50ff2b81d6dbe923f308b6ceaec9db2731d0530f50dd0c2eec7023",
+            "status": "PRESENT"
+          },
+          "scripts/verify_phase285_pohang_historical_backtest_source_and_family_gate.py": {
+            "files": 1,
+            "sha256": "cea573349185becf6bf6772c55a1fe58c831666bda980486a28d4b84dd501915",
+            "status": "PRESENT"
+          }
+        }
+      },
+      "staged_11": {
+        "all_staged_paths": [
+          "nationwide/active_goal_2015_2025_collection_and_validation_status.md",
+          "nationwide/active_goal_requirement_audit_2015_2025.md",
+          "nationwide/collect_phase267_mof_port_cargo_nationwide.py",
+          "nationwide/data_sources_and_release_cycles.md",
+          "nationwide/run_active_goal_requirement_audit_2015_2025.py",
+          "nationwide/run_phase268_port_cargo_transport_gate.py",
+          "nationwide/run_source_coverage_audit_2015_2025.py",
+          "nationwide/source_coverage_audit_2015_2025.md",
+          "reports/partial_statistics_estimation_phase257_pps_api_smoke.md",
+          "reports/partial_statistics_estimation_phase267_mof_port_cargo_nationwide.md",
+          "reports/partial_statistics_estimation_phase268_port_cargo_transport_gate.md"
+        ],
+        "cached_patch_sha256": "be602f7ef2b3ee787e5063c8db02f4917f9177266bf5aab5d5174cb9af4be9b4",
+        "extra_staged_paths": [],
+        "frozen_paths": [
+          "nationwide/active_goal_2015_2025_collection_and_validation_status.md",
+          "nationwide/active_goal_requirement_audit_2015_2025.md",
+          "nationwide/collect_phase267_mof_port_cargo_nationwide.py",
+          "nationwide/data_sources_and_release_cycles.md",
+          "nationwide/run_active_goal_requirement_audit_2015_2025.py",
+          "nationwide/run_phase268_port_cargo_transport_gate.py",
+          "nationwide/run_source_coverage_audit_2015_2025.py",
+          "nationwide/source_coverage_audit_2015_2025.md",
+          "reports/partial_statistics_estimation_phase257_pps_api_smoke.md",
+          "reports/partial_statistics_estimation_phase267_mof_port_cargo_nationwide.md",
+          "reports/partial_statistics_estimation_phase268_port_cargo_transport_gate.md"
+        ],
+        "index_blobs": {
+          "nationwide/active_goal_2015_2025_collection_and_validation_status.md": "0a40225a10666fa0eaff70421d79787d1602b284",
+          "nationwide/active_goal_requirement_audit_2015_2025.md": "a90f0a563748d3a7243dbda37f8860ba6e198171",
+          "nationwide/collect_phase267_mof_port_cargo_nationwide.py": "602505b252fea4cf29b1a03d5bffbd4d00eb58d9",
+          "nationwide/data_sources_and_release_cycles.md": "3c6edd3c62e7f375236ee24716d936647696b6e8",
+          "nationwide/run_active_goal_requirement_audit_2015_2025.py": "ed9fd9c98dff924de705c4b4d0aaed829c2fc071",
+          "nationwide/run_phase268_port_cargo_transport_gate.py": "934f30dc606046a11491ed9df848bf03df1e8940",
+          "nationwide/run_source_coverage_audit_2015_2025.py": "b341bd4519e07382be516ed18ca74715c35eaba6",
+          "nationwide/source_coverage_audit_2015_2025.md": "9c47818bb06efbe1f81f895c667c5495bc3371f0",
+          "reports/partial_statistics_estimation_phase257_pps_api_smoke.md": "24cf8d7566cffb6421b1de09c46305f1e9337dad",
+          "reports/partial_statistics_estimation_phase267_mof_port_cargo_nationwide.md": "487f170e3a50170d0e0cfa082637732ac50485d7",
+          "reports/partial_statistics_estimation_phase268_port_cargo_transport_gate.md": "773991cdebbc65544e2820bad2cee87abd278afe"
+        }
+      },
+      "unrelated_git_status": {
+        "entry_count": 57,
+        "paths": [
+          "docs/dev-wiki/log.md",
+          "nationwide/active_goal_2015_2025_collection_and_validation_status.md",
+          "nationwide/active_goal_requirement_audit_2015_2025.md",
+          "nationwide/collect_phase267_mof_port_cargo_nationwide.py",
+          "nationwide/data_sources_and_release_cycles.md",
+          "nationwide/run_active_goal_requirement_audit_2015_2025.py",
+          "nationwide/run_phase268_port_cargo_transport_gate.py",
+          "nationwide/run_source_coverage_audit_2015_2025.py",
+          "nationwide/source_coverage_audit_2015_2025.md",
+          "reports/partial_statistics_estimation_phase257_pps_api_smoke.md",
+          "reports/partial_statistics_estimation_phase267_mof_port_cargo_nationwide.md",
+          "reports/partial_statistics_estimation_phase268_port_cargo_transport_gate.md",
+          "reports/partial_statistics_estimation_phase269_pohang_manufacturing_rolling_employee_blend.md",
+          "reports/partial_statistics_estimation_phase270_pohang_manufacturing_monthly_signal_gate.md",
+          "reports/partial_statistics_estimation_phase272_pohang_electricity_vintage_rebuild.md",
+          "reports/partial_statistics_estimation_phase273_pohang_manufacturing_realtime_signal_gate.md",
+          "reports/partial_statistics_estimation_phase274_pohang_industry_electricity_gate.md",
+          "reports/partial_statistics_estimation_phase275_pohang_c23_electricity_robustness.md",
+          "reports/partial_statistics_estimation_phase276_pohang_c23_independent_triangulation.md",
+          "reports/partial_statistics_estimation_phase277_pohang_operational_candidate_registry.md",
+          "reports/partial_statistics_estimation_phase278_pohang_spatial_full_nested_cv.md",
+          "reports/partial_statistics_estimation_phase279_pohang_gu_sales_full_nested_cv.md",
+          "reports/partial_statistics_estimation_phase280_pohang_2025_shadow_nowcast.md",
+          "reports/partial_statistics_estimation_phase281_pohang_2025_shadow_replay.md",
+          "reports/partial_statistics_estimation_phase282_pohang_operational_release_bundle.md",
+          "reports/partial_statistics_estimation_phase283_pohang_multiresolution_accounting_audit.md",
+          "reports/partial_statistics_estimation_phase285_pohang_historical_backtest_source_and_family_gate.md",
+          "reports/partial_statistics_estimation_phase45_gva.md",
+          "reports/pohang_direct_activity_route_validation.md",
+          "reports/pohang_goal_completion_audit.md",
+          "reports/pohang_next_experiment_handoff.md",
+          "reports/pohang_performance_improvement_roadmap.md",
+          "scripts/generate_pohang_idea_plan_pdf.py",
+          "scripts/generate_pohang_poster.py",
+          "scripts/generate_pohang_poster_png.py",
+          "scripts/run_partial_statistics_phase45_gva.py",
+          "scripts/run_phase269_pohang_manufacturing_rolling_employee_blend.py",
+          "scripts/run_phase270_pohang_manufacturing_monthly_signal_gate.py",
+          "scripts/run_phase272_pohang_electricity_vintage_rebuild.py",
+          "scripts/run_phase273_pohang_manufacturing_realtime_signal_gate.py",
+          "scripts/run_phase274_pohang_industry_electricity_gate.py",
+          "scripts/run_phase275_pohang_c23_electricity_robustness.py",
+          "scripts/run_phase276_pohang_c23_independent_triangulation.py",
+          "scripts/run_phase277_pohang_operational_candidate_registry.py",
+          "scripts/run_phase278_pohang_spatial_full_nested_cv.py",
+          "scripts/run_phase279_pohang_gu_sales_full_nested_cv.py",
+          "scripts/run_phase280_pohang_2025_shadow_nowcast.py",
+          "scripts/run_phase281_pohang_2025_shadow_replay.py",
+          "scripts/run_phase282_pohang_operational_release_bundle.py",
+          "scripts/run_phase283_pohang_multiresolution_accounting_audit.py",
+          "scripts/run_phase284_pohang_goal_completion_audit.py",
+          "scripts/run_phase285_pohang_historical_backtest_source_and_family_gate.py",
+          "scripts/verify_phase285_pohang_historical_backtest_source_and_family_gate.py",
+          "scripts/verify_pohang_direct_activity_routes.py",
+          "scripts/verify_pohang_performance_pipeline.py",
+          "scripts/verify_pohang_poster.py",
+          "scripts/verify_pohang_submission_metrics.py"
+        ],
+        "sha256": "d16f6f20e3f255cb6180795df3729972134538a4703de6695c7d6365827f4888"
+      }
+    },
+    "pre": {
+      "protected": {
+        "P0_final_cube": {
+          "path": "data/processed/partial_stats_phase45_pohang_final_multiresolution_cube.parquet",
+          "sha256": "372abf8ac70386fdc6e17eaedf51ed1a2785c8191d58fbf957751461e5399f63"
+        },
+        "P1_phase279": {
+          "files": 3,
+          "path": "data/processed/phase279_pohang_gu_sales_full_nested_cv",
+          "sha256": "b46500343d8fd4a48fc09842c69a0acc16b20999c2cf72b04cda8b794bdd21c3"
+        },
+        "protected_map_sha256": "f2045e9c7b91362aed5ba630838eb2187c241edf3274d201dd3eb5606d8e15d7",
+        "protected_path_count": 26,
+        "protected_paths": {
+          "data/processed/partial_stats_phase45_pohang_final_accounting.csv": {
+            "files": 1,
+            "sha256": "1311e76235b19e01c18d67b0aa8879efdf3783609687a7be79927fadb7edf5af",
+            "status": "PRESENT"
+          },
+          "data/processed/partial_stats_phase45_pohang_final_multiresolution_cube.parquet": {
+            "files": 1,
+            "sha256": "372abf8ac70386fdc6e17eaedf51ed1a2785c8191d58fbf957751461e5399f63",
+            "status": "PRESENT"
+          },
+          "data/processed/partial_stats_phase45_pohang_status.json": {
+            "files": 1,
+            "sha256": "6aa2c1a7b0a458884173d416c7a970151f439f5d83fe9eb31d384161e2e412fd",
+            "status": "PRESENT"
+          },
+          "data/processed/partial_stats_phase52_building_permit_collection_manifest.csv": {
+            "files": 1,
+            "sha256": "7147b6d69ede256b66c8fe1d3bf6d058e56eecaa8f80d170598c92eceff15c46",
+            "status": "PRESENT"
+          },
+          "data/processed/partial_stats_phase52_building_permit_events_goyang_pohang.csv": {
+            "files": 1,
+            "sha256": "dd726060fad6572cf871f8958aefebd782fb39638cf987ece49b9c42fd2ddf00",
+            "status": "PRESENT"
+          },
+          "data/processed/partial_stats_phase52_building_permit_legal_dong_monthly.csv": {
+            "files": 1,
+            "sha256": "32d29bb8cff6d8cef0a1c8d2c3ca34f6e059541836ecbbfe6f5653db511908e9",
+            "status": "PRESENT"
+          },
+          "data/processed/partial_stats_phase52_status.json": {
+            "files": 1,
+            "sha256": "b19ee15700d095d1a9c2d93f4cbfb46fd3d2a2550babc443abda8691dd3589ef",
+            "status": "PRESENT"
+          },
+          "data/processed/phase277_pohang_operational_candidate_registry/execution_manifest.json": {
+            "files": 1,
+            "sha256": "a3b5cd00356898305355bce55df46762e594c7bf1330f39dac516c54c649982f",
+            "status": "PRESENT"
+          },
+          "data/processed/phase277_pohang_operational_candidate_registry/phase277_operational_candidate_registry.csv": {
+            "files": 1,
+            "sha256": "3f461f586eee54711126cfb0ddd3ba603ab08fab9bea74cd90f5f33e16602bc3",
+            "status": "PRESENT"
+          },
+          "data/processed/phase279_pohang_gu_sales_full_nested_cv": {
+            "files": 3,
+            "sha256": "b46500343d8fd4a48fc09842c69a0acc16b20999c2cf72b04cda8b794bdd21c3",
+            "status": "PRESENT"
+          },
+          "data/processed/phase282_pohang_operational_release_bundle/execution_manifest.json": {
+            "files": 1,
+            "sha256": "3101b8bd52c48276371a3a4e8ce21cbba8452c3676c392641601805b05d386e0",
+            "status": "PRESENT"
+          },
+          "data/processed/phase282_pohang_operational_release_bundle/phase282_accuracy_claim_matrix.csv": {
+            "files": 1,
+            "sha256": "1a3632164ea0864f3189c2930214a2e6944fb5da77d2e10ae2178c8c7427affa",
+            "status": "PRESENT"
+          },
+          "data/processed/phase285_pohang_historical_backtest_source_and_family_gate": {
+            "files": 9,
+            "sha256": "6aa348978e62bfd1a613eb21ed00f4af2613a154c21c87dc28c44ff0dc5e000b",
+            "status": "PRESENT"
+          },
+          "data/raw/phase52_building_permit_events": {
+            "files": 380,
+            "sha256": "d752ff3af7ba14cdac08bee19fa14dfaf2953791547baa81939c106689a77998",
+            "status": "PRESENT"
+          },
+          "reports/partial_statistics_estimation_phase279_pohang_gu_sales_full_nested_cv.md": {
+            "files": 1,
+            "sha256": "dba54987d4bb197b92fbf856e2c51ba70a31fdf883c1370dcb508df89574d0b5",
+            "status": "PRESENT"
+          },
+          "reports/partial_statistics_estimation_phase285_pohang_historical_backtest_source_and_family_gate.md": {
+            "files": 1,
+            "sha256": "42befc19e9f5f678bbf3e525ac64ecfbb26f6bfc919fe742a2e367d840dab3ad",
+            "status": "PRESENT"
+          },
+          "reports/partial_statistics_estimation_phase52_building_permit_events.md": {
+            "files": 1,
+            "sha256": "d9e5ab5671454d74c00e599f7e3baaef0f61480c23925b6b6fea9073014c8361",
+            "status": "PRESENT"
+          },
+          "scripts/run_partial_statistics_phase45_gva.py": {
+            "files": 1,
+            "sha256": "43ffb118aa47b0d4e4ca665ef22e5a914017c97fb04f9ee7f190567110e87a71",
+            "status": "PRESENT"
+          },
+          "scripts/run_partial_statistics_phase52_building_permit_events.py": {
+            "files": 1,
+            "sha256": "f545ebe2cf1fa217873de1ef4f5ec6b97eff649b9e3c8fca5eb2fbf335b81ce3",
+            "status": "PRESENT"
+          },
+          "scripts/run_phase277_pohang_operational_candidate_registry.py": {
+            "files": 1,
+            "sha256": "99406c67c391e33210ba6bc808ac2ad1d53e283556ce1067ce8cca15b522350e",
+            "status": "PRESENT"
+          },
+          "scripts/run_phase279_pohang_gu_sales_full_nested_cv.py": {
+            "files": 1,
+            "sha256": "98a6ade2da3b24a87c33ad930a63df916cb2a346a27d5b5efd8e024b5b69e828",
+            "status": "PRESENT"
+          },
+          "scripts/run_phase282_pohang_operational_release_bundle.py": {
+            "files": 1,
+            "sha256": "d7b846b81acf3d3fe28e9ad67ab395d48b32c5f44ed622ef306acdc434f019d2",
+            "status": "PRESENT"
+          },
+          "scripts/run_phase285_pohang_historical_backtest_source_and_family_gate.py": {
+            "files": 1,
+            "sha256": "594a635f518de45d5c0320fcc17973923f24436f14de3417edfbb5bfff4855e6",
+            "status": "PRESENT"
+          },
+          "scripts/verify_partial_statistics_phase45_gva.py": {
+            "files": 1,
+            "sha256": "cde0b55e9d1becd0e0d31470b72ed7b541e8b2fafb9f62c88667cb0ea0df09fc",
+            "status": "PRESENT"
+          },
+          "scripts/verify_partial_statistics_phase52_building_permit_events.py": {
+            "files": 1,
+            "sha256": "1d75225bbd50ff2b81d6dbe923f308b6ceaec9db2731d0530f50dd0c2eec7023",
+            "status": "PRESENT"
+          },
+          "scripts/verify_phase285_pohang_historical_backtest_source_and_family_gate.py": {
+            "files": 1,
+            "sha256": "cea573349185becf6bf6772c55a1fe58c831666bda980486a28d4b84dd501915",
+            "status": "PRESENT"
+          }
+        }
+      },
+      "staged_11": {
+        "all_staged_paths": [
+          "nationwide/active_goal_2015_2025_collection_and_validation_status.md",
+          "nationwide/active_goal_requirement_audit_2015_2025.md",
+          "nationwide/collect_phase267_mof_port_cargo_nationwide.py",
+          "nationwide/data_sources_and_release_cycles.md",
+          "nationwide/run_active_goal_requirement_audit_2015_2025.py",
+          "nationwide/run_phase268_port_cargo_transport_gate.py",
+          "nationwide/run_source_coverage_audit_2015_2025.py",
+          "nationwide/source_coverage_audit_2015_2025.md",
+          "reports/partial_statistics_estimation_phase257_pps_api_smoke.md",
+          "reports/partial_statistics_estimation_phase267_mof_port_cargo_nationwide.md",
+          "reports/partial_statistics_estimation_phase268_port_cargo_transport_gate.md"
+        ],
+        "cached_patch_sha256": "be602f7ef2b3ee787e5063c8db02f4917f9177266bf5aab5d5174cb9af4be9b4",
+        "extra_staged_paths": [],
+        "frozen_paths": [
+          "nationwide/active_goal_2015_2025_collection_and_validation_status.md",
+          "nationwide/active_goal_requirement_audit_2015_2025.md",
+          "nationwide/collect_phase267_mof_port_cargo_nationwide.py",
+          "nationwide/data_sources_and_release_cycles.md",
+          "nationwide/run_active_goal_requirement_audit_2015_2025.py",
+          "nationwide/run_phase268_port_cargo_transport_gate.py",
+          "nationwide/run_source_coverage_audit_2015_2025.py",
+          "nationwide/source_coverage_audit_2015_2025.md",
+          "reports/partial_statistics_estimation_phase257_pps_api_smoke.md",
+          "reports/partial_statistics_estimation_phase267_mof_port_cargo_nationwide.md",
+          "reports/partial_statistics_estimation_phase268_port_cargo_transport_gate.md"
+        ],
+        "index_blobs": {
+          "nationwide/active_goal_2015_2025_collection_and_validation_status.md": "0a40225a10666fa0eaff70421d79787d1602b284",
+          "nationwide/active_goal_requirement_audit_2015_2025.md": "a90f0a563748d3a7243dbda37f8860ba6e198171",
+          "nationwide/collect_phase267_mof_port_cargo_nationwide.py": "602505b252fea4cf29b1a03d5bffbd4d00eb58d9",
+          "nationwide/data_sources_and_release_cycles.md": "3c6edd3c62e7f375236ee24716d936647696b6e8",
+          "nationwide/run_active_goal_requirement_audit_2015_2025.py": "ed9fd9c98dff924de705c4b4d0aaed829c2fc071",
+          "nationwide/run_phase268_port_cargo_transport_gate.py": "934f30dc606046a11491ed9df848bf03df1e8940",
+          "nationwide/run_source_coverage_audit_2015_2025.py": "b341bd4519e07382be516ed18ca74715c35eaba6",
+          "nationwide/source_coverage_audit_2015_2025.md": "9c47818bb06efbe1f81f895c667c5495bc3371f0",
+          "reports/partial_statistics_estimation_phase257_pps_api_smoke.md": "24cf8d7566cffb6421b1de09c46305f1e9337dad",
+          "reports/partial_statistics_estimation_phase267_mof_port_cargo_nationwide.md": "487f170e3a50170d0e0cfa082637732ac50485d7",
+          "reports/partial_statistics_estimation_phase268_port_cargo_transport_gate.md": "773991cdebbc65544e2820bad2cee87abd278afe"
+        }
+      },
+      "unrelated_git_status": {
+        "entry_count": 57,
+        "paths": [
+          "docs/dev-wiki/log.md",
+          "nationwide/active_goal_2015_2025_collection_and_validation_status.md",
+          "nationwide/active_goal_requirement_audit_2015_2025.md",
+          "nationwide/collect_phase267_mof_port_cargo_nationwide.py",
+          "nationwide/data_sources_and_release_cycles.md",
+          "nationwide/run_active_goal_requirement_audit_2015_2025.py",
+          "nationwide/run_phase268_port_cargo_transport_gate.py",
+          "nationwide/run_source_coverage_audit_2015_2025.py",
+          "nationwide/source_coverage_audit_2015_2025.md",
+          "reports/partial_statistics_estimation_phase257_pps_api_smoke.md",
+          "reports/partial_statistics_estimation_phase267_mof_port_cargo_nationwide.md",
+          "reports/partial_statistics_estimation_phase268_port_cargo_transport_gate.md",
+          "reports/partial_statistics_estimation_phase269_pohang_manufacturing_rolling_employee_blend.md",
+          "reports/partial_statistics_estimation_phase270_pohang_manufacturing_monthly_signal_gate.md",
+          "reports/partial_statistics_estimation_phase272_pohang_electricity_vintage_rebuild.md",
+          "reports/partial_statistics_estimation_phase273_pohang_manufacturing_realtime_signal_gate.md",
+          "reports/partial_statistics_estimation_phase274_pohang_industry_electricity_gate.md",
+          "reports/partial_statistics_estimation_phase275_pohang_c23_electricity_robustness.md",
+          "reports/partial_statistics_estimation_phase276_pohang_c23_independent_triangulation.md",
+          "reports/partial_statistics_estimation_phase277_pohang_operational_candidate_registry.md",
+          "reports/partial_statistics_estimation_phase278_pohang_spatial_full_nested_cv.md",
+          "reports/partial_statistics_estimation_phase279_pohang_gu_sales_full_nested_cv.md",
+          "reports/partial_statistics_estimation_phase280_pohang_2025_shadow_nowcast.md",
+          "reports/partial_statistics_estimation_phase281_pohang_2025_shadow_replay.md",
+          "reports/partial_statistics_estimation_phase282_pohang_operational_release_bundle.md",
+          "reports/partial_statistics_estimation_phase283_pohang_multiresolution_accounting_audit.md",
+          "reports/partial_statistics_estimation_phase285_pohang_historical_backtest_source_and_family_gate.md",
+          "reports/partial_statistics_estimation_phase45_gva.md",
+          "reports/pohang_direct_activity_route_validation.md",
+          "reports/pohang_goal_completion_audit.md",
+          "reports/pohang_next_experiment_handoff.md",
+          "reports/pohang_performance_improvement_roadmap.md",
+          "scripts/generate_pohang_idea_plan_pdf.py",
+          "scripts/generate_pohang_poster.py",
+          "scripts/generate_pohang_poster_png.py",
+          "scripts/run_partial_statistics_phase45_gva.py",
+          "scripts/run_phase269_pohang_manufacturing_rolling_employee_blend.py",
+          "scripts/run_phase270_pohang_manufacturing_monthly_signal_gate.py",
+          "scripts/run_phase272_pohang_electricity_vintage_rebuild.py",
+          "scripts/run_phase273_pohang_manufacturing_realtime_signal_gate.py",
+          "scripts/run_phase274_pohang_industry_electricity_gate.py",
+          "scripts/run_phase275_pohang_c23_electricity_robustness.py",
+          "scripts/run_phase276_pohang_c23_independent_triangulation.py",
+          "scripts/run_phase277_pohang_operational_candidate_registry.py",
+          "scripts/run_phase278_pohang_spatial_full_nested_cv.py",
+          "scripts/run_phase279_pohang_gu_sales_full_nested_cv.py",
+          "scripts/run_phase280_pohang_2025_shadow_nowcast.py",
+          "scripts/run_phase281_pohang_2025_shadow_replay.py",
+          "scripts/run_phase282_pohang_operational_release_bundle.py",
+          "scripts/run_phase283_pohang_multiresolution_accounting_audit.py",
+          "scripts/run_phase284_pohang_goal_completion_audit.py",
+          "scripts/run_phase285_pohang_historical_backtest_source_and_family_gate.py",
+          "scripts/verify_phase285_pohang_historical_backtest_source_and_family_gate.py",
+          "scripts/verify_pohang_direct_activity_routes.py",
+          "scripts/verify_pohang_performance_pipeline.py",
+          "scripts/verify_pohang_poster.py",
+          "scripts/verify_pohang_submission_metrics.py"
+        ],
+        "sha256": "d16f6f20e3f255cb6180795df3729972134538a4703de6695c7d6365827f4888"
+      }
+    },
+    "unchanged": true
+  },
+  "registry_schema_receipts": {
+    "data/processed/phase290_candidate_registry.csv": {
+      "blank_keys": 0,
+      "columns": 18,
+      "duplicate_keys": 0,
+      "key": "candidate_id",
+      "rows": 22,
+      "unique_keys": 22
+    },
+    "data/processed/phase290_fold_registry.csv": {
+      "blank_keys": 0,
+      "columns": 17,
+      "duplicate_keys": 0,
+      "key": "fold_plan_id",
+      "rows": 22,
+      "unique_keys": 22
+    },
+    "data/processed/phase290_prior_exposure_ledger.csv": {
+      "blank_keys": 0,
+      "columns": 14,
+      "duplicate_keys": 0,
+      "key": "record_id",
+      "rows": 10,
+      "unique_keys": 10
+    },
+    "data/processed/phase290_resolution_contract.csv": {
+      "blank_keys": 0,
+      "columns": 9,
+      "duplicate_keys": 0,
+      "key": "axis",
+      "rows": 4,
+      "unique_keys": 4
+    },
+    "data/processed/phase290_upper_panel_registry.csv": {
+      "blank_keys": 0,
+      "columns": 26,
+      "duplicate_keys": 0,
+      "key": "panel_id",
+      "rows": 10,
+      "unique_keys": 10
+    }
+  },
+  "route_numeric_authorization": {
+    "authorization_csv_sha256": "cd9b4b04ca2193a2d789febeb0261c6d558865341548cfe74f8cb91bc512ce74",
+    "authorization_report_sha256": "b306ec9e2c4a7cfe3ab8dc3e0573d0180b01621ee80fa4a133f935a81e83021b",
+    "authorized_route_contract_sha256": "5b321ac1e0eec267fe27197b7aee2ca2cb7e911a5a3de27db66c21a858720bb8",
+    "authorized_route_ids": [
+      "T_GRDP_CROSSREGION_EXPOST_LV"
+    ],
+    "blanket_numeric_authorized": false,
+    "target_access_verified_before_parse": true
+  },
+  "schema_evidence": {
+    "header_sources": {
+      "I_MMS_NATIONAL_2020_2024": {
+        "columns": [
+          "dataset",
+          "org_id",
+          "tbl_id",
+          "tbl_nm",
+          "prd_se",
+          "prd_de",
+          "item_id",
+          "item_nm",
+          "unit_nm",
+          "value",
+          "c1_id",
+          "c1_nm",
+          "c2_id",
+          "c2_nm",
+          "metric",
+          "ksic_level"
+        ],
+        "header_only": true
+      },
+      "I_MMS_POHANG_2020_2024": {
+        "columns": [
+          "dataset",
+          "org_id",
+          "tbl_id",
+          "tbl_nm",
+          "prd_se",
+          "prd_de",
+          "item_id",
+          "item_nm",
+          "unit_nm",
+          "value",
+          "c1_id",
+          "c1_nm",
+          "c2_id",
+          "c2_nm",
+          "metric",
+          "ksic_level"
+        ],
+        "header_only": true
+      },
+      "S_GRVA_REAL_2019_2023": {
+        "columns": [
+          "dataset",
+          "org_id",
+          "tbl_id",
+          "tbl_nm",
+          "prd_se",
+          "prd_de",
+          "item_id",
+          "item_nm",
+          "unit_nm",
+          "value",
+          "c1_id",
+          "c1_nm",
+          "c2_id",
+          "c2_nm",
+          "source_region",
+          "c3_id",
+          "c3_nm"
+        ],
+        "header_only": true
+      },
+      "S_MMS_SUCCESSOR_2020_2024": {
+        "columns": [
+          "dataset",
+          "org_id",
+          "tbl_id",
+          "tbl_nm",
+          "prd_se",
+          "prd_de",
+          "item_id",
+          "item_nm",
+          "unit_nm",
+          "value",
+          "c1_id",
+          "c1_nm",
+          "c2_id",
+          "c2_nm",
+          "metric",
+          "ksic_level"
+        ],
+        "header_only": true
+      },
+      "T_SIDO_GRDP_2015_2025": {
+        "columns": [
+          "region",
+          "activity",
+          "period",
+          "year",
+          "quarter",
+          "official_value_billion_krw",
+          "official_value_eok",
+          "source_file"
+        ],
+        "header_only": true
+      }
+    },
+    "mms_codebook": {
+      "T06_present": true,
+      "actual_rows_read": 0,
+      "geography_depth": "2",
+      "industry_depth": "5",
+      "industry_level_counts": [
+        {
+          "lvl": 1,
+          "lvlCnt": 3,
+          "objVarId": "B"
+        },
+        {
+          "lvl": 2,
+          "lvlCnt": 29,
+          "objVarId": "B"
+        },
+        {
+          "lvl": 3,
+          "lvlCnt": 92,
+          "objVarId": "B"
+        },
+        {
+          "lvl": 4,
+          "lvlCnt": 192,
+          "objVarId": "B"
+        },
+        {
+          "lvl": 5,
+          "lvlCnt": 491,
+          "objVarId": "B"
+        }
+      ],
+      "item_ids": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07"
+      ],
+      "periods": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ],
+      "table_id": "DT_1FS1101"
+    }
+  },
+  "schema_key_expansion_receipts": {
+    "I_MMS_NATIONAL_2020_2024": {
+      "expanded_key_sha256": "f2b12e5b460312bec61514420282dbdf894c14919e716466cc30147b12364684",
+      "numeric_values_parsed": 0
+    },
+    "I_MMS_POHANG_2020_2024": {
+      "expanded_key_sha256": "6587956bd8110a44ba6d0518885daf041cac9a7188e15aba0d2c18a0771e8ecf",
+      "numeric_values_parsed": 0
+    },
+    "MMS_CLASSIFICATION_TOTALS": {
+      "missing": 0,
+      "numeric_like": 15735,
+      "numeric_values_parsed": 0,
+      "other_token": 0,
+      "suppression_dash": 0,
+      "suppression_ellipsis": 0,
+      "suppression_x": 7448
+    },
+    "S_GRVA_REAL_2019_2023": {
+      "expanded_key_sha256": "11c8e9bedbe090364201f2d6315ced50ed904894416ee1db29f4de03ca18e88a",
+      "numeric_values_parsed": 0,
+      "stable_parent_regions": 5
+    },
+    "S_MMS_SUCCESSOR_2020_2024": {
+      "expanded_key_sha256": "f2b12e5b460312bec61514420282dbdf894c14919e716466cc30147b12364684",
+      "numeric_values_parsed": 0
+    },
+    "T_SIDO_GRDP_2015_2025": {
+      "complete_blocks": 2618,
+      "expanded_key_sha256": "83f81df56fe86c8ca3b79543f11f7cf43444e92fd9d512822f45654fcce7bd83",
+      "incomplete_blocks": 0,
+      "numeric_values_parsed": 0,
+      "source_family_count": 1
+    }
+  },
+  "schema_key_value_access_contract": {
+    "key_columns_read": true,
+    "metric_rows": 0,
+    "model_fit_count": 0,
+    "numeric_unlock": false,
+    "numeric_value_conversion_count": 0,
+    "numeric_value_storage_count": 0,
+    "scope": "SCHEMA_KEY_EXPANSION_PRE_AUTH_ONLY",
+    "target_value_aggregation_count": 0,
+    "value_text_lexically_classified": true
+  },
+  "schema_version": "phase290_sol_lock_1_schema_only_v1",
+  "semantic_contract": {
+    "actual_parser_runs": 1,
+    "archive_decompression_runs": 0,
+    "axis_numeric_status": {
+      "industry": "NOT_ESTIMABLE_SCHEMA",
+      "spatial": "NOT_ESTIMABLE_SCHEMA",
+      "temporal": "EXECUTED_LIMITED_LATEST_REVISED_WITHIN_FAMILY"
+    },
+    "clean_confirmation_created": false,
+    "final_cube_modified": false,
+    "five_percent_claim_created": false,
+    "joint_numeric_authorized": false,
+    "legacy16_rows_used": 0,
+    "lock_id": "PHASE290_SOL_LOCK_1",
+    "lock_status": "GO_FOR_CONTRACT_SCHEMA_IMPLEMENTATION_AND_SYNTHETIC_TESTS_ONLY",
+    "metric_rows": 40,
+    "numeric_authorized": false,
+    "numeric_status": "ROUTE_LEVEL_LIMITED_NUMERIC_EXECUTED",
+    "official_fit_attempt_count": 95249,
+    "outer_result_rows": 33320,
+    "performance_claim_created": false,
+    "phase": 290,
+    "phase279_modified": false,
+    "schema_version": "phase290_sol_lock_1_schema_only_v1",
+    "shadow_cube_created": false,
+    "spec_evaluation_count": 700
+  },
+  "semantic_contract_sha256": "1a4b83526d875a30156c32a51c3cd07f6c986b0cd8e08fe38cbb5637f03f18de",
+  "shadow_cube_created": false,
+  "spec_evaluation_count": 700,
+  "synthetic_implementation_receipt": {
+    "annual_constraint_tolerance": 1e-08,
+    "candidates": [
+      "T0",
+      "T1",
+      "T2",
+      "T3",
+      "T4"
+    ],
+    "official_actual_executed": false,
+    "synthetic_only": true,
+    "t4_alpha_zero_alias_verified": true
+  }
+}
