@@ -1,0 +1,2 @@
+﻿metric_id,status,numeric_value,unit,evaluation_rows,independent_holdout_count,reason
+phase287_performance_evaluation,NOT_ESTIMABLE,,,0,0,H1 independent outcome PASS count is zero; no performance route was authorized

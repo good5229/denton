@@ -1,0 +1,99 @@
+{
+  "agent_memo_hashes": {
+    "reports/phase287_agent_council/cross_reviews/alternative_route_scout__on__official_outcome_scout.md": "a492e6bb088f471739dd0eed9c0b096430cc88d5895fb5057c2373e5519a74dd",
+    "reports/phase287_agent_council/cross_reviews/buildinghub_ingestion_auditor__on__repo_lineage_explorer.md": "34ce5f0a1a36cfe0be77b2674505a0401198e018c659d0bd4d93d6c5450e3c17",
+    "reports/phase287_agent_council/cross_reviews/data_provenance_vintage_guard__on__validation_preregistration_auditor.md": "559a4f3dd9de9bf241faa565c0d469f56258c66a2cab4e58be1b0e4a1315cc73",
+    "reports/phase287_agent_council/cross_reviews/f37_service_area_specialist__on__regional_accounts_methodologist.md": "7ad2eabf2269990580fe8a2e1c5a7233ba3b9f4d21ac9bb469f325b631101f4a",
+    "reports/phase287_agent_council/cross_reviews/f41_construction_specialist__on__regional_accounts_methodologist.md": "bca5d2b61ccc63b74657fe5351fee2f96f1077a125fd721e6ba52a65ad859990",
+    "reports/phase287_agent_council/cross_reviews/official_outcome_scout__on__alternative_route_scout.md": "8f72d3ff39fae2c427f35d9b36287328c5b0eef2a27e99a2eea34b3fb4136c10",
+    "reports/phase287_agent_council/cross_reviews/official_outcome_scout__on__spatial_ksic_crosswalk_auditor.md": "273034dcfb4e48984b6358b2a6413b37c9b8caa77ec1d8939a8edcc32ba7970b",
+    "reports/phase287_agent_council/cross_reviews/regional_accounts_methodologist__on__f37_service_area_specialist.md": "03e0e6aec64677086dfe4052e5464fb7c5b3010799aa4c5fb1e7651182468593",
+    "reports/phase287_agent_council/cross_reviews/regional_accounts_methodologist__on__f41_construction_specialist.md": "61c4ebd5bb64bc82ce30d92a134d80f2798a46b18c5115803145bc73486e6bb0",
+    "reports/phase287_agent_council/cross_reviews/repo_lineage_explorer__on__buildinghub_ingestion_auditor.md": "dbddd8272dcb05a9a06b3894912457a12d8711611cf75a479676d469353c893e",
+    "reports/phase287_agent_council/cross_reviews/spatial_ksic_crosswalk_auditor__on__official_outcome_scout.md": "1baaf1cc4c1cbf0c5131c2d2398374ea36d8b0c9ff9aa6bcccae554b328b02e0",
+    "reports/phase287_agent_council/cross_reviews/validation_preregistration_auditor__on__data_provenance_vintage_guard.md": "2dd1d366c3976315853156a7d72fa18423aeb997656cb459ff3a30b6d1bb2d85",
+    "reports/phase287_agent_council/delta_phase52_complete/buildinghub_ingestion_auditor.md": "43a29e69cefb327ec3b8b457c1f206c6bf6e00f4d17e957b2969c0a877b7f8bc",
+    "reports/phase287_agent_council/delta_phase52_complete/data_provenance_vintage_guard.md": "6ecc4c94d53a809268e855552d75a53904a8f2fedb7311c9e2b10b645566d821",
+    "reports/phase287_agent_council/delta_phase52_complete/repo_lineage_explorer.md": "fae91dec5b87ae2b7af176d9b55b638b159cad742b03e9c7c1b2be9caf3d12ee",
+    "reports/phase287_agent_council/final_route_decision.md": "bc123997a402f9bae255a6a27cf7af2f1a3c8cace65a80f2fb826266d35b2429",
+    "reports/phase287_agent_council/round_0/alternative_route_scout.md": "886f95f7841b25c8fcde8936b2ac2eee70da72c401b47bde517b386ff3932b56",
+    "reports/phase287_agent_council/round_0/buildinghub_ingestion_auditor.md": "ac2740a5898ce6a850b6fa30944f6357a48c4e25bafdb4e968d2a26f2b59bc48",
+    "reports/phase287_agent_council/round_0/data_provenance_vintage_guard.md": "e947677d85de322f3d0f21279c5eb919b7365b62e3e289e297b368826b03d8b0",
+    "reports/phase287_agent_council/round_0/f37_service_area_specialist.md": "2c292b438f685acea2d8694b422d0c823cedc80355d2e5f31d629d3374bd6ac4",
+    "reports/phase287_agent_council/round_0/f41_construction_specialist.md": "78d32758fbb1a348f681f07c6b6e55b3e09879a61e5679e970cb01e12b805a45",
+    "reports/phase287_agent_council/round_0/official_outcome_scout.md": "972f8c097f6be77055405f446913a8d346f99e0c6ca4dc7a124b33ee421c85d6",
+    "reports/phase287_agent_council/round_0/regional_accounts_methodologist.md": "e24eda89eee6665af691982ba02c3389657c5a279e9e6cfb924e51788b906656",
+    "reports/phase287_agent_council/round_0/repo_lineage_explorer.md": "8dc2c7d01eae7a8c4aec25ad66c02d6a36cf492338709261b5b539ee8757e918",
+    "reports/phase287_agent_council/round_0/spatial_ksic_crosswalk_auditor.md": "849fb7c7768426647f068e84ca88d963a0fb8b0e6994171817d2bcf4f20799e3",
+    "reports/phase287_agent_council/round_0/validation_preregistration_auditor.md": "e14fc3294a344ee74836683bd21a85bfbba71e7ed8ce98b539a8f7bfafaa2535",
+    "reports/phase287_agent_council/sol_decision_round_2.md": "5c6ccb382c4bbd1fe6a8f2e95ba27f415fe1ad82687eb295c9bbfa3ea36dfa5a"
+  },
+  "executed_at": "2026-08-11T14:56:59.237330+09:00",
+  "execution_datetime": "2026-08-11T14:56:59.237330+09:00",
+  "git_commit_hash": "724fe37ac4369781d4fd6511bb9a658e200a9931",
+  "git_head": "724fe37ac4369781d4fd6511bb9a658e200a9931",
+  "input_hashes": {
+    "data/processed/phase287_buildinghub/execution_manifest.json": "9778e6b14a89f76c2aafb4048107d1f3819e417e51f39af21f3728fc5b3f88be",
+    "data/processed/phase287_candidate_registry.csv": "1c7fa71c0c643e212554a2ab00792e81ac2d530b66ac7c62dbb36c16f0fda9c9",
+    "data/processed/phase287_city_eligibility_registry.csv": "93760dc804f9231dabc1c1a57ad6dfcc4e23680e2506ac96c5c44547f135bb69",
+    "data/processed/phase287_outcome_source_registry.csv": "2d91366d10d9afc6d8a1a062319fd6c70ebad4b7fa347f7cff01f8866bd39fc7",
+    "data/processed/phase287_source_ledger.csv": "34fea4e64bf1a7916365d182d79c73d7f0a77351cd4240391d60d422c8d977cd",
+    "reports/phase287_agent_council/final_route_decision.md": "bc123997a402f9bae255a6a27cf7af2f1a3c8cace65a80f2fb826266d35b2429",
+    "reports/phase287_official_data_request_spec.md": "4d07c26796c26a1c6967387960fae401359639e274e637e2f0fc8f531f7a7ffd",
+    "reports/phase287_outcome_availability_audit.md": "bcf95fd3461d7c34cdb50b623d7384352e8d87116ae49f4259fc75389ef9250c",
+    "reports/phase287_preregistration.md": "166d004c3adc1450f67c3b800848e5d947fd6032ccb35dd7d49cce5c0dcb8299",
+    "reports/red_team_review_287.md": "d0e4637e8c4b9a021035267a8313d4cea98a0b19eace631dd941951d91a92d03",
+    "reports/reproducibility_git_audit_287.md": "4c863e7ef87ead1e633fcaa212ba95e503fce80c2442aaf7f2d03145db13b673",
+    "scripts/run_phase287_pohang_independent_validation.py": "a7b16a30bca3edda721e32a79d2e9676c8c35436e3123fdbc09fd013787f1d45",
+    "scripts/verify_phase287_buildinghub_complete_reingestion.py": "6c86ea250c6846182281ac4aba43046d9260c523765996185615635fd768deeb",
+    "scripts/verify_phase287_pohang_independent_validation.py": "4959bae9dfc33dab70aecdf29e6bdafb738cc9a1adf7c633b9de261c35bb3645",
+    "tests/test_phase287_buildinghub_pagination.py": "d218c09fd29961bbe2aee9c08c496b56fbb830cac4386fb32807d22b424fde45"
+  },
+  "library_versions": {
+    "pytest": "9.1.1"
+  },
+  "numeric_evaluation_authorized": false,
+  "output_hashes": {
+    "data/processed/phase287_independent_validation_decision.json": "557e63f40b43e28e1a9188270a1958b0295a8e5dd535fc61880c53e4702764d5",
+    "data/processed/phase287_metrics.csv": "6e5e5c914d524a54e2504e9c346b1b93af5e135e2daee8c1359be35b8c62d2ff",
+    "data/processed/phase287_predictions.csv": "4e5a5e45aa5831f196797accd4a099632e3b738a4190ce3c3fa66c67829af663",
+    "reports/partial_statistics_estimation_phase287_pohang_independent_validation.md": "fb47077e03e9c88b9816fcfa20e04762a85b582a08b6d4701dd559e98693fb13"
+  },
+  "phase": 287,
+  "preregistration_hash": "166d004c3adc1450f67c3b800848e5d947fd6032ccb35dd7d49cce5c0dcb8299",
+  "preregistration_status": "SKELETON_NOT_CONFIRMATORY",
+  "python_version": "3.10.2",
+  "random_seed": null,
+  "reference_periods": [
+    "annual business survey and quinquennial economic census described",
+    "annual reference year",
+    "annual; sales availability documented from 2016 reference year",
+    "current administrative geography metadata",
+    "depends on approved survey and reference year",
+    "multiple published editions; table-level reference period not opened",
+    "quinquennial economic-census reference years"
+  ],
+  "release_dates": [
+    "not verified"
+  ],
+  "retrieval_dates": [
+    "2026-08-11"
+  ],
+  "revision_dates": [
+    "not verified"
+  ],
+  "run_id": "phase287_fail_closed_independent_validation",
+  "semantic_decision_hash": "ef7969dab460f960eab1ba97e15f0d0dbf7bbd80f66f22596de485677955ba36",
+  "source_urls": [
+    "https://ansan.go.kr/stat/common/cntnts/selectContents.do?cntnts_id=C0001013",
+    "https://bis.pohang.go.kr/portal/contents.do?mid=0403020000",
+    "https://kosis.kr/civilComplaint/qnaDetail.do?boardIdx=20845",
+    "https://kosis.kr/civilComplaint/qnaDetail.do?boardIdx=20925",
+    "https://kosis.kr/civilComplaint/qnaDetail.do?boardIdx=23408",
+    "https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1K52D08&conn_path=I2",
+    "https://mdis.kostat.go.kr/data/MDIS_aducation%28focus_of_business%29.pdf",
+    "https://mdis.kostat.go.kr/data/RDC_guide.pdf",
+    "https://www.jeonju.go.kr/data/main/content.do?cmsid=101030400000"
+  ],
+  "target_actual_opened": false
+}
