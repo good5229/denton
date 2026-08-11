@@ -1,0 +1,645 @@
+
+
+
+
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge;">
+    <meta name="viewport"
+          content="width=device-width, height=device-height, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0">
+    <title>우리 동네 하수도 | 하수도 정보 시스템</title>
+    <link rel="icon" href="/egis/public-assets/favicon_io/favicon.ico;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"/>
+
+    
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/pretendard/1.3.8/variable/pretendardvariable-dynamic-subset.min.css"
+          integrity="sha512-VGtW1JoZuvVenEODZQwMQ+8wtlI+W4MZ5rc3x+FLLbchLkNRGiqdBXmWrcygo1eLBwDFkRRWEk2a1l40VkkGLA=="
+          crossorigin="anonymous" referrerpolicy="no-referrer"/>
+    <link href="//cdn.jsdelivr.net/gh/wan2land/d2coding/d2coding-ligature-subset.css" rel="stylesheet"/>
+
+    <link rel="stylesheet" href="/egis/public-assets/bootstrap-5.3.2/dist/css/bootstrap.min.css;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"/>
+    <link rel="stylesheet" href="/egis/public-assets/fontawesome-free-6.5.1-web/all.min.css;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"/>
+    <link rel="stylesheet" href="/egis/public-assets/rsmapjs/core/ol4/ol.css;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"/>
+    <link rel="stylesheet" href="/egis/public-assets/ol-ext-master/ol-ext.min.css;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"/>
+    <link rel="stylesheet" href="/egis/public-assets/select2/select2.min.css;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"/>
+    <link rel="stylesheet" href="/egis/js/lib/slick/slick.css;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"/>
+    <link rel="stylesheet" href="/egis/js/lib/slick/slick-theme.css;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"/>
+    <link rel="stylesheet" href="/egis/public-assets/select2/select2.min.css;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"/>
+    <link rel="stylesheet" href="/egis/public-assets/rsmapjs/public-script/my-hasudo-style.css;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"/>
+    <link rel="stylesheet" href="/egis/public-assets/rsmapjs/RsMapDrawTool/RsMapDrawTool.css;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"/>
+
+    <script src="/egis/js/libs/jquery/jquery-3.7.1.min.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+
+    <script src="/egis/js/lib/proj4js/dist/proj4.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+    <script src="/egis/js/lib/sortablejs/Sortable.min.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+    <script src="/egis/js/lib/slick/slick.min.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+    <script src="/egis/js/libs/html2canvas/html2canvas.min.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+    <script src="/egis/public-assets/shim.min.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+    <script src="/egis/public-assets/xlsx.full.min.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+    <script src="/egis/public-assets/fontawesome-free-6.5.1-web/all.min.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+    <script src="/egis/public-assets/bootstrap-5.3.2/dist/js/bootstrap.bundle.min.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+    <script src="/egis/public-assets/rsmapjs/core/ol4/ol-debug.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+    <script src="/egis/public-assets/ol-ext-master/ol-ext.min.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+    <script src="/egis/public-assets/select2/select2.full.min.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+    <script src="/egis/public-assets/chart.js-4.4.1/chart.umd.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+
+
+    <script src="/egis/public-assets/uuidv4/uuidv4.min.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+    <script src="/egis/public-assets/SLDReader-0.3.1/dist/sldreader.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+    <script src="/egis/public-assets/js-cookie/js.cookie.min.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+    <script src="/egis/public-assets/exif-reader/exif-reader-min.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+    <script src="/egis/public-assets/rsmapjs/core/RsMapCoreLite.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+    <script src="/egis/public-assets/rsmapjs/RsMapDrawTool/RsMapDrawTool.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+
+    <script src="//dapi.kakao.com/v2/maps/sdk.js?appkey=cec5dc5b075ff109abaab6369e5ddd81&libraries=services"></script>
+</head>
+<body>
+<div id="bg-blur"></div>
+<div id="mainMap"></div>
+<div class="absolute-tab">
+    <div class="panel hasudo-main">
+        <div class="theme-color" id="loading-content" role="tabpanel" tabindex="0">
+            <div class="spinner-grow" role="status">
+              <span class="visually-hidden">Loading...</span>
+            </div>
+        </div>
+        <div class="tab-wrap" style="display: none">
+            <ul class="nav nav-pills nav-justified mb-2" id="tab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link rounded-pill active" id="hasudo-tab" data-bs-toggle="pill"
+                            data-bs-target="#hasudo-tab-content" type="button" role="tab">
+                        <i class="fa-solid fa-faucet-drip me-2"></i>내 정보
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link rounded-pill" id="facility-tab" data-bs-toggle="pill"
+                            data-bs-target="#facility-tab-content" type="button" role="tab">
+                        <i class="fa-solid fa-magnifying-glass me-2"></i>시설 검색
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link rounded-pill" id="juso-tab" data-bs-toggle="pill"
+                            data-bs-target="#juso-tab-content" type="button" role="tab">
+                        <i class="fa-solid fa-magnifying-glass-location me-2"></i>위치 검색
+                    </button>
+                </li>
+            </ul>
+            <div class="tab-content" id="tabContent">
+                <div class="tab-pane fade show active" id="hasudo-tab-content" role="tabpanel"
+                     tabindex="0">
+                    <div class="tab-title w-100" id="my-location">
+                    </div>
+                    <div id="my-location-detail">
+                        <div class="location-style" id="my-sido"></div>
+                        <div class="chevron"><i class="fa-solid fa-chevron-right"></i></div>
+                        <div class="location-style" id="my-gugun"></div>
+                        <div class="chevron"><i class="fa-solid fa-chevron-right"></i></div>
+                        <div class="location-style" id="my-li"></div>
+                    </div>
+                    <div class="" id="is-hasudo-sector">
+                        <div class="placeholder text-center w-100">
+                        </div>
+                    </div>
+                    <div class="mb-2 text-center" id="warning-message">
+                      <span class="theme-color" id="warning-span" style="font-weight: 700">
+                          <i class="fa-solid fa-circle-exclamation"></i>
+                          주의사항
+                      </span>
+                    </div>
+                    <div id="info-list">
+                        <div id="myHasudoCarousel" class="carousel carousel-dark slide" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item info-style active">
+                                    <div>처리량</div>
+                                    <div>65,000 톤/일</div>
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#myHasudoCarousel"
+                                    data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon carousel-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#myHasudoCarousel"
+                                    data-bs-slide="next">
+                                <span class="carousel-control-next-icon carousel-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="facility-tab-content" role="tabpanel"
+                     tabindex="0">
+                    <form class="wrap-content mb-0" id="wrap-content">
+                        <div class="search-wrap">
+                            <label for="cboGubun" class="search-type-name">구분</label>
+                            <select class="search-value" id="cboGubun" name="cboGubun" style="height: 38px;">
+                                <option value="01">행정별</option>
+                                <option value="02">유역별</option>
+                                <option value="03">환경청별</option>
+                            </select>
+                        </div>
+                        <div class="search-wrap">
+                            <label for="cboSido" class="search-type-name">시도</label>
+                            <select class="search-value" id="cboSido" name="cboSido">
+                                <option value="">전체</option>
+                            </select>
+                        </div>
+                        <div class="search-wrap">
+                            <label for="cboGugun" class="search-type-name">시구군</label>
+                            <select class="search-value" id="cboGugun" name="cboGugun">
+                                <option value="">전체</option>
+                            </select>
+                        </div>
+                        <div class="search-wrap" style="display: none;">
+                            <label for="cboRvbsn" class="search-type-name">권역</label>
+                            <select class="search-value" id="cboRvbsn" name="cboRvbsn">
+                                <option value="">전체</option>
+                            </select>
+                        </div>
+                        <div class="search-wrap" style="display: none;">
+                            <label for="cboLgbsn" class="search-type-name">단위유역</label>
+                            <select class="search-value" id="cboLgbsn" name="cboLgbsn">
+                                <option value="">전체</option>
+                            </select>
+                        </div>
+                        <div class="search-wrap" style="display: none;">
+                            <label for="cboMdmbsn" class="search-type-name">중권역</label>
+                            <select class="search-value" id="cboMdmbsn" name="cboMdmbsn">
+                                <option value="">전체</option>
+                            </select>
+                        </div>
+                        <div class="search-wrap" style="display: none;">
+                            <label for="cboGvr" class="search-type-name">환경청별</label>
+                            <select class="search-value" id="cboGvr" name="cboGvr">
+                                <option value="">전체</option>
+                            </select>
+                        </div>
+                        <div class="search-wrap mb-2">
+                            <label for="cboCpc" class="search-type-name">용량별</label>
+                            <div class="search-value-unique">
+                                <div class="s-row d-flex mb-1" style="gap: 8px;">
+                                    <input class="form-control w-50" type="text" name="cpc" value="500" readonly/>
+                                    <input type="hidden" name="cpc2" value="500"/>
+                                    <select class="search-value" id="cboCpc" name="cboCpc"
+                                            style="width: 50%; height: 38px;">
+                                        <option value="01" selected>이상</option>
+                                        <option value="02">미만</option>
+                                        <option value="">전체</option>
+                                        <option value="99">입력</option>
+                                    </select>
+                                </div>
+                                <div class="s-row d-flex" style="gap: 8px;">
+                                    <input class="form-control" placeholder="이상" name="cboCpcSt" id="cboCpcSt" type="number"
+                                           min="0"
+                                           value="" readonly/>
+                                    <input class="form-control" placeholder="미만" name="cboCpcEd" id="cboCpcEd" type="number"
+                                           min="0"
+                                           value="" readonly/>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="search-wrap">
+                            <label for="cboFtrStat" class="search-type-name">시설상태</label>
+                            <select class="search-value" id="cboFtrStat" name="cboFtrStat">
+                                <option value="">전체</option>
+                                <option value="00" selected="selected">가동중</option>
+                                <option value="01">가동중지</option>
+                                <option value="02">시설폐쇄</option>
+                            </select>
+                        </div>
+                        <div class="search-wrap">
+                            <label for="cboFtrGubun" class="search-type-name">시설구분</label>
+                            <select class="search-value" id="cboFtrGubun" name="cboFtrGubun">
+                                <option value="">전체</option>
+                            </select>
+                        </div>
+                        <div class="search-wrap">
+                            <label for="cboFtrYn" class="search-type-name">총인여부</label>
+                            <select class="search-value" id="cboFtrYn" name="cboFtrYn">
+                                <option value="">전체</option>
+                                <option value="Y">예</option>
+                                <option value="N">아니오</option>
+                            </select>
+                        </div>
+                        <div class="search-wrap">
+                            <label for="cboGisYn" class="search-type-name">위치정보</label>
+                            <select class="search-value" id="cboGisYn" name="cboGisYn">
+                                <option value="">전체</option>
+                                <option value="Y" selected="selected">있음</option>
+                                <option value="N">없음</option>
+                            </select>
+                        </div>
+                        <div class="search-wrap">
+                            <label for="bscFctNm" class="search-type-name">시설명</label>
+                            <input class="form-control w-75" id="bscFctNm" name="bscFctNm" type="text" value=""/>
+                            <input class="form-control" name="bscFctCd" type="hidden" value=""/>
+                        </div>
+                        <div class="search-wrap mb-3" data-toggle="buttons">
+                            <div class="search-type-name">분류기준</div>
+                            <div class="w-75  btn-group" role="group">
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+                                
+
+                                <input type="radio" class="btn-check" name="srctype" id="option1" value="01"
+                                       autocomplete="off"
+                                       checked>
+                                <label class="btn btn-outline-primary w-50" for="option1"><i
+                                        class="fa-regular fa-object-group me-2"></i>그룹핑</label>
+                                <input type="radio" class="btn-check" name="srctype" id="option2" value="02"
+                                       autocomplete="off">
+                                <label class="btn btn-outline-primary w-50" for="option2"><i
+                                        class="fa-solid fa-filter me-2"></i>개별시설물</label>
+                            </div>
+                        </div>
+                        <div class="search-wrap mb-0">
+                            <button class="btn btn-outline-primary font-weight-bold w-50 me-2" type="button"
+                                    id="search-button">
+                                <i class="fa-solid fa-magnifying-glass me-2"></i>검색
+                            </button>
+                            <button class="btn btn-outline-secondary font-weight-bold w-50" type="button" id="reset-button">
+                                <i
+                                        class="fa-solid fa-rotate-left me-2"></i>초기화
+                            </button>
+                        </div>
+
+                        
+                    </form>
+                </div>
+                <div class="tab-pane fade" id="juso-tab-content" role="tabpanel" tabindex="0">
+                    <div class="w-100 d-flex mb-2">
+                        <input type="text" class="form-control w-75 me-2" id="address-search-input"
+                               placeholder="주소를 입력하세요.">
+                        <button type="button" class="btn btn-outline-primary w-25" id="address-search-button">검색
+                        </button>
+                    </div>
+                    <div id="address-search-result">
+                        <p id="address-result-none">검색결과가 없습니다.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="panel hasudo-sub">
+        <div class="tab-title pb-1">
+            <i class="fa-solid fa-circle-info me-2"></i>자주 찾는 정보
+        </div>
+        <!-- HTML !-->
+        <ul class="list-group list-group-flush" id="layer-list">
+        </ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!--<div class="button-group mb-2">
+            <button class="button-38" role="button" lygide="J21" lygnam="2021년" lysnam="V_INGU_SIDO_2021_AS" lyside="LYS0064" lysexp="시도인구통계">인구통계</button>
+            <button class="button-38" role="button" lygide="J21" lygnam="2021년" lysnam="V_CHRGE_2021_AS" lyside="LYS0088" lysexp="시도요금현실화율">요금현실화율</button>
+        </div>
+        <div class="button-group">
+            <button class="button-38" role="button" lygide="J21" lygnam="2021년" lysnam="V_SUPPLY_2021_AS" lyside="LYS0085" lysexp="시도보급률">보급률</button>
+        </div>-->
+    </div>
+    <div class="fold-btn"><i class="fa-solid fa-chevron-up"></i></div>
+</div>
+
+<div class="offcanvas offcanvas-start" data-bs-scroll="true" data-bs-backdrop="false" tabindex="-1" id="offcanvas">
+    <div class="offcanvas-header wrap-header">
+        <span>시설 검색결과</span>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+        <ul id="search-result-list" style="padding: 0px;"></ul>
+    </div>
+</div>
+
+<div class="search-result-panel">
+    
+    <div class="tool-group">
+        <!-- <button type="button"
+                data-bs-toggle="modal"
+                data-bs-target="#report-modal"
+                class="btn btn-sm btn-outline-primary tool-button"
+                id="report-hasudo-sisul" style="font-size: 0.75rem">
+            <span>불편접수</span>
+        </button> -->
+
+        <button type="button" class="btn btn-sm btn-light tool-button" id="getMyLocation"><i
+                class="fa-solid fa-location-arrow"></i>
+        </button>
+        <button type="button" class="btn btn-sm btn-light tool-button mobile-none" id="zoomin"
+                style="border-bottom-left-radius: 0 !important; border-bottom-right-radius: 0 !important;"><i
+                class="fa-solid fa-plus"></i></button>
+        <button type="button" class="btn btn-sm btn-light tool-button mobile-none" id="zoomout"
+                style="border-top-left-radius: 0 !important; border-top-right-radius: 0 !important; margin-top: -6px;">
+            <i class="fa-solid fa-minus"></i>
+        </button>
+        <button type="button" class="btn btn-sm btn-light tool-button" id="image-save"><i
+                class="fa-solid fa-file-image"></i>
+        </button>
+    </div>
+</div>
+
+<div class="search-panel" id="search-panel" style="display: none;">
+    
+    <div class="panel-wrap">
+        <div class="wrap-header">
+            <span>시설검색</span>
+            <button type="button" class="btn-close" aria-label="Close"></button>
+        </div>
+    </div>
+</div>
+
+<div id="report-overlay" title="접수된 주민불편신고"></div>
+
+<div id="juso-search-overlay" class="overlay" style="display: none">
+    <div style="width: 400px;">
+        <div class="mb-1 d-flex justify-content-between align-items-center" id="juso-table-title"></div>
+        <table id="juso-table-content" class="table table-striped table-bordered m-0 text-center"
+               style="font-size: 14px; font-weight: 500; border: 1px solid #ababab;">
+            <tr>
+                <td>처리구역</td>
+                <td>처리량</td>
+                <td>처리시설명</td>
+                <td>총인시설여부</td>
+            </tr>
+            <tr>
+                <td id="td-adpNam" class="text-right"></td>
+                <td id="td-fctCpc" class="text-right"></td>
+                <td id="td-bscFctNm"></td>
+                <td id="td-bodAve" class="text-right"></td>
+            </tr>
+            <tr>
+                <td>하수도요금</td>
+                <td>가동률</td>
+                <td>보급률</td>
+                <td>노후관로 비율</td>
+            </tr>
+            <tr>
+                <td id="td-avrgUntpc" class="text-right"></td>
+                <td id="td-flwAve" class="text-right"></td>
+                <td id="td-pblswrgPopltnSuprt" class="text-right"></td>
+                <td id="td-oldExtnPer" class="text-right"></td>
+            </tr>
+        </table>
+    </div>
+</div>
+
+<div class="modal" id="warning-modal" tabindex="-1" style="font-weight: 600">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-body">
+                <div>
+                    하수처리구역 온라인지도서비스는 일부 지역에 한해 서비스를 제공하고 있습니다.
+                    앞으로 지속적으로 업데이트하여 서비스를 확대하도록 하겠습니다.<br>
+                    <div class='theme-color'>
+                        ✅ <b><span class="today-info"></span> 549개 처리구역 서비스 중</b><br>본 서비스에서 제공하는 하수처리구역은
+                        하수도 정비계획에 의한 계획으로 실제와 다를 수 있으며 법적효력이 없습니다.
+                        하수처리구역 포함 여부에 대한 최종 확인은 관할 지자체에 문의하시기 바랍니다.
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline-dark" data-bs-dismiss="modal">확인</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- 주민신고용 모달창 -->
+<div class="modal fade" id="report-modal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h1 class="modal-title fs-4 fw-bold theme-color" id="report-modal-title"><i
+                        class="fa-solid fa-headset me-2"></i>주민 불편 접수</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" id="report-modal-body">
+
+
+
+
+
+                <div class="form-floating mb-3">
+                  <select class="form-select" id="rpt_type" name="rpt_type"></select>
+                  <label for="rpt_type">신고유형을 선택하세요.</label>
+                </div>
+                <div class="form-floating mb-3">
+                    <textarea class="form-control" placeholder="신고내용을 남겨주세요." id="reporter-content" name="rpt_con"
+                              style="min-height: 120px;"></textarea>
+                    <label for="reporter-content">신고내용</label>
+                </div>
+                <div class="mb-3">
+                    <label for="formFileMultiple" class="form-label mb-1">이미지 선택 (* 주변 환경이 보이는 사진)</label>
+                    <input class="form-control" type="file" id="formFileMultiple" name="rpt_files"
+                           accept="image/png, image/jpeg, image/jpg" multiple>
+                </div>
+                <div class="input-group mb-3">
+                    <button class="btn btn-outline-primary" type="button" id="report-select-position"><i
+                            class="fa-solid fa-thumbtack me-2"></i>위치 입력
+                    </button>
+                    <input type="text" class="form-control" id="report-address" name="rpt_address" placeholder="도로명 주소"
+                           disabled style="border-top-right-radius: 0.25rem; border-bottom-right-radius: 0.25rem;">
+                    <input type="hidden" class="form-control" id="report-x-position" name="x_pos" placeholder="X좌표"
+                           disabled>
+                    <input type="hidden" class="form-control" id="report-y-position" name="y_pos" placeholder="Y좌표"
+                           disabled>
+                </div>
+
+
+
+
+
+
+
+
+
+                <div class="form-check">
+                    <input class="form-check-input not-valid" type="checkbox" value="" id="report-agree-check">
+                    <label class="form-check-label" for="report-agree-check"> (필수) 사진 파일 또는 입력된 위치정보는 수집되며, 이에 동의합니다.</label>
+                </div>
+                <div class="ps-4 theme-color" style="font-size: 14px;">* 이외의 정보는 수집하지 않습니다.</div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline-primary w-25" id="report-submit">완료</button>
+                <button type="button" class="btn btn-outline-dark w-25" data-bs-dismiss="modal">닫기</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="facility-info-modal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-body">
+                <div class="mb-2 theme-color" style="font-size: 20px;"><i class="fa-solid fa-check me-2"></i>시설 기본정보
+                </div>
+                <table class="table table-bordered mb-4" id="facility-info-modal-body"></table>
+                <div class="mb-2 theme-color" style="font-size: 20px;"><i class="fa-solid fa-check me-2"></i>시설 상세정보
+                </div>
+                <table class="table table-bordered mb-0" id="facility-detail-modal-body"></table>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline-dark" data-bs-dismiss="modal">닫기</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<button type="button" class="alert alert-light" id="report-indicator" role="alert">
+    원하는 지점에 위치 후<br>클릭하세요.<br><i class="fa-solid fa-hand-pointer mt-2"></i>
+</button>
+
+<div id="report-pointer"><i class="fa-solid fa-location-crosshairs fa-2x"></i></div>
+</body>
+
+<script>
+    var date = new Date();
+    var commentary = date.getUTCFullYear() + '년 ' + (date.getUTCMonth() + 1) + '월 현재,'
+    $('.today-info').text(commentary);
+
+    var content = `<div>
+                        하수처리구역 온라인지도서비스는 일부 지역에 한해 서비스를 제공하고 있습니다.
+                        앞으로 지속적으로 업데이트하여 서비스를 확대하도록 하겠습니다.<br>
+                        <div class='theme-color'>
+                            ✅<b>${commentary} 549개 처리구역 서비스 중</b><br>본 서비스에서 제공하는 하수처리구역은
+                            하수도 정비계획에 의한 계획으로 실제와 다를 수 있으며 법적효력이 없습니다.
+                            하수처리구역 포함 여부에 대한 최종 확인은 관할 지자체에 문의하시기 바랍니다.
+                        </div>
+                    </div>`
+
+    new bootstrap.Popover('#warning-span', {
+        trigger: 'hover focus',
+        customClass: 'warning-span',
+        content: content,
+        html: true
+    });
+
+    var isMobile = true;
+    var dict = null;
+
+    $(function () {
+        if (window.innerWidth >= 768) {
+            isMobile = false;
+        }
+
+        window.addEventListener("resize", function() {
+            isMobile = window.innerWidth < 768;
+
+            if (!isMobile) {
+                $('#tabContent').show();
+
+                if ($('#hasudo-tab').hasClass('active')) {
+                    $('.hasudo-sub').show();
+                }
+            }
+        });
+
+       /* var hasudoId = Cookies.get('hasudo-id');
+
+        if (hasudoId) {
+            return;
+        }
+
+        Cookies.set('hasudo-id', uuidv4(), {
+            expires: 3,
+        });*/
+
+        
+        
+        
+        
+        
+        
+
+        
+        
+
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+       /* $.ajax({
+        	url: '/egis/public-assets/dict.json;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3',
+        	dataType: 'JSON',
+            method: 'GET',
+            success: function (res) {
+            	var adjectives = res.adjectives;
+                var names = res.names;
+
+                var adjectivesPick = getRandomInt(adjectives.length);
+                var namesPick = getRandomInt(names.length);
+
+                console.log(adjectivesPick + ' ' + namesPick);
+
+                var newName = adjectives[adjectivesPick] + " " + names[namesPick];
+                Cookies.set('hasudo-name', newName, {
+                    expires: 3,
+                });
+            },
+        	error: function (e) {
+                alert('ID생성오류발생');
+                console.log(e);
+            }
+        })*/
+    });
+
+    function getRandomInt(max) {
+        var min = 0;
+
+        // Create byte array and fill with 1 random number
+        var byteArray = new Uint8Array(1);
+        window.crypto.getRandomValues(byteArray);
+
+        var range = max - min + 1;
+        if (byteArray[0] >= Math.floor(max / range) * range)
+            return getRandomInt(min, max);
+        return min + (byteArray[0] % range);
+    }
+</script>
+
+<script>
+    var geoServer = '../js/rsmapjs/core/RsMapCoreProxy.jsp?http://gis.hasudoinfo.or.kr/ws';
+    var imgGeoServer = '../js/rsmapjs/core/imageRsMapCoreProxy.jsp?http://gis.hasudoinfo.or.kr/ws';
+</script>
+<script src="/egis/public-assets/rsmapjs/public-script/main.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+<script src="/egis/public-assets/rsmapjs/public-script/most-layer-load.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+<script src="/egis/public-assets/rsmapjs/public-script/facility-search.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+
+<script src="/egis/public-assets/rsmapjs/public-script/toolbar-event.js;jsessionid=0RPQA6lasi9wSjOBgr1ZaYdnbKX3yhc2fuT1Jbu0JDyoz0s9T0VCKMqTIH2ETZTu.hwas1_servlet_engine3"></script>
+
+
+</html>
