@@ -469,3 +469,144 @@ Expected SHA는 항상 `be602f7e…e9b4`다. `git reset`, `git restore --staged`
 따라서 Phase290은 **성능 제한을 명시한 baseline-retained closure**로 commit 준비가 끝났다.
 최종 판정은 **`PASS_PRE_COMMIT`**이며, commit/push는 §9–12의 exact allowlist와 staged-11 보호
 절차를 지킬 때만 허용된다.
+
+## 14. Post-commit tracked-or-ignored compatibility delta — append-only
+
+### 14.1 발생 조건과 원인
+
+§10의 다섯 scoped commit은 다음 순서와 exact group으로 생성됐다.
+
+| order | commit | subject | paths |
+|---:|---|---|---:|
+| 1 | `0aa79eb` | `phase290: freeze development benchmark contracts` | 26 |
+| 2 | `cdc3c8d` | `phase290: add reproducible benchmark engine and schema audit` | 11 |
+| 3 | `8cd1aec` | `phase290: run frozen axis benchmarks` | 11 |
+| 4 | `472cef6` | `phase290: record transfer controls and execution manifest` | 8 |
+| 5 | `23589b4` | `phase290: finalize limited baseline-retained decision` | 6 |
+
+각 commit의 `git show --name-only`를 독립 확인했고 다섯 group의 disjoint union은 §9의 62-path
+allowlist와 정확히 같다. Commit 5에는 repository 기록인 `docs/dev-wiki/log.md`의 Phase290
+append-only section이 포함됐다. Nationwide staged 11은 어느 commit에도 들어가지 않았다.
+
+그러나 force-tracked data commit 이후 runner가 실패했다. 원인은 생성 data 자체나 성능 결과가
+아니라 `ignored_data_receipt()`가 모든 generated path에 `git check-ignore` 성공만 요구한 데 있다.
+Git은 `.gitignore` pattern과 일치하더라도 이미 tracked된 파일을 기본 `check-ignore` 결과에서
+제외한다. 즉 pre-commit에는 “untracked+ignored”라 PASS했던 exact data가 `git add -f` commit 후
+정상적으로 tracked되자 동일 runner가 FAIL하는 lifecycle 계약 결함이었다.
+
+### 14.2 수정의 최소성
+
+수정된 판단식은 각 generated path에 대해 다음과 같다.
+
+`valid = git_check_ignore(path) OR git_ls_files_error_unmatch(path)`
+
+따라서 허용되는 상태는 정확히 두 개다.
+
+1. 아직 commit 전이라 untracked이지만 repository `data/` 규칙으로 ignored인 상태.
+2. audited `git add -f` 이후 tracked인 상태.
+
+Untracked이면서 unignored인 output은 계속 fail-closed다. Result path universe, 후보, grid, fold,
+metric, control, protection 계약은 바꾸지 않았다.
+
+Post-commit compatibility patch의 code/data 범위는 다음 네 파일뿐이다.
+
+- `scripts/run_phase290_pohang_retrospective_multiresolution_operator_benchmark.py`:
+  tracked-or-ignored predicate 추가 및 fail message 수정.
+- `scripts/verify_phase290_pohang_retrospective_multiresolution_operator_benchmark.py`:
+  동일 receipt의 오류 문구만 tracked-or-ignored로 정정.
+- `tests/test_phase290_pohang_retrospective_multiresolution_operator_benchmark.py`:
+  post-commit tracked state regression test 1개 추가.
+- `data/processed/phase290_execution_manifest.json`:
+  새 code hash와 현재 committed HEAD/protection receipt로 runner가 재생성.
+
+본 append-only delta가 있는 `reports/reproducibility_git_audit_290.md`를 포함하면 후속 commit은
+정확히 위 네 path와 이 report, 총 **5 paths**인 단일 narrow compatibility fix여야 한다.
+
+### 14.3 Post-commit 재실행 영수증
+
+| 검증 | 결과 |
+|---|---|
+| Phase290 code/test 7개 `py_compile` | PASS |
+| targeted Phase290 pytest | **29 passed in 1.99s** |
+| full pytest | **278 passed in 14.87s** |
+| runner at tracked-data HEAD `23589b4` | PASS |
+| independent Phase290 verifier | PASS |
+| spatial/industry/temporal/transfer wrappers | 4/4 PASS status-only |
+| Phase283 accounting | PASS 27/27, max `4.657e-10` |
+| performance verifier | PASS; division `2.220e-16`, spatial `6.661e-16` |
+| submission verifier | PASS; rows 53, final WAPE `3.039491%` |
+| poster verifier | PASS; 594×841 mm, overlap 0 |
+| Phase288 verifier | PASS; numeric/accuracy rows 0, protected 26 |
+| `git diff --check` / cached check | PASS / PASS |
+
+Manifest의 generated-data receipt 16개는 모두 `true`다. 현재는 16개 모두 tracked 상태이며,
+runner가 그 상태를 재현했다. Regression test는 대표 tracked paths인 axis metrics와 execution
+manifest가 `True`로 수용되는지 검사한다.
+
+### 14.4 결과·결론 불변
+
+Runner 재실행 전후 핵심 result/report SHA-256은 다음과 같이 동일했다.
+
+| artifact | unchanged SHA-256 |
+|---|---|
+| temporal predictions | `4c2ac6c55a4eb5f5293b8921f303f581e52ef2a46e5a4920d60c321de12eb63b` |
+| axis metrics | `8b574ab9d7f28c4bd0c453117e9d682b864d453b3ee287f843ecbd94f330dcda` |
+| candidate grades | `6c9e8a4c5826ca03e37747130cc2dac2bda88b185aa79e6f0b03892c2a2c49e8` |
+| negative controls | `485444b64ce1ebb0e1ca7aec6ae32acd683f2c2b5276893ad2397bd7d641f5b6` |
+| temporal benchmark report | `7a3faa8f4401171a7a00feb0f048ef242ea0256401676cdc03a3d4847ae0a802` |
+| red-team | `84fbf1f305efcc42eda40e9e421220984cd70c3f3dc81d42f8e67d465f974768` |
+| Sol decision | `074daabedb0fdf1fe77728d0b577faafb876f9eecb3ad8c1096397c1e5c51c3f` |
+| final handoff | `ca2a466993248898e0acbc7eb922eea0929fb9319ef1f5dbfdd390476a4d9eca` |
+
+Execution manifest bytes는 의도적으로 바뀌었다. 변경은 새 runner/verifier/test code hashes,
+`git_head=23589b4...`, generated timestamp, 그리고 Commit 5에서 `docs/dev-wiki/log.md`가 tracked되어
+unrelated dirty receipt가 57개에서 56개로 줄어든 내용이다. `output_hashes`의 predictions,
+metrics, grades, controls는 위 hash 그대로다.
+
+성능 결론도 동일하다.
+
+- best: `T0 / BASELINE / RETAIN_BASELINE`
+- T4: `Grade C / RESEARCH_REFERENCE_ONLY`
+- candidate promotion: 없음
+- red-team ceiling:
+  `LATEST_REVISED_WITHIN_FAMILY_EXPOST_ALLOCATION_BENCHMARK + RETAIN_BASELINE`
+- fine/transfer/pseudo-real-time/5% claim: 계속 veto
+- final cube modified: `false`
+
+### 14.5 보호·Git 및 추가 commit 투명성
+
+- protected 26 map:
+  `f2045e9c7b91362aed5ba630838eb2187c241edf3274d201dd3eb5606d8e15d7`
+- P0 final cube:
+  `372abf8ac70386fdc6e17eaedf51ed1a2785c8191d58fbf957751461e5399f63`
+- P1 Phase279:
+  `b46500343d8fd4a48fc09842c69a0acc16b20999c2cf72b04cda8b794bdd21c3`
+- existing staged 11 restricted patch:
+  `be602f7ef2b3ee787e5063c8db02f4917f9177266bf5aab5d5174cb9af4be9b4`
+- extra staged paths: 0
+
+최초 계획은 5 commits였지만 post-commit lifecycle bug는 force-tracked 상태가 된 뒤에만
+재현됐다. 이를 숨기거나 기존 commit을 rewrite하지 않는다. 권장 다섯 commit 뒤에 다음 exact
+5-path **한 개의 narrow sixth commit**을 추가한다.
+
+1. `scripts/run_phase290_pohang_retrospective_multiresolution_operator_benchmark.py`
+2. `scripts/verify_phase290_pohang_retrospective_multiresolution_operator_benchmark.py`
+3. `tests/test_phase290_pohang_retrospective_multiresolution_operator_benchmark.py`
+4. `data/processed/phase290_execution_manifest.json`
+5. `reports/reproducibility_git_audit_290.md`
+
+Commit message 예시는 `phase290: support tracked generated-data receipts`다. Existing staged 11을
+보호하려면 §11과 같이 temporary index를 사용하거나, 위 다섯 exact path를 먼저 추가한 뒤 반드시
+`git commit --only -- <위 다섯 path>`를 사용한다. Manifest는 force-tracked data이므로 exact
+`git add -f -- data/processed/phase290_execution_manifest.json`만 허용한다. Commit 후 targeted 29,
+full 278, runner, verifier, wrappers, protection/staged hash를 한 번 더 확인한 뒤 push한다.
+
+### 14.6 최종 post-commit verdict
+
+이 delta는 pre/post-commit Git 상태 호환성을 복구하는 좁은 재현성 수정이며 성능 결과나 claim을
+변경하지 않는다. 테스트·runner·독립 verifier·legacy 회계·보호·Git receipt가 모두 통과했고
+추가 commit scope도 5 paths로 고정됐다.
+
+따라서 §1과 §13의 pre-commit 판정은 이 post-commit 감사로 갱신되며, 현재 최종 판정은
+**`PASS_PRE_PUSH`**다. 단, push 전에 위 exact 5-path sixth commit을 생성하고 post-commit
+checklist를 다시 통과해야 한다.

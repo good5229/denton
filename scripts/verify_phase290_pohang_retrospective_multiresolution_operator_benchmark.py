@@ -647,7 +647,7 @@ def verify_execution_outputs() -> Mapping[str, Any]:
     if set(manifest.get("code_hashes", {})) != set(CODE_PATHS):
         fail("code hash pathset drift")
     if any(value is not True for value in manifest.get("gitignored_data_paths", {}).values()):
-        fail("generated data ignore receipt failed")
+        fail("generated data tracked-or-ignored receipt failed")
     if set(manifest.get("forbidden_numeric_artifact_absence", {}).values()) != {True}:
         fail("forbidden numeric artifact receipt failed")
     access = manifest.get("schema_key_value_access_contract", {})

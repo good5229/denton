@@ -372,6 +372,14 @@ def test_stable_contract_forbids_numeric_and_final_mutation() -> None:
     assert contract["phase279_modified"] is False
 
 
+def test_generated_data_receipt_accepts_post_commit_tracked_state() -> None:
+    receipt = r.ignored_data_receipt([r.AXIS_METRICS, r.EXECUTION_MANIFEST])
+    assert receipt == {
+        r.rel(r.AXIS_METRICS): True,
+        r.rel(r.EXECUTION_MANIFEST): True,
+    }
+
+
 def test_independent_verifier_does_not_import_runner() -> None:
     verifier = (
         ROOT / "scripts/verify_phase290_pohang_retrospective_multiresolution_operator_benchmark.py"

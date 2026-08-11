@@ -2122,15 +2122,26 @@ def dependency_rows() -> list[dict[str, str]]:
 
 
 def ignored_data_receipt(paths: Iterable[Path]) -> dict[str, bool]:
+    """Confirm generated data are either tracked after commit or still ignored.
+
+    The pre-commit workspace reaches these files through the repository's
+    ``data/`` ignore rule.  After the audited ``git add -f`` commit, the same
+    paths are tracked and ``git check-ignore`` correctly stops matching them.
+    Both states are valid; an untracked and unignored output is not.
+    """
     receipt: dict[str, bool] = {}
     for path in paths:
-        proc = subprocess.run(
+        ignored = subprocess.run(
             ["git", "check-ignore", "-q", rel(path)], cwd=ROOT,
             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
         )
-        receipt[rel(path)] = proc.returncode == 0
+        tracked = subprocess.run(
+            ["git", "ls-files", "--error-unmatch", "--", rel(path)], cwd=ROOT,
+            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+        )
+        receipt[rel(path)] = ignored.returncode == 0 or tracked.returncode == 0
     if not all(receipt.values()):
-        raise ContractError("Phase290 generated data paths are not all gitignored")
+        raise ContractError("Phase290 generated data paths are neither tracked nor gitignored")
     return receipt
 
 

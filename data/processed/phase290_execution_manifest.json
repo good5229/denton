@@ -17,11 +17,11 @@
   "code_hashes": {
     "scripts/run_phase290_cross_panel_transfer.py": "06b4d935a82cdacaf675cdc955b046df73bb4992bf662ab092260426b6bfa8f2",
     "scripts/run_phase290_industry_benchmark.py": "e8456c8be76d7f009f743c08bffda6bfed591db03417146a9fdfc4404fdcf568",
-    "scripts/run_phase290_pohang_retrospective_multiresolution_operator_benchmark.py": "9982b80399dd8892993eda3fad172ce9c284c34efb45c18ce7d552a2c768c859",
+    "scripts/run_phase290_pohang_retrospective_multiresolution_operator_benchmark.py": "51c964b723063ee462e92dbebadbde893baa1304cabe0ff7f73aa8eaa4871b0e",
     "scripts/run_phase290_spatial_benchmark.py": "dc0fd8f082799346cfe597fade87987c596148be129859d4488764533fb0708f",
     "scripts/run_phase290_temporal_benchmark.py": "5f73fad89e9f832e8591ccbaba1a0016663bcbd0377d8e989ae9d5f2fe97852e",
-    "scripts/verify_phase290_pohang_retrospective_multiresolution_operator_benchmark.py": "4d987b6bf5f2992b62f031ca63977ebddca5bbbe66a5c720e42902a9d3893546",
-    "tests/test_phase290_pohang_retrospective_multiresolution_operator_benchmark.py": "8272c6223bbace0f30d51e33d3273a243e786762b41559d0ec731d691ce9790c"
+    "scripts/verify_phase290_pohang_retrospective_multiresolution_operator_benchmark.py": "fd90182e170e6aede702cfbc7aaef18f4c0e3a468856f1279dee6bf64219ec21",
+    "tests/test_phase290_pohang_retrospective_multiresolution_operator_benchmark.py": "60791c98beddd0b01ac029508f221949324a1892e51952c33b75e9f46e04c4f5"
   },
   "environment": {
     "csv_encoding": "utf-8",
@@ -38,8 +38,8 @@
     "data/processed/phase290_shadow_cube.parquet": true,
     "data/processed/phase290_transfer_results.csv": true
   },
-  "generated_at_utc": "2026-08-11T16:45:36.160407+00:00",
-  "git_head": "a5bd70f940b7585db24d31979ff721ddf674d1f0",
+  "generated_at_utc": "2026-08-11T16:55:12.863773+00:00",
+  "git_head": "23589b4302e66d6578586afac10a8360dce7b1c1",
   "gitignored_data_paths": {
     "data/processed/phase290_axis_metrics.csv": true,
     "data/processed/phase290_candidate_grades.csv": true,
@@ -643,9 +643,8 @@
         }
       },
       "unrelated_git_status": {
-        "entry_count": 57,
+        "entry_count": 56,
         "paths": [
-          "docs/dev-wiki/log.md",
           "nationwide/active_goal_2015_2025_collection_and_validation_status.md",
           "nationwide/active_goal_requirement_audit_2015_2025.md",
           "nationwide/collect_phase267_mof_port_cargo_nationwide.py",
@@ -703,7 +702,7 @@
           "scripts/verify_pohang_poster.py",
           "scripts/verify_pohang_submission_metrics.py"
         ],
-        "sha256": "d16f6f20e3f255cb6180795df3729972134538a4703de6695c7d6365827f4888"
+        "sha256": "f7e54fb00fc5490258a5bf8d8b9451b99ca1cf3ad171d3fe47204e2871ae520d"
       }
     },
     "pre": {
@@ -896,9 +895,8 @@
         }
       },
       "unrelated_git_status": {
-        "entry_count": 57,
+        "entry_count": 56,
         "paths": [
-          "docs/dev-wiki/log.md",
           "nationwide/active_goal_2015_2025_collection_and_validation_status.md",
           "nationwide/active_goal_requirement_audit_2015_2025.md",
           "nationwide/collect_phase267_mof_port_cargo_nationwide.py",
@@ -956,7 +954,7 @@
           "scripts/verify_pohang_poster.py",
           "scripts/verify_pohang_submission_metrics.py"
         ],
-        "sha256": "d16f6f20e3f255cb6180795df3729972134538a4703de6695c7d6365827f4888"
+        "sha256": "f7e54fb00fc5490258a5bf8d8b9451b99ca1cf3ad171d3fe47204e2871ae520d"
       }
     },
     "unchanged": true
