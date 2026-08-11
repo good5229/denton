@@ -1,0 +1,6 @@
+axis,route_id,baseline_id,candidate_id,alias_of,pooled_improvement,macro_improvement,outer_wins,outer_total,worst_degradation_pp,new_ape_gt20_count,bootstrap_p,raw_nonworse,control_gate,grade,near_small_absolute_nonworse,near_small_share_nonworse,decision,claim_ceiling,loop2_required,reason
+temporal,T_GRDP_CROSSREGION_EXPOST_LV,T0,T0,,0,0,0,7,0,0,0,true,true,BASELINE,true,true,RETAIN_BASELINE,GRADE_B_WITHIN_FAMILY_MAX,false,frozen_co_gate_evaluation_no_post_result_changes
+temporal,T_GRDP_CROSSREGION_EXPOST_LV,T0,T1,,-24.5800307358,-75.5228702693,0,7,3471.53935257,4625,0,false,true,D,false,false,RETAIN_BASELINE,GRADE_B_WITHIN_FAMILY_MAX,false,frozen_co_gate_evaluation_no_post_result_changes
+temporal,T_GRDP_CROSSREGION_EXPOST_LV,T0,T2,,-0.423263241162,-0.43349286633,0,7,28.8958638296,97,0,false,true,D,false,false,RETAIN_BASELINE,GRADE_B_WITHIN_FAMILY_MAX,false,frozen_co_gate_evaluation_no_post_result_changes
+temporal,T_GRDP_CROSSREGION_EXPOST_LV,T0,T3,,-0.610856266375,-0.549818256063,0,7,28.7704368783,109,0,false,true,D,false,false,RETAIN_BASELINE,GRADE_B_WITHIN_FAMILY_MAX,false,frozen_co_gate_evaluation_no_post_result_changes
+temporal,T_GRDP_CROSSREGION_EXPOST_LV,T0,T4,,-0.0047685180846,0.00437506137458,1,7,0.903783418812,0,0.0409,false,true,C,true,true,RESEARCH_REFERENCE_ONLY,GRADE_B_WITHIN_FAMILY_MAX,false,frozen_co_gate_evaluation_no_post_result_changes
