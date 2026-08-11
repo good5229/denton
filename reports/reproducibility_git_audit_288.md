@@ -4,15 +4,15 @@
 
 감사 역할: `L reproducibility_accounting_git_guard`
 
-감사 시점: **pre-commit final-audit**
+감사 시점: **post-commit/push final-audit**
 
-현재 판정: `PASS_PRE_COMMIT`
+현재 판정: `PASS_FINAL`
 
 선택 경로: `C_BASELINE_UNCERTAINTY_METADATA`
 
 본문 bounded end state 후보: `baseline_only_with_uncertainty_metadata`
 
-`PASS_PRE_COMMIT`은 현재 worktree의 재현성·회계·보호경계·공백 계약이 commit 직전 gate를 통과했다는 뜻이다. Red-team이 식별한 stale current-status와 auxiliary raw inventory 누락을 수정했고, 추가로 발견한 Markdown trailing spaces와 generated CSV CRLF도 정규화했다. 수정 후 41-file pre-stage no-index check, 전 명령·hash·claim·Git 검사를 새로 실행해 이 판정을 부여했다. Phase288 commit, remote push, final handoff를 완료했다는 뜻은 아니며 그 영수증은 post-commit/push addendum으로 추가해야 한다.
+`PASS_FINAL`은 pre-commit 재현성·회계·보호경계 검증과 다섯 개 scoped payload commit, 첫 remote push, local/remote tip 일치까지 확인했다는 뜻이다. 이 문서를 포함한 post-push receipt 갱신은 별도 closure commit으로 보존한다. 공식 raw HTML/PDF 12개는 원문 byte와 ledger SHA를 보존하기 위해 whitespace 정규화 대상에서 제외하고, 작성 산출물 41개에는 whitespace gate를 적용했다.
 
 ## 감사 범위와 비열람 경계
 
@@ -21,7 +21,7 @@
 - Phase288 개정 Goal 2,060행: SHA-256 `1f0c954a417690c9744677c37b144e09e7036b454785ef971d4440c3903086c3`
 - 상위 `AGENTS.md`: SHA-256 `931d70c2a1962d3e8eb1699961fa7e489aa31e5c356c861ed6ff28a758d8a6b0`
 - A lineage memo, A↔L cross-review, Sol decision
-- Phase288 runner·verifier·34-test file
+- Phase288 runner·verifier·35-test suite
 - execution manifest, source ledger, Phase288 report/processed-data 전체
 
 비열람 경계는 다음과 같이 적용했다.
@@ -330,25 +330,34 @@ docs/dev-wiki/log.md
 
 권장 메시지: `docs(pohang): close Phase288 with bounded baseline state`
 
-Commit 5의 마지막 3개 갱신 경로는 Commit 1 이후 final-state delta가 있을 때만 다시 stage한다. `reports/pohang_phase288_current_experiment_status.md`는 수정 후 90%, Route C, S4 공식 당해 직접시공 기성, red-team 완료/L audit 진행 상태와 일치한다. L audit 완료·handoff·Git 상태는 Commit 5에서 마지막으로 갱신한다.
+Commit 5 이후 post-push receipt와 100% 상태 갱신은 별도 closure commit으로 분리한다.
 
-## 미완료 Git 영수증
+## Post-commit/push 영수증
 
-현재는 commit/push 전이므로 다음은 아직 증명되지 않았다.
+Phase288 payload는 다음 다섯 개 scoped commit으로 분리됐다.
 
-- Phase288 5개 scoped commit ID·tree·exact path receipt
-- 각 commit 후 기존 staged 11 path-restricted patch/blob 불변 영수증
-- Phase288 commit에 `nationwide/` 및 unrelated dirty path가 0개임을 보이는 `git show --name-only`
-- remote branch 생성·push 성공·local/remote tip 일치
-- final commit tree의 source/raw/output/report/script/test SHA
-- `reports/red_team_review_288.md`의 final veto/approve status
-- `reports/pohang_phase288_final_handoff.md`와 최종 14문항 요구사항 감사
+| 순서 | commit | 역할 | 파일 수 | scope 밖 경로 |
+| ---: | --- | --- | ---: | ---: |
+| 1 | `423d047880451f80522b294d4cda442a5cb483ee` | goal·claim·council | 20 | 0 |
+| 2 | `4d6bd2291de29899a2b7293df284aacf1933c5a8` | official source·route feasibility | 16 | 0 |
+| 3 | `3292314dff451a51bb9dd00ec84a0f20e30d75fe` | Sol lock·Route C metadata | 5 | 0 |
+| 4 | `5bfe4001067e614c206534599d00516f778d01bc` | validation·sensitivity·verifier | 10 | 0 |
+| 5 | `b55675689f3af600bc7fb4357e5255dcb3a0ed7b` | red-team·repro·handoff | 3 | 0 |
 
-현재 branch에는 upstream이 없고 HEAD는 여전히 Phase287 마감 `08854dd76287310c44e81388860a8d69a549fff3`이다. 따라서 본 문서는 push 성공을 주장하지 않으며, push 후 `git rev-parse HEAD`, `git rev-parse origin/codex/pohang-phase288-no-actual-proxy-evidence`, `git ls-remote` 또는 동등 영수증을 addendum에 남겨야 한다.
+첫 push 직후 다음 세 값은 모두 일치했다.
+
+```text
+local_payload_tip=b55675689f3af600bc7fb4357e5255dcb3a0ed7b
+remote_tracking_payload_tip=b55675689f3af600bc7fb4357e5255dcb3a0ed7b
+ls_remote_payload_tip=b55675689f3af600bc7fb4357e5255dcb3a0ed7b
+remote_branch=origin/codex/pohang-phase288-no-actual-proxy-evidence
+```
+
+각 commit 직후와 첫 push 뒤에 기존 staged 11개의 path-restricted cached binary patch SHA는 `be602f7ef2b3ee787e5063c8db02f4917f9177266bf5aab5d5174cb9af4be9b4`로 유지됐다. 다섯 commit의 `git show --name-only`를 독립 검사한 결과 `nationwide/` 및 사전등록 범위 밖 변경은 0개였다.
 
 ## Verdict
 
-`PASS_PRE_COMMIT`
+`PASS_FINAL`
 
 지금 현재 증거로 다음 실행·보호 항목은 충분히 증명됐다.
 
@@ -358,7 +367,7 @@ Commit 5의 마지막 3개 갱신 경로는 Commit 1 이후 final-state delta가
 4. Phase287 verifier, 기존 포항 verifier, Phase283 27/27, poster verifier가 PASS한다.
 5. 실행 전·후 보호 26 canonical map, final cube hash, Phase279 aggregate hash, staged 11 path-restricted patch/blob이 불변이다.
 6. Numeric proxy·scenario·sensitivity·confidence row, independent actual row, accuracy metric row는 모두 0이고 Phase279/final cube는 hash-only로 유지됐다.
-7. Red-team이 식별한 status/S4 불일치는 90%/Route C/공식 당해 직접시공 기성으로 수정됐고, raw provenance 누락은 primary 8 + auxiliary 4 = 12개 전수 manifest/verifier/test inventory로 닫혔다.
+7. Red-team이 식별한 status/S4 불일치는 Route C/공식 당해 직접시공 기성으로 수정됐고, raw provenance 누락은 primary 8 + auxiliary 4 = 12개 전수 manifest/verifier/test inventory로 닫혔다.
 8. Markdown과 generated CSV를 정규화한 후 41개 Phase288 파일의 pre-stage no-index whitespace 검사가 output 0으로 통과했다.
-
-다만 이는 final Git PASS가 아니다. 위 5개 exact pathset commit, final handoff, remote push, local/remote tip 일치를 완료하고 **post-commit/push addendum을 필수로 추가**해야 Phase288 최종 Git·재현성 감사가 닫힌다.
+9. 다섯 개 scoped payload commit과 첫 remote push가 성공했고, local·tracking·`ls-remote` payload tip이 일치했다.
+10. 이 post-push addendum은 별도 closure commit으로 원격 브랜치에 추가되며, 최종 branch tip 일치는 closure push 뒤 다시 확인한다.

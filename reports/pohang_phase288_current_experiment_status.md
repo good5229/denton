@@ -3,8 +3,8 @@
 갱신일: 2026-08-11
 현재 브랜치: `codex/pohang-phase288-no-actual-proxy-evidence`
 기준 HEAD: `08854dd76287310c44e81388860a8d69a549fff3`
-현재 Checkpoint: `Red-team·재현성·회계 감사 완료 / scoped Git 마감 대기`
-현재 진척률: `97%`
+현재 Checkpoint: `Handoff·scoped Git 완료`
+현재 진척률: `100%`
 현재 공식 판정: **Route C metadata-only 검증 PASS — numeric proxy와 운영 수치는 생성하지 않음**
 현재 선택상태: `baseline_only_with_uncertainty_metadata`
 final cube 연결: `false`
@@ -67,7 +67,7 @@ Phase287에서 해결된 것은 BuildingHUB 수집 결함이다. API 요청 page
 | No-actual validation V1~V9 | 80% | 완료 | V1/V2/V9 실행, V3~V8 `NOT_EXECUTABLE` |
 | Uncertainty·confidence | 90% | 완료 | numeric range 0, `NOT_GRADED_METADATA_ONLY` |
 | Red-team·재현성·회계 | 97% | 완료 | red-team `approve_with_limits`, 재현성 감사 `PASS_PRE_COMMIT` |
-| Handoff·scoped Git | 100% | 대기 | bounded end state, 명시적 commit/push |
+| Handoff·scoped Git | 100% | 완료 | 5개 payload commit·remote push·post-push receipt |
 
 Route C runner·verifier와 35개 단위테스트를 구현했다. proxy registry와 sidecar는 각각 8행이며 spatial/scenario/validation/sensitivity/confidence numeric-shaped 파일은 모두 0행이다. 수치 scenario·candidate share는 의도적으로 생성하지 않았다.
 
@@ -228,15 +228,15 @@ zero가 있으면 원자료가 구조적 0인지 sampling 0인지 먼저 분류�
 - `data/`가 gitignore 대상이므로 Phase288 ledger·raw를 커밋할 때는 정확한 pathspec과 `git add -f`가 필요하다.
 - `git add .`, 기존 staged 변경 unstage, 보호 산출물 재생성은 금지한다.
 
-## 10. 남은 우선순위
+## 10. 마감 결과와 후속 재개조건
 
-### P0 — Scoped Git 마감
+### P0 — Scoped Git 마감 완료
 
-Phase288 전용 파일만 명시적 pathspec으로 분리 커밋하고 remote branch에 push한다. 기존 전국 staged 11개와 unrelated dirty 파일은 그대로 보존한다.
+Phase288 전용 파일을 다섯 개 payload commit으로 분리해 remote branch에 push했다. 기존 전국 staged 11개와 unrelated dirty 파일은 그대로 보존했다.
 
-### P1 — Post-commit/push 재검증
+### P1 — Post-commit/push 재검증 완료
 
-local·remote tip, 보호 26경로, 기존 staged 11개, final cube 불변, 금지 claim·column을 다시 확인하고 handoff에 Git 영수증을 추가한다.
+첫 push의 local·remote tip, 보호 26경로, 기존 staged 11개, final cube 불변, 금지 claim·column을 다시 확인하고 handoff에 Git 영수증을 추가했다.
 
 ### P2 — 후속 실험 재개 조건 관리
 
@@ -282,7 +282,16 @@ round_0=complete
 cross_review=complete_fixed_6_pairs
 sol_route_lock=complete_route_C_validation_only
 implementation=complete_metadata_only
-commit_push=not_started
+commit_push=complete
 ```
 
 Phase288의 현재 가치는 예측 성능 향상을 입증한 데 있지 않다. 정답이 없는 상황에서 무엇을 검증할 수 있고 무엇을 절대 주장할 수 없는지, 그리고 F41/F37 proxy가 실패하거나 제한되는 이유를 재현 가능한 계약과 자료계보로 고정한 데 있다.
+
+## 13. Git 마감 영수증
+
+- payload commit: `423d047`, `4d6bd22`, `3292314`, `5bfe400`, `b556756`
+- 첫 push payload tip: `b55675689f3af600bc7fb4357e5255dcb3a0ed7b`
+- remote branch: `origin/codex/pohang-phase288-no-actual-proxy-evidence`
+- 기존 staged 11 patch SHA: `be602f7ef2b3ee787e5063c8db02f4917f9177266bf5aab5d5174cb9af4be9b4`
+- Phase288 commit의 `nationwide/` 혼입: `0`
+- post-push 상태·감사 문서는 별도 closure commit으로 보존한다.

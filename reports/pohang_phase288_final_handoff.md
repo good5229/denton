@@ -289,10 +289,20 @@ baseline share, shadow share, point estimate, interval과 error는 포함하지 
 - ignored `data/` 파일: exact `git add -f` pathspec만 허용
 - broad `git add .`, reset, legacy raw overwrite: 미사용
 
-현재 문서 작성 시점에는 scoped commit·push 영수증이 아직 없다. 최종 Git 감사 후 이 절을 실제 commit hash와 remote branch로 갱신한다.
+Phase288 payload는 다음 다섯 개 scoped commit으로 분리해 push했다.
+
+| 순서 | commit | 역할 |
+| ---: | --- | --- |
+| 1 | `423d047880451f80522b294d4cda442a5cb483ee` | goal·claim·council |
+| 2 | `4d6bd2291de29899a2b7293df284aacf1933c5a8` | official source·route feasibility |
+| 3 | `3292314dff451a51bb9dd00ec84a0f20e30d75fe` | Sol lock·Route C metadata |
+| 4 | `5bfe4001067e614c206534599d00516f778d01bc` | validation·sensitivity·verifier |
+| 5 | `b55675689f3af600bc7fb4357e5255dcb3a0ed7b` | red-team·repro·handoff |
+
+첫 push에서 local·tracking·`ls-remote` tip은 모두 `b55675689f3af600bc7fb4357e5255dcb3a0ed7b`로 일치했다. remote branch는 `origin/codex/pohang-phase288-no-actual-proxy-evidence`다. 이 영수증과 100% 상태 갱신은 별도 closure commit으로 보존한다.
 
 ## 21. 다음 단일 행동
 
-Phase288 내부의 다음 행동은 **재현성·요구사항·Git 마감** 한 가지다. 추가 source 검색, numeric mapping, 다른 업종 pivot 또는 외부 actual 문의를 수행하지 않는다.
+Phase288 내부의 필수 행동은 모두 종료됐다. 추가 source 검색, numeric mapping, 다른 업종 pivot 또는 외부 actual 문의를 수행하지 않는다.
 
 별도 proxy evidence 연구는 §16의 공식 직접변수가 새로 확보될 때만 연다. target accuracy 연구는 동일 target 정의의 실제 관측 또는 법적으로 사용할 수 있는 직접 구별 금액 benchmark가 생기기 전에는 재개하지 않는다.
