@@ -9,3 +9,17 @@
 - Result: Phase52 BuildingHUB under-pagination invalidated the prior F41 discovery metric; F41 availability failed and the single F37 fallback also failed because official facility-to-gu service fractions and independent sales holdouts were unavailable.
 - Phase286 outcome: fail-closed `data_unavailable`, final-cube wiring disabled, final red-team `blocked_by_missing_evidence`, all required verification commands passed.
 - Restart contract: `reports/pohang_next_experiment_handoff_updated.md`.
+
+## 2026-08-11 — Pohang Phase287 evidence recovery
+
+- Objective: repair and prove Phase52 BuildingHUB pagination completeness, recover outcome-blind independent outcome/spatial/vintage evidence, and run exactly one preregistered route or fail closed.
+- Branch: `codex/pohang-phase287-evidence-recovery`.
+- Issue/backlog: none supplied; this log entry is the minimum repository record required by `AGENTS.md`.
+- Documentation index: repository `docs/index.md` is absent; authoritative Phase286 handoff and the Phase287 Goal attachment are used directly.
+- Guardrails: preserve the existing nationwide staged 11 files, keep 2024 actual discovery-only, and do not change Phase279 or the final cube without the full adoption gate.
+- Status source: `reports/pohang_phase287_goal_status.md`.
+- Result: the requested-page-size bug was repaired and run `phase287_buildinghub_20260811T141817` collected the frozen 257 legal-dong universe through 862 collection pages plus 5 support probes. Raw rows, stable totalCount, and observed unique PK all equal 73,008; cross-partition duplicate PK, missing PK, and conflicting PK are zero.
+- Bounded end state: `data_quality_fix_only`; BuildingHUB claim remains `LIMITED_PK_SEMANTICS / LIMITED_EFFECTIVE_DATE`; performance is `NOT_ESTIMABLE / blocked_by_missing_outcome` because H1 independent outcome PASS is zero.
+- Safety result: no candidate, target opening, numeric metric, route pivot, Phase279 replacement, or final-cube wiring occurred. Final red-team is `blocked_by_missing_evidence`; the current retrieval fix alone is approved with limits.
+- Verification: pagination tests, raw semantic BuildingHUB verifier, fail-closed validation verifier, existing performance/submission verifiers, Phase283 accounting 27/27, poster verifier, full pytest, Git diff checks, protected 26 paths, and pre-existing staged 11 preservation passed.
+- Restart contract: `reports/pohang_next_experiment_handoff_phase287.md`; the next single idea is a value-blind MDIS/RDC schema/access request, currently `DRAFT_NOT_SENT`.
