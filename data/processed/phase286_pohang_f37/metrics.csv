@@ -1,0 +1,2 @@
+﻿metric_id,status,numeric_value,unit,evaluation_rows,independent_holdout_count,reason
+F37_independent_validation,not_estimable,,,0,0,mapping_gate_fail_and_no_independent_holdout

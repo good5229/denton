@@ -1,0 +1,116 @@
+{
+  "phase": 286,
+  "lane": "F37",
+  "decision": "data_unavailable_for_candidate_mapping",
+  "secondary_decision": "data_unavailable_for_independent_validation",
+  "mapping_gate": "FAIL",
+  "independent_holdout_count": 0,
+  "candidate_share_computed": false,
+  "candidate_prediction_rows": 0,
+  "metric_numeric_value_count": 0,
+  "facility_location_shortcut_applied": false,
+  "forbidden_facility_location_shortcut_applied": false,
+  "selected_candidate_id": null,
+  "candidate_results": [],
+  "holdout_ids": [],
+  "wired_to_final_cube": false,
+  "phase_id": "phase286_pohang_f37",
+  "execution_mode": "audit_only_fail_closed",
+  "execution_at": "2026-08-11T10:51:13+09:00",
+  "performance_evaluation_status": "not_estimable",
+  "validation_runner_fail_closed": true,
+  "candidate_ids_preregistered_but_not_computed": [
+    "P1_service_area_weighted_inflow_share",
+    "P2_service_area_weighted_discharge_share"
+  ],
+  "known_discovery_ids_not_read_for_performance": [
+    "pohang_2024_F37_sales_share_already_opened"
+  ],
+  "shortcut_applied": false,
+  "bootstrap_executed": false,
+  "candidate_ranking_created": false,
+  "performance_numeric_values_created": false,
+  "authority_hashes": {
+    "preregistration": "ca1eac40d08e4cdfa00bef918d971e535a05ad1ff1438684f640a270e2c978e2",
+    "council_decision": "815b912f9afaa4825704c443762a271fb910fdd76dd95e1f4adcb71151ab82f5",
+    "baseline_actual_artifact": "939031acf7d273adcd4c666859bd34a656e9fe364586df55c70adfcdf5619376",
+    "red_team_prereg_review": "64c449a77ce70dd3d7d8365328058c1c53590c2a5c9bbc0cb7277bdebd1e9c7e",
+    "ingestion_manifest": "c0039f3243b64b238eac98b62d5ece37ef49075fd15e42ff140e9e9c464fa620"
+  },
+  "ingestion_output_hashes": {
+    "source_audit": "9afa157f9337c48aef1c69902ad9878fa099091c100901120f837be92b733c21",
+    "normalized_facility_year": "1f923a46898893f71aa34e5652d7991ecf04c809dd0174b0ba143d36b2d5ea44",
+    "mapping_audit": "af37d26c9b5e7477b0305d60b5a8435ce94b6a4fa964e310067d38160b0bbaf0"
+  },
+  "validation_scripts": {
+    "scripts/run_phase286_pohang_f37_independent_validation.py": "2530fbead4ce368ed212e81636db685e0e9c23a03deb0dcebbae44e40702c63b",
+    "scripts/verify_phase286_pohang_f37_independent_validation.py": "7cb88b7ab02418227918cbd3d30dfed8e97163f8c9bb5e8044bfbe08c4f469b6"
+  },
+  "output_artifacts": {
+    "predictions": {
+      "path": "data/processed/phase286_pohang_f37/predictions.csv",
+      "sha256": "9c2ae11ced24505848108191253e21f9b56d965dd45bd060687c3edbc1308c55",
+      "rows": 0
+    },
+    "metrics": {
+      "path": "data/processed/phase286_pohang_f37/metrics.csv",
+      "sha256": "d7e6455aded3f511abced7cfc9a04d0dadfecee7462d74d71683f56d03a5ba2e",
+      "rows": 1,
+      "numeric_metric_values": 0
+    },
+    "report": {
+      "path": "reports/partial_statistics_estimation_phase286_pohang_f37_independent_validation.md",
+      "sha256": "5a856852423ee17365dcb049a8dcf0c28654ff09e28c9f40fe4342bff07e94e1"
+    }
+  },
+  "guarded_final_artifact_hashes_pre": {
+    "scripts/run_partial_statistics_phase45_gva.py": "43ffb118aa47b0d4e4ca665ef22e5a914017c97fb04f9ee7f190567110e87a71",
+    "scripts/verify_partial_statistics_phase45_gva.py": "cde0b55e9d1becd0e0d31470b72ed7b541e8b2fafb9f62c88667cb0ea0df09fc",
+    "scripts/run_phase277_pohang_operational_candidate_registry.py": "99406c67c391e33210ba6bc808ac2ad1d53e283556ce1067ce8cca15b522350e",
+    "scripts/run_phase282_pohang_operational_release_bundle.py": "d7b846b81acf3d3fe28e9ad67ab395d48b32c5f44ed622ef306acdc434f019d2",
+    "data/processed/partial_stats_phase45_pohang_final_multiresolution_cube.parquet": "372abf8ac70386fdc6e17eaedf51ed1a2785c8191d58fbf957751461e5399f63",
+    "data/processed/partial_stats_phase45_pohang_final_accounting.csv": "1311e76235b19e01c18d67b0aa8879efdf3783609687a7be79927fadb7edf5af",
+    "data/processed/partial_stats_phase45_pohang_status.json": "6aa2c1a7b0a458884173d416c7a970151f439f5d83fe9eb31d384161e2e412fd",
+    "data/processed/phase277_pohang_operational_candidate_registry/execution_manifest.json": "a3b5cd00356898305355bce55df46762e594c7bf1330f39dac516c54c649982f",
+    "data/processed/phase277_pohang_operational_candidate_registry/phase277_operational_candidate_registry.csv": "3f461f586eee54711126cfb0ddd3ba603ab08fab9bea74cd90f5f33e16602bc3",
+    "data/processed/phase282_pohang_operational_release_bundle/execution_manifest.json": "3101b8bd52c48276371a3a4e8ce21cbba8452c3676c392641601805b05d386e0",
+    "data/processed/phase282_pohang_operational_release_bundle/phase282_accuracy_claim_matrix.csv": "1a3632164ea0864f3189c2930214a2e6944fb5da77d2e10ae2178c8c7427affa"
+  },
+  "guarded_final_artifact_hashes_post": {
+    "scripts/run_partial_statistics_phase45_gva.py": "43ffb118aa47b0d4e4ca665ef22e5a914017c97fb04f9ee7f190567110e87a71",
+    "scripts/verify_partial_statistics_phase45_gva.py": "cde0b55e9d1becd0e0d31470b72ed7b541e8b2fafb9f62c88667cb0ea0df09fc",
+    "scripts/run_phase277_pohang_operational_candidate_registry.py": "99406c67c391e33210ba6bc808ac2ad1d53e283556ce1067ce8cca15b522350e",
+    "scripts/run_phase282_pohang_operational_release_bundle.py": "d7b846b81acf3d3fe28e9ad67ab395d48b32c5f44ed622ef306acdc434f019d2",
+    "data/processed/partial_stats_phase45_pohang_final_multiresolution_cube.parquet": "372abf8ac70386fdc6e17eaedf51ed1a2785c8191d58fbf957751461e5399f63",
+    "data/processed/partial_stats_phase45_pohang_final_accounting.csv": "1311e76235b19e01c18d67b0aa8879efdf3783609687a7be79927fadb7edf5af",
+    "data/processed/partial_stats_phase45_pohang_status.json": "6aa2c1a7b0a458884173d416c7a970151f439f5d83fe9eb31d384161e2e412fd",
+    "data/processed/phase277_pohang_operational_candidate_registry/execution_manifest.json": "a3b5cd00356898305355bce55df46762e594c7bf1330f39dac516c54c649982f",
+    "data/processed/phase277_pohang_operational_candidate_registry/phase277_operational_candidate_registry.csv": "3f461f586eee54711126cfb0ddd3ba603ab08fab9bea74cd90f5f33e16602bc3",
+    "data/processed/phase282_pohang_operational_release_bundle/execution_manifest.json": "3101b8bd52c48276371a3a4e8ce21cbba8452c3676c392641601805b05d386e0",
+    "data/processed/phase282_pohang_operational_release_bundle/phase282_accuracy_claim_matrix.csv": "1a3632164ea0864f3189c2930214a2e6944fb5da77d2e10ae2178c8c7427affa"
+  },
+  "semantic_payload": {
+    "phase": 286,
+    "lane": "F37",
+    "decision": "data_unavailable_for_candidate_mapping",
+    "secondary_decision": "data_unavailable_for_independent_validation",
+    "mapping_gate": "FAIL",
+    "independent_holdout_count": 0,
+    "candidate_share_computed": false,
+    "candidate_prediction_rows": 0,
+    "metric_numeric_value_count": 0,
+    "facility_location_shortcut_applied": false,
+    "forbidden_facility_location_shortcut_applied": false,
+    "selected_candidate_id": null,
+    "candidate_results": [],
+    "holdout_ids": [],
+    "wired_to_final_cube": false
+  },
+  "semantic_payload_sha256": "8b9140971546c6ce3b7242cf7744f622b358daf788bb6fc38070d08d00382a5b",
+  "limitations": [
+    "official facility-by-gu service fractions unavailable in audited public/local evidence",
+    "independent F37 sales holdout count is zero",
+    "activity history is proxy history, not outcome history",
+    "candidate accuracy and direction are not estimable"
+  ]
+}
