@@ -1,0 +1,156 @@
+{
+  "goal_id": "pohang_phase290_retrospective_multiresolution_operator_benchmark",
+  "lock_id": "PHASE290_SOL_LOCK_1",
+  "lock_status": "GO_FOR_CONTRACT_SCHEMA_IMPLEMENTATION_AND_SYNTHETIC_TESTS_ONLY",
+  "numeric_actual_model_metric_allowed": false,
+  "created_at": "2026-08-12T00:00:00+09:00",
+  "hash_algorithm": "sha256",
+  "manifest_semantic_hash_policy": "canonical_json_sorted_compact_excluding_integrity.manifest_semantic_sha256",
+  "integrity": {
+    "manifest_semantic_sha256": "aa95d4aba1b6fa7ca8ae7d133f3a060a9845472ce3e6ee75d03eaab08a186e2d",
+    "self_container_sha256": "NOT_EMBEDDED_IMPOSSIBLE_SELF_REFERENCE"
+  },
+  "output_artifacts": [
+    {"path": "reports/pohang_phase290_upper_panel_registry.md", "sha256": "99b9c9a108edf7df57944dc21fadfc6554943b6c4bb3e1615584a3816db7ce04"},
+    {"path": "reports/pohang_phase290_agent_council.md", "sha256": "1295dfee76b22bdf26bc05ebe8ab529adc0a0d0dc551e1d2a44f85ba185fe8fe"},
+    {"path": "reports/pohang_phase290_preregistration.md", "sha256": "3fcf8363ebffe4da9d55d3baa149c813d54083742b71707fe48db3c56260fc89"},
+    {"path": "data/processed/phase290_candidate_registry.csv", "sha256": "08ca4db0b1fd5d5f9423f41fbf016bd07cc7e0dc029bab053fcedf3cd5735fba"},
+    {"path": "data/processed/phase290_fold_registry.csv", "sha256": "e94ae74dc2d6d1c822a58e4f05841abb68c41b419ff56f24e7019738c156fd52"},
+    {"path": "reports/pohang_phase290_sol_delta_lock_2.md", "sha256": "b306ec9e2c4a7cfe3ab8dc3e0573d0180b01621ee80fa4a133f935a81e83021b"},
+    {"path": "data/processed/phase290_numeric_route_authorization.csv", "sha256": "cd9b4b04ca2193a2d789febeb0261c6d558865341548cfe74f8cb91bc512ce74"},
+    {"path": "data/processed/phase290_preregistration_manifest.json", "sha256": "SEMANTIC_HASH_IN_INTEGRITY"}
+  ],
+  "authority_inputs": [
+    {"path": "ATTACHMENT/phase290_goal", "sha256": "e2b09ecf4d39d5bfacf307817b356ec9b43b3df3d106bdc3a1f6ea14d898f598"},
+    {"path": "/Users/bellhundred/git-repo/AGENTS.md", "sha256": "931d70c2a1962d3e8eb1699961fa7e489aa31e5c356c861ed6ff28a758d8a6b0"},
+    {"path": "reports/pohang_phase290_claim_contract.md", "sha256": "df9e6b5ae85c6fe3b77ca8bc78cd2da8ef066526d86afea608fa5178b1d8f961"},
+    {"path": "data/processed/phase290_upper_panel_registry.csv", "sha256": "a2f208f9170d09261ae5cfae7c05f1fda3e7fa897eaec26878fdc198b8e6ee74"},
+    {"path": "data/processed/phase290_resolution_contract.csv", "sha256": "3ea7f24a888b60f2be999c905b1104b7a81211a1e39467ac0a2be75a7e95a63d"},
+    {"path": "data/processed/phase290_prior_exposure_ledger.csv", "sha256": "592ccd065946ea452b1e605a50a88ad1e4f9d0ee65ea4350976c24a1216279d5"}
+  ],
+  "baseline_lock_receipt": {
+    "path": "reports/pohang_phase290_goal_status.md",
+    "sha256": "668ac0735257ed4ccaa5f96dfde78836f6d0c663afb12cf91853ea63b2c52b46",
+    "role": "LOCK_TIME_STATUS_SNAPSHOT_HASH_ONLY",
+    "current_content_may_change": true
+  },
+  "mutable_status_artifacts": [
+    {
+      "path": "reports/pohang_phase290_goal_status.md",
+      "hash_policy": "OBSERVE_CURRENT_SHA256_AT_EXECUTION",
+      "immutable_prereg_authority": false
+    }
+  ],
+  "council_inputs": [
+    {"path": "reports/phase290_agent_memos/B_upper_panel_architect.md", "sha256": "0904e39907ba17e24c54fcbb28f18f6692d890a5a6c7df6d2572ba5979e7d535"},
+    {"path": "reports/phase290_agent_memos/C_F_G_spatial_construct_validation.md", "sha256": "c022050e59f2938e2f6fe721e1511ed2a8a609367d7c784e4c64b84ed415edbf"},
+    {"path": "reports/phase290_agent_memos/D_industry_operator.md", "sha256": "a6892d2dba86ee5e077d5c8dd5efb60a3e51796740f46ab6f9a31c5b2a814217"},
+    {"path": "reports/phase290_agent_memos/E_temporal_vintage.md", "sha256": "2c2c8e70a2d1e6e50bc946a283093e8f1a01025b4d5b782aea0de9d50aaba3f3"},
+    {"path": "reports/phase290_cross_reviews/B_upper_panel__on__H_vintage.md", "sha256": "29de9f39ee60df1fcee8e9f3fc971166d399952ea7ebffdb70cd7bc04686623c"},
+    {"path": "reports/phase290_cross_reviews/G_validation__on__C_F_spatial_construct.md", "sha256": "c48a1c05185babd626647acef4d991c51842fdc85ac1a64cfbe46dfc725011e2"},
+    {"path": "reports/phase290_cross_reviews/G_validation__on__D_industry.md", "sha256": "a3062ddbfd521b87c136ab4e4bf45d794b4dec8314f0397341a9c50e6abbf200"},
+    {"path": "reports/phase290_cross_reviews/G_validation__on__E_temporal.md", "sha256": "5b66ee5afd5741ae80a2eb6192aebbc8330c15b611989a15a9c43424e6ee5bce"},
+    {"path": "reports/phase290_cross_reviews/H_vintage__on__B_upper_panel.md", "sha256": "c652dbd36b1a46a3de93f001855955e4db51e31a27b8e62b2b8928594222462c"},
+    {"path": "reports/phase290_cross_reviews/H_vintage__on__D_industry.md", "sha256": "cd4f9a757c8dd1b41e702cb0b73196124d0ea9c3f093c8e310824c16d9b701c3"}
+  ],
+  "physical_sources": [
+    {"physical_family_id": "PF_KOSIS_SIGUNGU_GRVA", "path": "data/raw/expanded_sigungu_grva_real.json", "sha256": "9e1bbfd7c2329135aa14083074ac49ba680f65f77b3aab9fbc5db8a05475060a", "family_count": 1, "hash_status": "VERIFIED_REGISTRY"},
+    {"physical_family_id": "PF_POHANG_BUSINESS_SURVEY", "path": "data/raw/phase42_pohang/pohang_business_survey_2023.zip", "sha256": "af893092877bd87247492eb13f3803f5453f5a2eb8ad0517f0d33652c30e3129", "family_count": 1, "hash_status": "VERIFIED_REGISTRY"},
+    {"physical_family_id": "PF_POHANG_BUSINESS_SURVEY", "path": "data/raw/phase42_pohang/pohang_business_survey_2024.zip", "sha256": "5d95e158863e2b15648efe29c019ebf24b0a483623d158c5345215b3bf62c5a5", "family_count": 1, "hash_status": "VERIFIED_REGISTRY"},
+    {"physical_family_id": "PF_KOSIS_MMS_SUCCESSOR", "path": "data/raw/expanded_manufacturing_sigungu_by_code/", "sha256": "91d4f82ce3eb72f4350bcff4d5d7928ba7becba786acea83c81365de1b14ead4", "hash_algorithm": "SHA256_SORTED_DIRECT_PROVIDER_FILENAME_NUL_FILE_SHA256_LF", "recursive_sha256": "9475c74e502f18c1968ac0de6758d04005ca8306ce9e7ef58be094af4c766feb", "recursive_hash_algorithm": "SHA256_SORTED_RECURSIVE_RELATIVE_PATH_NUL_FILE_SHA256_JOIN_LF_NO_TRAILING_LF", "file_count": 933, "processed_path": "data/processed/expanded_manufacturing_sigungu_ksic.csv", "processed_sha256": "f19c4920d0b2b17f62e7e432a59aee24781bc506320b3965f1f863c6f2840d41", "derived_from_raw_provider_sha256": "91d4f82ce3eb72f4350bcff4d5d7928ba7becba786acea83c81365de1b14ead4", "family_count": 1, "hash_status": "VERIFIED_RAW_DIRECTORY_AND_PROCESSED_DERIVATIVE_SEPARATE"},
+    {"physical_family_id": "PF_MODS_QUARTERLY_GRDP", "path": "data/raw/sido_quarterly/2026년_1분기_실질_지역내총생산(잠정).xlsx", "sha256": "5b129a6b4fad128a48cb8a0a98ad27d6278573ca908405d5908fb32b41bc29c7", "family_count": 1, "hash_status": "VERIFIED_REGISTRY_CANONICAL_PATH"},
+    {"physical_family_id": "PF_MODS_FIRST_RELEASE_PDF", "path": "data/raw/official_quarterly_grdp", "sha256": "PER_FILE_SHA_IN_CHECKSUMS", "family_count": 1, "hash_status": "NONCANONICAL_BLOCKING"},
+    {"physical_family_id": "PF_KOSIS_MMS_EXACT_ARCHIVE", "path": "data/raw/phase289_upper_actual/S_KOSIS_MMS_KSIC10_2020_2022/provider_original/", "sha256": "4d5f5050814b06b0722911a4e067cba08db9b0327c90c8d3a097d5e5949ad5e8", "family_count": 1, "hash_status": "REGISTRY_DIRECTORY_DIGEST_FIRST_RELEASE_UNPROVEN"},
+    {"physical_family_id": "PF_PHASE20_PROJECT_PROXY", "path": "data/raw/phase20_official_quarterly_grdp", "sha256": "NOT_ACQUIRED", "family_count": 0, "hash_status": "EXCLUDED"}
+  ],
+  "candidate_constraints": {
+    "max_slots_per_axis": 6,
+    "ready_status_meaning": "dependency_free_implementation_approved_not_numeric_authorization",
+    "xgboost_status": "BLOCKED_DEPENDENCY_FIT_BUDGET",
+    "temporal_T3": "FERNANDEZ_ONLY",
+    "legacy16": "DESCRIPTIVE_REPRODUCTION_ONLY",
+    "blocked_candidate_replacement_allowed": false,
+    "alias_rtol": 1e-10,
+    "alias_atol": 1e-12
+  },
+  "fold_constraints": {
+    "minimum_common_outer": 3,
+    "minimum_inner_origins": 2,
+    "lag_descendant_purge_required": true,
+    "candidate_specific_fold_sets_allowed": false,
+    "spatial_industry_expansion_status": "PENDING_SCHEMA_EXPANSION_NUMERIC_BLOCKED",
+    "temporal_mode": "LATEST_REVISED_WITHIN_FAMILY_STRUCTURAL"
+  },
+  "promotion_thresholds": {
+    "pooled_relative_improvement_min": 0.01,
+    "macro_relative_improvement_min": 0.005,
+    "strict_outer_majority": true,
+    "minimum_physical_families_for_transfer": 2,
+    "worst_parent_degradation_percentage_points_max": 2.0,
+    "new_eligible_ape_gt_20_count_max": 0,
+    "bootstrap_p_candidate_better_min": 0.80,
+    "raw_pooled_and_macro_nonworse": true,
+    "upper_analog_pooled_and_macro_max": 0.05,
+    "upper_analog_min_outer": 5
+  },
+  "route_level_amendment": {
+    "amendment_id": "PHASE290_SOL_DELTA_LOCK_2_ROUTE_AUTHORIZATION",
+    "previous_manifest_semantic_sha256": "490286a7e4c18338a80677bda03ee13b6e7303d476e0cd3e5f423d2f5fc39294",
+    "blanket_numeric_authorization": false,
+    "route_level_numeric_authorization_enabled": true,
+    "authorized_route_ids": ["T_GRDP_CROSSREGION_EXPOST_LV"],
+    "blocked_route_ids": ["S_GRVA_VISIBLE5_LOPO_SHAPE", "S_MMS_SUCCESSOR_VISIBLE", "I_MMS_POHANG_VISIBLE", "I_MMS_NATIONAL_VISIBLE", "TRANSFER_ALL", "JOINT_ALL"],
+    "authorization_csv_path": "data/processed/phase290_numeric_route_authorization.csv",
+    "authorization_csv_sha256": "cd9b4b04ca2193a2d789febeb0261c6d558865341548cfe74f8cb91bc512ce74",
+    "authorization_report_path": "reports/pohang_phase290_sol_delta_lock_2.md",
+    "authorization_report_sha256": "b306ec9e2c4a7cfe3ab8dc3e0573d0180b01621ee80fa4a133f935a81e83021b",
+    "authorized_route_contract_sha256": "5b321ac1e0eec267fe27197b7aee2ca2cb7e911a5a3de27db66c21a858720bb8",
+    "schema_key_manifest_path": "data/processed/phase290_schema_key_manifest.csv",
+    "schema_key_manifest_sha256": "f58f2eee9ec41e5eaf9385327dbbc19417fb16a671ba773ab7e0b0c924c42957",
+    "temporal_schema_key_sha256": "83f81df56fe86c8ca3b79543f11f7cf43444e92fd9d512822f45654fcce7bd83",
+    "temporal_mapping_sha256": "5bac836d7333fcceb96732eeb7a4793cf54e8ea6f17cedfc7ea288a149f4d502",
+    "physical_source_family": "PF_MODS_QUARTERLY_GRDP",
+    "physical_source_family_count": 1,
+    "parent_mode": "EXPOST_SUM_FOUR_TARGET_QUARTERS",
+    "feature_formula_id": "T_CROSSREGION_EXTARGET_ACTIVITY_SHARE",
+    "feature_provenance_class": "EXTERNAL_TO_TARGET_BLOCK_SAME_PHYSICAL_FAMILY_LATEST_REVISED",
+    "claim_ceiling": "LATEST_REVISED_WITHIN_FAMILY_ALLOCATION_BENCHMARK",
+    "promotion_ceiling": "LIMITED_DEVELOPMENT_CANDIDATE_GRADE_B_WITHIN_FAMILY_MAX",
+    "candidate_grid_fold_promotion_changed": false,
+    "target_values_may_be_opened_only_after_current_semantic_hash_and_route_hash_verify": true,
+    "amendment_log_path": "data/processed/phase290_preregistration_amendment_log.jsonl",
+    "previous_amendment_log_sha256": "1bd46c52545b3cf34bcda22b631e36db73e143febd395cafc7aac529edf6f90c"
+  },
+  "upstream_dependency_dag": {
+    "nodes": ["AXIS_S", "AXIS_I", "AXIS_T", "J2_SI", "J2_IT", "J2_ST", "J3"],
+    "edges": [
+      {"from": "AXIS_S", "to": "J2_SI"},
+      {"from": "AXIS_I", "to": "J2_SI"},
+      {"from": "AXIS_I", "to": "J2_IT"},
+      {"from": "AXIS_T", "to": "J2_IT"},
+      {"from": "AXIS_S", "to": "J2_ST"},
+      {"from": "AXIS_T", "to": "J2_ST"},
+      {"from": "AXIS_S", "to": "J3"},
+      {"from": "AXIS_I", "to": "J3"},
+      {"from": "AXIS_T", "to": "J3"}
+    ],
+    "failure_rule": "panel_local_failure_does_not_block_independent_routes_but_blocks_all_dependent_descendant_cells",
+    "joint_numeric_status": "BLOCKED_UNTIL_AXIS_PASS_AND_NEW_JOINT_PREREGISTRATION"
+  },
+  "enums": {
+    "candidate_status": ["READY", "BLOCKED_DEPENDENCY_FIT_BUDGET", "BLOCKED_INPUT_DEPENDENCY", "BLOCKED_UPSTREAM", "BLOCKED_UPSTREAM_AND_ACTUAL"],
+    "candidate_axis": ["spatial", "industry", "temporal", "joint"],
+    "composition_mode": ["FULL_OFFICIAL", "VISIBLE_CONDITIONAL", "COUNTERFACTUAL_CHILD_SUM", "UNUSABLE"],
+    "fold_status": ["PENDING_SCHEMA_EXPANSION", "BLOCKED_ADAPTIVE_SINGLE_YEAR", "BLOCKED_COMMON_FOLD_FEASIBILITY", "BLOCKED_AXIS_COMMON_OUTER_COUNT", "BLOCKED_FEASIBILITY", "CONDITIONAL_PARENT_FEATURE_IMPLEMENTATION_GATE", "BLOCKED_UPSTREAM", "BLOCKED_UPSTREAM_AND_ACTUAL"],
+    "route_authorization_status": ["AUTHORIZED_LIMITED_NUMERIC", "BLOCKED_FEATURE_CONSTRUCT_LINEAGE", "BLOCKED_PARENT_SUPPRESSION", "BLOCKED_INDEPENDENT_FAMILY_COUNT", "BLOCKED_UPSTREAM_AND_NEW_LOCK"]
+  },
+  "claim_guards": {
+    "clean_confirmation": false,
+    "fine_accuracy": false,
+    "fine_or_official_five_percent": false,
+    "current_snapshot_as_historical": false,
+    "suppression_residual_reconstruction": false,
+    "final_cube_modification": false,
+    "numeric_before_expanded_fold_and_schema_hash": false
+  }
+}
