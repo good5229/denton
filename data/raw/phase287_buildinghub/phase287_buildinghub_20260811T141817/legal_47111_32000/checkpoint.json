@@ -1,0 +1,19 @@
+{
+  "canonical_query_hash": "d1561e36064d901b9ad322af2c5b04f4013019a427fb914fb600e297ccb124be",
+  "pages": [
+    {
+      "content_type": "application/json",
+      "elapsed_seconds": 0.08165341708809137,
+      "http_status": 200,
+      "page_no": 1,
+      "raw_path": "data/raw/phase287_buildinghub/phase287_buildinghub_20260811T141817/legal_47111_32000/page_000001.json",
+      "raw_sha256": "63161879e2625dc4c060b08915f631ac88f12a22c1dadd351d279d63823880dd",
+      "retrieval_ended_at": "2026-08-11T05:20:49.287160+00:00",
+      "retrieval_started_at": "2026-08-11T05:20:49.205509+00:00",
+      "retry_count": 0
+    }
+  ],
+  "partition_id": "legal_47111_32000",
+  "schema_fingerprint": "3dc780d1286f790ac4c0791033a1fdd77d5f1d76eaed0646d0b42e68bee7de78",
+  "stable_total_count": 12
+}

@@ -1,0 +1,52 @@
+{
+  "canonical_query_hash": "8f0e731385385d236ea18c4cae954dbdd4a1b1e5526e5fe5552096d72cd38104",
+  "pages": [
+    {
+      "content_type": "application/json",
+      "elapsed_seconds": 0.1906197089701891,
+      "http_status": 200,
+      "page_no": 1,
+      "raw_path": "data/raw/phase287_buildinghub/phase287_buildinghub_20260811T141817/legal_47111_10700/page_000001.json",
+      "raw_sha256": "08521ccf784097348cfd1ad07168b4049d1f3ffe06a4a73c145ab7ab366c07f8",
+      "retrieval_ended_at": "2026-08-11T05:18:46.352670+00:00",
+      "retrieval_started_at": "2026-08-11T05:18:46.162047+00:00",
+      "retry_count": 0
+    },
+    {
+      "content_type": "application/json",
+      "elapsed_seconds": 0.1907221246510744,
+      "http_status": 200,
+      "page_no": 2,
+      "raw_path": "data/raw/phase287_buildinghub/phase287_buildinghub_20260811T141817/legal_47111_10700/page_000002.json",
+      "raw_sha256": "32d3ae0c7b7f8468ed48cf0e6ad8e27b3d9747fb6e188eb0a8f440bd10f5b16d",
+      "retrieval_ended_at": "2026-08-11T05:18:46.556064+00:00",
+      "retrieval_started_at": "2026-08-11T05:18:46.365350+00:00",
+      "retry_count": 0
+    },
+    {
+      "content_type": "application/json",
+      "elapsed_seconds": 0.20634424965828657,
+      "http_status": 200,
+      "page_no": 3,
+      "raw_path": "data/raw/phase287_buildinghub/phase287_buildinghub_20260811T141817/legal_47111_10700/page_000003.json",
+      "raw_sha256": "9a1768d33f2e84cb978bdaadcb8349be73b0c2d0337c951ceb454300d95441fb",
+      "retrieval_ended_at": "2026-08-11T05:18:46.774854+00:00",
+      "retrieval_started_at": "2026-08-11T05:18:46.568536+00:00",
+      "retry_count": 0
+    },
+    {
+      "content_type": "application/json",
+      "elapsed_seconds": 0.18698162492364645,
+      "http_status": 200,
+      "page_no": 4,
+      "raw_path": "data/raw/phase287_buildinghub/phase287_buildinghub_20260811T141817/legal_47111_10700/page_000004.json",
+      "raw_sha256": "7cba5387139c341ede22f99be88251f9db18dd94176d7f4c90b998daa0d8a6e0",
+      "retrieval_ended_at": "2026-08-11T05:18:46.973770+00:00",
+      "retrieval_started_at": "2026-08-11T05:18:46.786805+00:00",
+      "retry_count": 0
+    }
+  ],
+  "partition_id": "legal_47111_10700",
+  "schema_fingerprint": "3dc780d1286f790ac4c0791033a1fdd77d5f1d76eaed0646d0b42e68bee7de78",
+  "stable_total_count": 373
+}

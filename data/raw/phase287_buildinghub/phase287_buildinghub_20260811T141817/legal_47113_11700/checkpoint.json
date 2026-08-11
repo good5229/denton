@@ -1,0 +1,85 @@
+{
+  "canonical_query_hash": "53c728993382e5c7dfaba91e2c6bfe35cbcef4fd1ba4e2c0580ce96ae5ced644",
+  "pages": [
+    {
+      "content_type": "application/json",
+      "elapsed_seconds": 0.14891208428889513,
+      "http_status": 200,
+      "page_no": 1,
+      "raw_path": "data/raw/phase287_buildinghub/phase287_buildinghub_20260811T141817/legal_47113_11700/page_000001.json",
+      "raw_sha256": "539a3c7d7bcfab5ec769324088eb2c8d07c850cf2fda8e318d6726c9f36678cf",
+      "retrieval_ended_at": "2026-08-11T05:21:34.659015+00:00",
+      "retrieval_started_at": "2026-08-11T05:21:34.510108+00:00",
+      "retry_count": 0
+    },
+    {
+      "content_type": "application/json",
+      "elapsed_seconds": 0.4527709996327758,
+      "http_status": 200,
+      "page_no": 2,
+      "raw_path": "data/raw/phase287_buildinghub/phase287_buildinghub_20260811T141817/legal_47113_11700/page_000002.json",
+      "raw_sha256": "c9f7670997cce68b1b0ee278f8e5d319b694540d6b8a6fc988264f28075e6078",
+      "retrieval_ended_at": "2026-08-11T05:21:35.119661+00:00",
+      "retrieval_started_at": "2026-08-11T05:21:34.666912+00:00",
+      "retry_count": 0
+    },
+    {
+      "content_type": "application/json",
+      "elapsed_seconds": 0.1415221244096756,
+      "http_status": 200,
+      "page_no": 3,
+      "raw_path": "data/raw/phase287_buildinghub/phase287_buildinghub_20260811T141817/legal_47113_11700/page_000003.json",
+      "raw_sha256": "be4291c50502bba4367a77b96eb9884022d0ffdb3486100dda05bab7bb4bc3fa",
+      "retrieval_ended_at": "2026-08-11T05:21:35.273692+00:00",
+      "retrieval_started_at": "2026-08-11T05:21:35.132181+00:00",
+      "retry_count": 0
+    },
+    {
+      "content_type": "application/json",
+      "elapsed_seconds": 0.14086562488228083,
+      "http_status": 200,
+      "page_no": 4,
+      "raw_path": "data/raw/phase287_buildinghub/phase287_buildinghub_20260811T141817/legal_47113_11700/page_000004.json",
+      "raw_sha256": "14771f59b7706553bc50a21e295f396fa3891139321a81a9ed649c2c0075bf92",
+      "retrieval_ended_at": "2026-08-11T05:21:35.426495+00:00",
+      "retrieval_started_at": "2026-08-11T05:21:35.285643+00:00",
+      "retry_count": 0
+    },
+    {
+      "content_type": "application/json",
+      "elapsed_seconds": 0.2402154579758644,
+      "http_status": 200,
+      "page_no": 5,
+      "raw_path": "data/raw/phase287_buildinghub/phase287_buildinghub_20260811T141817/legal_47113_11700/page_000005.json",
+      "raw_sha256": "f288738499feec1290282685887f6bd0457a94d30369666715753a3346eaa469",
+      "retrieval_ended_at": "2026-08-11T05:21:35.678277+00:00",
+      "retrieval_started_at": "2026-08-11T05:21:35.438062+00:00",
+      "retry_count": 0
+    },
+    {
+      "content_type": "application/json",
+      "elapsed_seconds": 0.21966479066759348,
+      "http_status": 200,
+      "page_no": 6,
+      "raw_path": "data/raw/phase287_buildinghub/phase287_buildinghub_20260811T141817/legal_47113_11700/page_000006.json",
+      "raw_sha256": "f5c1de5e5960ac1f9bda2e71b6cf3823f61069a0e6425d29ab7d3510ef290796",
+      "retrieval_ended_at": "2026-08-11T05:21:35.904644+00:00",
+      "retrieval_started_at": "2026-08-11T05:21:35.684992+00:00",
+      "retry_count": 0
+    },
+    {
+      "content_type": "application/json",
+      "elapsed_seconds": 0.1302350414916873,
+      "http_status": 200,
+      "page_no": 7,
+      "raw_path": "data/raw/phase287_buildinghub/phase287_buildinghub_20260811T141817/legal_47113_11700/page_000007.json",
+      "raw_sha256": "0cc5f9b7c65716c0846f89c5b5428e916498a05f4a21a9e511987e1f467a7fd1",
+      "retrieval_ended_at": "2026-08-11T05:21:36.045305+00:00",
+      "retrieval_started_at": "2026-08-11T05:21:35.915075+00:00",
+      "retry_count": 0
+    }
+  ],
+  "partition_id": "legal_47113_11700",
+  "schema_fingerprint": "3dc780d1286f790ac4c0791033a1fdd77d5f1d76eaed0646d0b42e68bee7de78",
+  "stable_total_count": 661
+}

@@ -1,0 +1,30 @@
+{
+  "canonical_query_hash": "8b1ad51d7c93c2ba73506347254c4b15ed8e2f6bfe899af857f640c788d2a290",
+  "pages": [
+    {
+      "content_type": "application/json",
+      "elapsed_seconds": 0.15004695858806372,
+      "http_status": 200,
+      "page_no": 1,
+      "raw_path": "data/raw/phase287_buildinghub/phase287_buildinghub_20260811T141817/legal_47113_11100/page_000001.json",
+      "raw_sha256": "b55b681362b1956a2613d1886a8011e276a2b744fd01c31539011e08148cb4c7",
+      "retrieval_ended_at": "2026-08-11T05:21:23.755787+00:00",
+      "retrieval_started_at": "2026-08-11T05:21:23.605741+00:00",
+      "retry_count": 0
+    },
+    {
+      "content_type": "application/json",
+      "elapsed_seconds": 0.202457832172513,
+      "http_status": 200,
+      "page_no": 2,
+      "raw_path": "data/raw/phase287_buildinghub/phase287_buildinghub_20260811T141817/legal_47113_11100/page_000002.json",
+      "raw_sha256": "057ed709abb9ef13d3e129da2ca099e8b2d3d5939e8d03b70f6e93d1dbe9dd12",
+      "retrieval_ended_at": "2026-08-11T05:21:23.966282+00:00",
+      "retrieval_started_at": "2026-08-11T05:21:23.763840+00:00",
+      "retry_count": 0
+    }
+  ],
+  "partition_id": "legal_47113_11100",
+  "schema_fingerprint": "3dc780d1286f790ac4c0791033a1fdd77d5f1d76eaed0646d0b42e68bee7de78",
+  "stable_total_count": 125
+}
