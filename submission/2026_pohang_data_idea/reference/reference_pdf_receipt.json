@@ -1,0 +1,32 @@
+{
+  "purpose": "usable_pdf_rendition_of_reference_hwpx",
+  "renderer": "kordoc_4.7.2_layout_svg_plus_macos_quicklook_raster_pdf",
+  "stacked_svg_sha256": "48f210cd8cf8c0fc2b35edc977fcaef7e1fa5fe462d6b28919cc35332c23c847",
+  "page_count": 52,
+  "pixel_width": 1191,
+  "output_pdf": "submission/2026_pohang_data_idea/reference/국방벤처_혁신기술_지원사업_최종보고서_활용본.pdf",
+  "output_pdf_sha256": "ec09ec89560cfdac9538a23c189583eceb8f8e10bfabb5d648413b179787743f",
+  "contact_sheets": [
+    {
+      "path": "submission/2026_pohang_data_idea/review/reference_report_rendered_pages/reference_report_contact_sheet_01.png",
+      "sha256": "f32399c612450d8f269df5e33d00a2f2558f541dedf193ecdf76b43ba70184bb"
+    },
+    {
+      "path": "submission/2026_pohang_data_idea/review/reference_report_rendered_pages/reference_report_contact_sheet_02.png",
+      "sha256": "eb72910f864fd48c70c3021fdda73fe76f5cdd8a84c29d03597858786c45adaa"
+    },
+    {
+      "path": "submission/2026_pohang_data_idea/review/reference_report_rendered_pages/reference_report_contact_sheet_03.png",
+      "sha256": "4a255449702fb3a0d476a37d207482f96a85fff7400751b4baa0dbfc59a443f8"
+    },
+    {
+      "path": "submission/2026_pohang_data_idea/review/reference_report_rendered_pages/reference_report_contact_sheet_04.png",
+      "sha256": "f0215deff6d607aeef9b45516e1f643cff412debf9c628bed94a4782862f51ec"
+    },
+    {
+      "path": "submission/2026_pohang_data_idea/review/reference_report_rendered_pages/reference_report_contact_sheet_05.png",
+      "sha256": "63bffeaef764a0ce93c9362cae1a1a1963cf7c86833d2c4734b86870f2cc86bb"
+    }
+  ],
+  "limitation": "PDF is a high-resolution kordoc layout rendition. The original HWPX remains the authoritative editable file."
+}

@@ -250,6 +250,37 @@ def arrow(c: canvas.Canvas, x1: float, y1: float, x2: float, y2: float, color=BL
     c.line(x2, y2, x2 - 6, y2 - 4)
 
 
+def label_bar(c: canvas.Canvas, x: float, y: float, width: float, text: str,
+              fill=NAVY) -> None:
+    c.setFillColor(fill)
+    c.roundRect(x, y, width, 17, 3, fill=1, stroke=0)
+    outline_centered(c, x + width / 2, y + 4.5, text, 8.2, colors.white)
+
+
+def metric_card(c: canvas.Canvas, x: float, y: float, width: float, height: float,
+                value: str, label: str, fill=LIGHT_BLUE, stroke=BLUE) -> None:
+    c.setFillColor(fill)
+    c.setStrokeColor(stroke)
+    c.setLineWidth(0.9)
+    c.roundRect(x, y, width, height, 5, fill=1, stroke=1)
+    outline_centered(c, x + width / 2, y + height - 20, value, 12.5, NAVY)
+    outline_centered(c, x + width / 2, y + 8, label, 7.8, colors.HexColor("#44576A"))
+    invisible_text(c, x + 6, y + 6, f"{value} {label}")
+
+
+def report_row(c: canvas.Canvas, x: float, y: float, width: float, height: float,
+               label: str, body: str, tint=LIGHT_BLUE) -> None:
+    label_width = 90
+    c.setFillColor(tint)
+    c.setStrokeColor(colors.HexColor("#AAB8C6"))
+    c.rect(x, y, label_width, height, fill=1, stroke=1)
+    c.setFillColor(colors.white)
+    c.rect(x + label_width, y, width - label_width, height, fill=1, stroke=1)
+    outline_centered(c, x + label_width / 2, y + height / 2 - 3, label, 8.8, NAVY)
+    draw_text(c, x + label_width + 10, y + height - 14, body,
+              width - label_width - 18, 8.7, 10.7, colors.HexColor("#25384B"))
+
+
 def overlay_page1(font_chars: set[int]) -> bytes:
     out = io.BytesIO()
     c = canvas.Canvas(out, pagesize=A4)
@@ -266,12 +297,22 @@ def overlay_page1(font_chars: set[int]) -> bytes:
         mask(c, x + 1, y + 1, w - 2, h - 2)
     for heading, y in [("아이디어 명칭", 528), ("분석 목적", 438), ("핵심 내용", 330), ("분석 방법", 234), ("필요 데이터", 129)]:
         invisible_text(c, 66, y, heading)
-    draw_text(c, 66, 596, "포항시 세부 공간과 산업의 월별 변화를 보고 지원사업 구성, 현지점검, 시정현안 검토의 확인 순서를 제시한다. 공식통계, 공개 활동자료, 구조적 계산을 확인등급으로 구분하고 상위합을 유지한다.", 462, 10.0, 12.0)
-    draw_text(c, 66, 496, "포항시 행정동, 업종별 월간 산업활동 정책지도", 462, 11.0, 14.0)
-    draw_text(c, 66, 411, "공식통계는 시 전체, 연간 중심이라 행정동과 산업의 월별 변화를 사업 구성 전에 확인할 수 없다. 월별 신호로 확인 대상을 선별하고 담당자가 행정자료, 기업간담회, 현지에서 원인을 다시 확인한다. 직접 실제 수치가 없는 항목은 구조적 계산으로 표시한다.", 462, 10.0, 12.2)
-    draw_text(c, 66, 298, "공간(시, 구, 행정동), 산업(대, 중, 세부), 시점(연, 분기, 월)의 각 3개 구조를 만든다. 지도, 월별 변화, 대조표에서 변화와 기여 산업, 확인등급을 함께 보고, 확인자료가 약한 후보는 Denton 기준선으로 반환한다.", 462, 10.0, 12.0)
-    draw_text(c, 66, 205, "1. 출처, 기준시점, 공표일 기록  2. 경계, 행정구분, 산업구분, 없는 자료 점검\n3. 산업, 공간 구조 배분  4. 연간 총합을 유지하는 분기, 월 배분\n5. 모든 구조 상위합 확인  6. 실제 수치 부분 기준선 대조  7. 우수하지 않은 후보 안전 반환", 462, 10.0, 12.0)
-    draw_text(c, 66, 100, "현재: 공간내총생산, 부가가치, 사업체, 종사자, 인구, 산업생산, 전기, 항만, 인허가\n연계: 지원사업 대상, 집행, 성과와 사전, 확정 통계의 공간, 산업별 집계자료\n관리: 사용 전 행정구분, 없는 자료, 합계 검사와 공식통계 발표 후 차이 기록", 462, 10.0, 12.0)
+    label_bar(c, 66, 581, 88, "제안 요약")
+    draw_text(c, 166, 597, "포항의 공간, 산업, 월별 변화를 하나의 정책지도에서 확인하고 지원사업, 현지점검, 시정현안의 확인 순서를 제시한다. 공식통계, 활동자료, 구조적 계산을 확인등급으로 구분한다.", 355, 9.1, 10.8)
+    label_bar(c, 66, 481, 88, "아이디어")
+    draw_text(c, 166, 499, "포항시 행정동, 업종별 월간 산업활동 정책지도", 355, 10.8, 13.0, NAVY)
+
+    label_bar(c, 66, 395, 88, "정책 문제")
+    draw_text(c, 166, 414, "공식통계는 시 전체, 연간 중심이다. 사업 구성 시점에는 공간과 산업의 우선 확인 대상이 없다. 월별 신호로 대상을 선별하고 담당자가 행정자료, 기업간담회, 현지에서 원인을 재확인한다.", 355, 9.0, 10.6)
+
+    label_bar(c, 66, 292, 88, "핵심 구조")
+    draw_text(c, 166, 298, "공간, 산업, 시점의 각 3개 구조로 27개 조합을 만든다. 지도, 월별 변화, 기여 산업, 확인등급을 함께 제공하고 후보가 기준선보다 우수하지 않으면 Denton 기준선으로 반환한다.", 355, 9.0, 10.6)
+
+    label_bar(c, 66, 199, 88, "수행 절차")
+    draw_text(c, 166, 205, "1. 출처와 공표일 기록  2. 경계, 행정구분, 산업구분 점검\n3. 산업과 공간 배분  4. 연간합을 유지하는 분기, 월 배분\n5. 상위합 확인  6. 기준선 대조  7. 안전 반환", 355, 8.8, 10.5)
+
+    label_bar(c, 66, 94, 88, "데이터")
+    draw_text(c, 166, 100, "기준: 공간내총생산, 부가가치, 사업체, 종사자, 인구\n월간: 산업생산, 전기, 항만, 인허가  연계: 지원 대상, 집행, 성과\n관리: 공표일, 개정, 행정구분, 없는 자료, 합계와 사용 기록", 355, 8.8, 10.5)
     c.save()
     return out.getvalue()
 
@@ -283,29 +324,43 @@ def overlay_page2() -> bytes:
     mask(c, 59, 587, 476, 65)
     mask(c, 58, 100, 480, 480)
     invisible_text(c, 66, 666, "활용방안(계획)")
-    draw_text(c, 66, 795, "정책 연계: 시 내부 사업체, 지원사업, 산업지구의 대상, 집행, 성과를 공간, 산업별 집계자료로 결합한다. 개인정보는 사용하지 않고 자료별 담당부서, 기준시점, 공표일, 개정 기록을 기록한다.", 462, 10.0, 13.0)
-    draw_text(c, 66, 748, "정기 관리: 월 자료 사용 전에 행정구분, 경계, 없는 자료, 상위합을 검사한다. 공식통계 발표 후 계산 수치와 차이를 기록하고 세부공간 수입, 생산, 고용의 합법적 집계자료를 정기 수집해 직접 확인 대상을 확대한다.", 462, 10.0, 13.0)
-    draw_text(c, 66, 636, "월별 신호는 담당자의 확인 순서를 지원한다. 이상 공간, 산업을 선별하고 행정자료, 현지조사, 기업간담회로 원인을 확인하며 지원사업, 공약회의에서 조치와 확인등급을 함께 기록한다.", 462, 10.0, 12.8)
+    label_bar(c, 66, 786, 88, "연계 기준")
+    draw_text(c, 166, 800, "시 내부 지원사업의 대상, 집행, 성과를 공간, 산업별 집계자료로 결합한다. 개인정보는 사용하지 않고 담당부서, 기준시점, 공표일, 개정, 파일 확인 수치를 기록한다.", 355, 8.9, 10.8)
+    label_bar(c, 66, 734, 88, "관리 기준", TEAL)
+    draw_text(c, 166, 748, "월 자료 사용 전 행정구분, 경계, 없는 자료, 자료 기준, 상위합을 검사한다. 공식통계 발표 후 계산 수치와 차이, 수정 이유, 확인등급을 기록한다.", 355, 8.9, 10.8)
+    draw_text(c, 66, 636, "월별 신호는 담당자의 확인 순서를 지원한다. 이상 공간과 산업을 선별하고 행정자료, 현지조사, 기업간담회로 원인을 확인한 이후 지원사업과 시정현안의 조치 기록을 관리한다.", 462, 9.2, 11.2)
 
-    outline_line(c, 66, 520, "분석 구조와 안전 절차", 13, NAVY)
-    labels = [("공식통계", LIGHT_BLUE), ("정보 없음", LIGHT_ORANGE), ("다해상도 점검", LIGHT_TEAL), ("행정 행동", LIGHT_BLUE)]
-    xs = [66, 188, 310, 432]
-    for (label, fill), x in zip(labels, xs):
-        box(c, x, 442, 96, 48, label, fill)
-    for x in [162, 284, 406]:
-        arrow(c, x + 3, 466, x + 20, 466)
-    draw_text(c, 66, 425, "공식 수치, 구조적 계산, 확인자료 등급을 분리하고, 후보가 기준선보다 우수하지 않으면 사용에 적용하지 않는다.", 462, 10.0, 13.0, TEAL)
+    outline_line(c, 66, 550, "분석 체계와 안전 통제", 13, NAVY)
+    stages = [
+        ("자료", "공식통계\n활동자료", LIGHT_BLUE, BLUE),
+        ("표준화", "경계, 행정\n산업 기준", colors.HexColor("#F1F4F8"), colors.HexColor("#75879A")),
+        ("배분", "산업, 공간\n분기, 월", LIGHT_TEAL, TEAL),
+        ("확인", "상위합\n기준선 대조", LIGHT_ORANGE, ORANGE),
+        ("제공", "지도, 변화\n확인등급", LIGHT_BLUE, BLUE),
+    ]
+    for i, (title, body, fill, stroke) in enumerate(stages):
+        x = 66 + i * 94
+        c.setFillColor(fill); c.setStrokeColor(stroke); c.setLineWidth(1)
+        c.roundRect(x, 444, 78, 70, 5, fill=1, stroke=1)
+        outline_centered(c, x + 39, 489, title, 9.0, NAVY)
+        draw_text(c, x + 8, 471, body, 62, 8.0, 10.0, colors.HexColor("#34495E"))
+        if i < 4:
+            arrow(c, x + 80, 478, x + 91, 478, stroke)
 
-    steps = ["자료 수집", "자료 검정", "산업 배분", "공간 배분", "시간 배분", "회계 검정", "안전 반환", "정책 제공"]
-    for i, label in enumerate(steps):
-        col, row = i % 4, i // 4
-        x, y = 66 + col * 122, 310 - row * 68
-        fill = LIGHT_BLUE if row == 0 else LIGHT_TEAL
-        box(c, x, y, 96, 43, f"{i + 1}. {label}", fill, BLUE if row == 0 else TEAL)
-        if col < 3:
-            arrow(c, x + 98, y + 21, x + 117, y + 21, BLUE if row == 0 else TEAL)
-    draw_text(c, 66, 196, "523,872행, 27개 집계 조합. 최대 회계오차 4.657e-10 이하, 산업 중간 구조 오차 8.4941%p, 행정동과 중간산업 공간구조 오차 2.8744%p", 462, 10.0, 12.6, NAVY)
-    draw_text(c, 66, 158, "회계 정합성은 예상 정확도가 아니다. 직접 실제 수치가 없는 세부 항목은 구조적 계산으로 표시하고 현지 확인 전 자동 결정에 사용하지 않는다.", 462, 10.0, 13.0)
+    outline_line(c, 66, 410, "성과와 확인 자료", 12.5, NAVY)
+    metric_card(c, 66, 342, 108, 55, "27개", "집계 조합")
+    metric_card(c, 184, 342, 108, 55, "523,872행", "정책 자료", LIGHT_TEAL, TEAL)
+    metric_card(c, 302, 342, 108, 55, "4.657e-10", "최대 회계오차", LIGHT_ORANGE, ORANGE)
+    metric_card(c, 420, 342, 108, 55, "기준선", "안전 반환")
+
+    report_row(c, 66, 291, 462, 38, "산업구조", "실제 수치가 있는 시 산업 중간구조 오차 8.4941%p", LIGHT_BLUE)
+    report_row(c, 66, 253, 462, 38, "공간구조", "실제 수치가 있는 행정동과 중간산업 구조 오차 2.8744%p", LIGHT_TEAL)
+    report_row(c, 66, 215, 462, 38, "안전기준", "후보가 기준선보다 우수하지 않으면 사용 수치에 적용하지 않는다.", LIGHT_ORANGE)
+
+    c.setFillColor(colors.HexColor("#FFF4E8")); c.setStrokeColor(ORANGE)
+    c.roundRect(66, 126, 462, 66, 5, fill=1, stroke=1)
+    outline_line(c, 78, 171, "해석 기준", 9.5, ORANGE)
+    draw_text(c, 78, 153, "회계 정합성은 예상 정확도가 아니다. 직접 실제 수치가 없는 세부 항목은 구조적 계산으로 표시하고 현지 확인 전 자동 결정, 기업평가, 지원배제에 사용하지 않는다.", 438, 8.9, 10.8)
     c.save()
     return out.getvalue()
 
@@ -315,30 +370,51 @@ def overlay_page3() -> bytes:
     c = canvas.Canvas(out, pagesize=A4)
     # Page 5 is reused only for its exact official header; clear the body below it.
     mask(c, 50, 35, 500, 625)
-    outline_centered(c, W / 2, 620, "정책 사용과 기대성과", 15, NAVY)
+    outline_centered(c, W / 2, 623, "정책 활용, 사용 절차와 기대성과", 15, NAVY)
 
-    box(c, 62, 535, 195, 82, "현재", colors.HexColor("#F5F7FA"), colors.HexColor("#8B98A8"))
-    draw_text(c, 78, 584, "공식통계 발표 대기\n시 전체 수치 확인\n조사 이후 사후 처리", 165, 10.0, 14.0)
-    arrow(c, 270, 576, 325, 576, ORANGE)
-    box(c, 338, 515, 195, 102, "개선", LIGHT_BLUE, BLUE)
-    draw_text(c, 354, 584, "월별 신호 확인\n이상 공간, 산업 선별\n현지, 지원 검토\n공식통계 발표 후 보정", 165, 10.0, 14.0)
+    report_row(c, 62, 555, 471, 46, "현재", "공식통계 발표 후 시 전체 수치를 확인하고 더 조사하는 사후 처리", colors.HexColor("#F1F4F8"))
+    report_row(c, 62, 509, 471, 46, "개선", "월별 신호로 확인 대상을 선별하고 현지 확인, 조치, 공식통계 보정을 기록", LIGHT_BLUE)
 
-    outline_line(c, 62, 480, "세 가지 정책 활용", 12.5, NAVY)
+    outline_line(c, 62, 475, "부서별 활용 시나리오", 12.5, NAVY)
     uses = [
-        ("1. 산업활동 조기경보", "경제 담당자가 월간 회의 전에 변화 공간, 산업과 기여 항목을 보고 현지점검 후보를 정한다."),
-        ("2. 지원사업 우선 검토", "기업, 고용지원 담당자가 사업 구성, 집행 때 산업지구, 상권, 고용 변화와 현재 대상을 대조한다."),
-        ("3. 공약, 시정현안 점검", "기획, 평가 담당자가 월별 변화, 부서 조치, 사전, 확정 통계의 수정 기록을 함께 관리한다."),
+        ("산업경제", "월간 회의 3일 전", "변화 공간, 산업과 기여 항목", "현지점검 후보와 확인 항목"),
+        ("기업, 고용", "사업 구성, 집행 점검", "산업지구, 상권, 고용과 지원대상", "더 확인하고 기업간담회 순서"),
+        ("기획, 평가", "분기별 시정현안 점검", "월별 변화, 부서 조치, 수정 기록", "확인등급과 미확인 제한 보고"),
     ]
-    for i, (title, body) in enumerate(uses):
-        y = 385 - i * 95
-        box(c, 62, y, 471, 70, title, LIGHT_TEAL if i != 1 else LIGHT_ORANGE, TEAL if i != 1 else ORANGE)
-        draw_text(c, 78, y + 38, body, 438, 10.0, 13.0)
+    headers = ["담당", "사용 시점", "확인 신호", "행정 행동"]
+    widths = [78, 104, 144, 145]
+    x = 62
+    for header, width in zip(headers, widths):
+        c.setFillColor(NAVY); c.setStrokeColor(colors.white)
+        c.rect(x, 433, width, 24, fill=1, stroke=1)
+        outline_centered(c, x + width / 2, 440, header, 8.2, colors.white)
+        x += width
+    for row_i, row in enumerate(uses):
+        y = 375 - row_i * 58
+        x = 62
+        tint = LIGHT_TEAL if row_i % 2 == 0 else colors.white
+        for col_i, (text_value, width) in enumerate(zip(row, widths)):
+            c.setFillColor(tint); c.setStrokeColor(colors.HexColor("#AAB8C6"))
+            c.rect(x, y, width, 58, fill=1, stroke=1)
+            draw_text(c, x + 7, y + 41, text_value, width - 14, 8.2, 10.0,
+                      NAVY if col_i == 0 else colors.HexColor("#2F4052"))
+            x += width
 
-    c.setFillColor(colors.HexColor("#FFF4E8"))
-    c.setStrokeColor(ORANGE)
-    c.roundRect(62, 68, 471, 78, 6, fill=1, stroke=1)
-    draw_text(c, 76, 126, "해석 한계", 440, 10.8, 14.0, ORANGE)
-    draw_text(c, 76, 105, "직접 실제 수치가 없는 행정동, 세부산업, 월 항목은 구조적 계산이다. 현지 확인과 공식통계 보정 전에는 자동 결정에 사용하지 않는다.", 440, 10.0, 12.8)
+    outline_line(c, 62, 188, "도입 일정", 11.5, NAVY)
+    roadmap = [("1순서", "자료, 행정 점검"), ("2순서", "월간 사전 사용"), ("3순서", "부서 기준 고정"), ("4순서", "공식통계 사후평가")]
+    for i, (step, body) in enumerate(roadmap):
+        x = 62 + i * 118
+        c.setFillColor(LIGHT_BLUE if i < 2 else LIGHT_TEAL); c.setStrokeColor(BLUE if i < 2 else TEAL)
+        c.roundRect(x, 127, 103, 47, 4, fill=1, stroke=1)
+        outline_centered(c, x + 51.5, 154, step, 8.7, NAVY)
+        outline_centered(c, x + 51.5, 136, body, 7.8, colors.HexColor("#3A4D60"))
+        if i < 3:
+            arrow(c, x + 105, 150, x + 115, 150, BLUE)
+
+    c.setFillColor(colors.HexColor("#FFF4E8")); c.setStrokeColor(ORANGE)
+    c.roundRect(62, 55, 471, 54, 5, fill=1, stroke=1)
+    outline_line(c, 75, 91, "사용 한계", 9.5, ORANGE)
+    draw_text(c, 75, 76, "직접 실제 수치가 없는 행정동, 세부산업, 월 항목은 구조적 계산이다. 담당자 확인 전 자동 결정, 기업평가, 지원배제에 사용하지 않는다.", 440, 8.7, 10.5)
     outline_centered(c, W / 2, 35, "- 7 -", 10, colors.black)
     c.save()
     return out.getvalue()

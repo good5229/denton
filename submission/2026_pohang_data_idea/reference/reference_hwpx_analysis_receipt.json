@@ -1,0 +1,381 @@
+{
+  "purpose": "kordoc_text_and_style_analysis_only",
+  "source_path": "/Users/bellhundred/Desktop/별첨1_(국방벤처, 혁신기술) 지원사업 최종보고서_Ver.0.61_20260720_GDL 종합본.hwpx",
+  "source_sha256": "09d022e92bbdd2d1d8525d32d75336eed85d9354739ac6df47ca61e654e48775",
+  "working_copy_path": "/private/tmp/phase293_reference_text_only.hwpx",
+  "working_copy_sha256": "0b043b0304624793a2dca3fd83b8191353b62b05436c37bdbc20b7278830add6",
+  "kept_member_count": 11,
+  "omitted_bindata_count": 92,
+  "omitted_uncompressed_bytes": 370005374,
+  "omitted_members": [
+    {
+      "path": "BinData/image1.emf",
+      "uncompressed_bytes": 2783088
+    },
+    {
+      "path": "BinData/image2.wmf",
+      "uncompressed_bytes": 1654716
+    },
+    {
+      "path": "BinData/image3.wmf",
+      "uncompressed_bytes": 1831022
+    },
+    {
+      "path": "BinData/image4.wmf",
+      "uncompressed_bytes": 1749540
+    },
+    {
+      "path": "BinData/image5.jpg",
+      "uncompressed_bytes": 238991
+    },
+    {
+      "path": "BinData/image6.wmf",
+      "uncompressed_bytes": 10413136
+    },
+    {
+      "path": "BinData/image7.emf",
+      "uncompressed_bytes": 14679560
+    },
+    {
+      "path": "BinData/image8.wmf",
+      "uncompressed_bytes": 1068822
+    },
+    {
+      "path": "BinData/image9.emf",
+      "uncompressed_bytes": 957408
+    },
+    {
+      "path": "BinData/image10.wmf",
+      "uncompressed_bytes": 3815080
+    },
+    {
+      "path": "BinData/image11.wmf",
+      "uncompressed_bytes": 28209918
+    },
+    {
+      "path": "BinData/image12.wmf",
+      "uncompressed_bytes": 39935114
+    },
+    {
+      "path": "BinData/image13.wmf",
+      "uncompressed_bytes": 301902
+    },
+    {
+      "path": "BinData/image14.wmf",
+      "uncompressed_bytes": 32882756
+    },
+    {
+      "path": "BinData/image15.wmf",
+      "uncompressed_bytes": 459278
+    },
+    {
+      "path": "BinData/image16.wmf",
+      "uncompressed_bytes": 367450
+    },
+    {
+      "path": "BinData/image17.bmp",
+      "uncompressed_bytes": 27138
+    },
+    {
+      "path": "BinData/image18.bmp",
+      "uncompressed_bytes": 27522
+    },
+    {
+      "path": "BinData/image19.bmp",
+      "uncompressed_bytes": 206754
+    },
+    {
+      "path": "BinData/image20.bmp",
+      "uncompressed_bytes": 205194
+    },
+    {
+      "path": "BinData/image21.bmp",
+      "uncompressed_bytes": 196402
+    },
+    {
+      "path": "BinData/image22.wmf",
+      "uncompressed_bytes": 4567848
+    },
+    {
+      "path": "BinData/image23.wmf",
+      "uncompressed_bytes": 511416
+    },
+    {
+      "path": "BinData/image24.wmf",
+      "uncompressed_bytes": 4024712
+    },
+    {
+      "path": "BinData/image25.wmf",
+      "uncompressed_bytes": 4081898
+    },
+    {
+      "path": "BinData/image26.wmf",
+      "uncompressed_bytes": 4054884
+    },
+    {
+      "path": "BinData/image27.wmf",
+      "uncompressed_bytes": 3423952
+    },
+    {
+      "path": "BinData/image28.wmf",
+      "uncompressed_bytes": 3432388
+    },
+    {
+      "path": "BinData/image29.wmf",
+      "uncompressed_bytes": 5997436
+    },
+    {
+      "path": "BinData/image30.png",
+      "uncompressed_bytes": 294030
+    },
+    {
+      "path": "BinData/image31.png",
+      "uncompressed_bytes": 257805
+    },
+    {
+      "path": "BinData/image32.png",
+      "uncompressed_bytes": 169107
+    },
+    {
+      "path": "BinData/image33.png",
+      "uncompressed_bytes": 133082
+    },
+    {
+      "path": "BinData/image34.emf",
+      "uncompressed_bytes": 41650736
+    },
+    {
+      "path": "BinData/image35.emf",
+      "uncompressed_bytes": 8345140
+    },
+    {
+      "path": "BinData/image36.png",
+      "uncompressed_bytes": 262008
+    },
+    {
+      "path": "BinData/image37.png",
+      "uncompressed_bytes": 304660
+    },
+    {
+      "path": "BinData/image38.png",
+      "uncompressed_bytes": 245526
+    },
+    {
+      "path": "BinData/image39.emf",
+      "uncompressed_bytes": 199912
+    },
+    {
+      "path": "BinData/image40.emf",
+      "uncompressed_bytes": 1662724
+    },
+    {
+      "path": "BinData/image41.png",
+      "uncompressed_bytes": 261931
+    },
+    {
+      "path": "BinData/image42.png",
+      "uncompressed_bytes": 201079
+    },
+    {
+      "path": "BinData/image43.png",
+      "uncompressed_bytes": 425679
+    },
+    {
+      "path": "BinData/image44.png",
+      "uncompressed_bytes": 171912
+    },
+    {
+      "path": "BinData/image45.png",
+      "uncompressed_bytes": 155820
+    },
+    {
+      "path": "BinData/image46.png",
+      "uncompressed_bytes": 441665
+    },
+    {
+      "path": "BinData/image47.png",
+      "uncompressed_bytes": 200208
+    },
+    {
+      "path": "BinData/image48.emf",
+      "uncompressed_bytes": 721488
+    },
+    {
+      "path": "BinData/image49.png",
+      "uncompressed_bytes": 316610
+    },
+    {
+      "path": "BinData/image50.png",
+      "uncompressed_bytes": 446932
+    },
+    {
+      "path": "BinData/image51.bmp",
+      "uncompressed_bytes": 848014
+    },
+    {
+      "path": "BinData/image52.bmp",
+      "uncompressed_bytes": 732774
+    },
+    {
+      "path": "BinData/image53.bmp",
+      "uncompressed_bytes": 1161562
+    },
+    {
+      "path": "BinData/image54.bmp",
+      "uncompressed_bytes": 2144674
+    },
+    {
+      "path": "BinData/image55.bmp",
+      "uncompressed_bytes": 2072142
+    },
+    {
+      "path": "BinData/image56.bmp",
+      "uncompressed_bytes": 2033982
+    },
+    {
+      "path": "BinData/image57.bmp",
+      "uncompressed_bytes": 406774
+    },
+    {
+      "path": "BinData/image58.bmp",
+      "uncompressed_bytes": 1503942
+    },
+    {
+      "path": "BinData/image59.bmp",
+      "uncompressed_bytes": 1533830
+    },
+    {
+      "path": "BinData/image60.bmp",
+      "uncompressed_bytes": 1914614
+    },
+    {
+      "path": "BinData/image61.bmp",
+      "uncompressed_bytes": 811566
+    },
+    {
+      "path": "BinData/image62.bmp",
+      "uncompressed_bytes": 1481814
+    },
+    {
+      "path": "BinData/image63.bmp",
+      "uncompressed_bytes": 1248054
+    },
+    {
+      "path": "BinData/image64.bmp",
+      "uncompressed_bytes": 986622
+    },
+    {
+      "path": "BinData/image65.bmp",
+      "uncompressed_bytes": 1126830
+    },
+    {
+      "path": "BinData/image66.bmp",
+      "uncompressed_bytes": 872646
+    },
+    {
+      "path": "BinData/image67.bmp",
+      "uncompressed_bytes": 877554
+    },
+    {
+      "path": "BinData/image68.bmp",
+      "uncompressed_bytes": 1596438
+    },
+    {
+      "path": "BinData/image69.jpeg",
+      "uncompressed_bytes": 2100603
+    },
+    {
+      "path": "BinData/image70.jpeg",
+      "uncompressed_bytes": 2037697
+    },
+    {
+      "path": "BinData/image71.jfif",
+      "uncompressed_bytes": 2158548
+    },
+    {
+      "path": "BinData/image72.wmf",
+      "uncompressed_bytes": 14485738
+    },
+    {
+      "path": "BinData/image73.png",
+      "uncompressed_bytes": 1893141
+    },
+    {
+      "path": "BinData/image74.jpeg",
+      "uncompressed_bytes": 35529
+    },
+    {
+      "path": "BinData/image75.jpeg",
+      "uncompressed_bytes": 25372
+    },
+    {
+      "path": "BinData/image76.jpeg",
+      "uncompressed_bytes": 216409
+    },
+    {
+      "path": "BinData/image77.jpeg",
+      "uncompressed_bytes": 203250
+    },
+    {
+      "path": "BinData/image78.png",
+      "uncompressed_bytes": 11076
+    },
+    {
+      "path": "BinData/image79.png",
+      "uncompressed_bytes": 10617
+    },
+    {
+      "path": "BinData/image80.png",
+      "uncompressed_bytes": 10903
+    },
+    {
+      "path": "BinData/image81.png",
+      "uncompressed_bytes": 11933
+    },
+    {
+      "path": "BinData/image82.png",
+      "uncompressed_bytes": 10001
+    },
+    {
+      "path": "BinData/image83.png",
+      "uncompressed_bytes": 11454
+    },
+    {
+      "path": "BinData/image84.bmp",
+      "uncompressed_bytes": 1751190
+    },
+    {
+      "path": "BinData/image85.bmp",
+      "uncompressed_bytes": 1523734
+    },
+    {
+      "path": "BinData/image86.bmp",
+      "uncompressed_bytes": 15436342
+    },
+    {
+      "path": "BinData/image87.emf",
+      "uncompressed_bytes": 3583344
+    },
+    {
+      "path": "BinData/image88.emf",
+      "uncompressed_bytes": 30590264
+    },
+    {
+      "path": "BinData/image89.emf",
+      "uncompressed_bytes": 13913672
+    },
+    {
+      "path": "BinData/image90.bmp",
+      "uncompressed_bytes": 27433782
+    },
+    {
+      "path": "BinData/image91.emf",
+      "uncompressed_bytes": 111788
+    },
+    {
+      "path": "BinData/image92.emf",
+      "uncompressed_bytes": 111776
+    }
+  ],
+  "source_modified": false
+}

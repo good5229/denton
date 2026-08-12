@@ -3,9 +3,9 @@
   "external_font_license_dependency": false,
   "files": [
     {
-      "bytes": 4372,
+      "bytes": 6414,
       "path": "submission/2026_pohang_data_idea/source/attachment2_idea_plan_content.md",
-      "sha256": "458d61b3dc6474dc26a47d96fc754c346921e371583f4f48cb9c5e77e2c26410"
+      "sha256": "34197e668d468e84fe934d3b30890a20b741d57c027a9b549ccce654432551d3"
     },
     {
       "bytes": 1043,
@@ -30,7 +30,7 @@
     {
       "bytes": 1138,
       "path": "submission/2026_pohang_data_idea/source/official_pdf_overlay_receipt.json",
-      "sha256": "98418090db116373d5145d378d01803c712ecdd66049c73be5f9ee1fbee3c74f"
+      "sha256": "170666955fa2b73d3c9312b3228862286424db963c77e43c6f3ddb04f9bc1e01"
     },
     {
       "bytes": 89958,
@@ -78,9 +78,9 @@
       "sha256": "9ff45c9be25ae3d2b45c3239009c91f4fbf92458b7e747104eb3f45a5af1163e"
     },
     {
-      "bytes": 5297271,
+      "bytes": 5149956,
       "path": "submission/2026_pohang_data_idea/final/붙임2_아이디어계획서.pdf",
-      "sha256": "6aef25b5f55c249f6fc594fe07119c01d885b4c42f224cff24e947bf50a2a243"
+      "sha256": "e16a5406c06612f76b258eddc49a6b83f1b4ec892d0b3de6b54ad84ba30427f8"
     },
     {
       "bytes": 187567,
@@ -93,9 +93,9 @@
       "sha256": "861606dcc2ed1fd2c932c4e73f1146428a5a15ec3798b144d745d670cfd1c5eb"
     },
     {
-      "bytes": 5781371,
+      "bytes": 5634056,
       "path": "submission/2026_pohang_data_idea/review/제출서류_붙임1-4_검토용통합본.pdf",
-      "sha256": "9f2dd1032acc2287eec9163864dbd2ca735cfdaae89aa3a262f6dc011d0926e0"
+      "sha256": "e3a97371cd65e5ad934b2d30dee33efa1507fab7ee9c39f0060623529b6c3a46"
     }
   ],
   "final_cube_modified": false,
