@@ -185,3 +185,13 @@ Final result: **NOT_PASS_PRE_COMMIT**. The repository baseline remains protected
 - protected26/P0/P1 및 기존 nationwide staged11 restricted patch `be602f7ef2b3ee787e5063c8db02f4917f9177266bf5aab5d5174cb9af4be9b4`는 변경하지 않았다.
 
 최종 재현성 판정은 **`PASS_PRE_COMMIT_ATTACHMENT2_READY_PENDING_USER_SIGNATURES`**다. 이 판정은 붙임 2 및 fail-closed placeholder package의 보존 commit을 허용하며, 개인정보·동의·서명이 없는 붙임 1·3·4의 실제 제출이나 이메일 발송을 승인하지 않는다.
+
+## Detailed-content revision reproducibility delta
+
+- final PDF: `6aef25b5f55c249f6fc594fe07119c01d885b4c42f224cff24e947bf50a2a243`.
+- official editable HWPX: `d6dbc37a766a7f1879775c099e7184fcd703e5614a7753997595de00b11759da`.
+- submission manifest: `8beab4e0210bec15fe31a4ee84867b4d2c87ba5f008087656e129d086986f289`.
+- package verifier PASS, targeted Phase293 4 PASS, full suite 306 PASS.
+- 200dpi 3쪽을 직접 확인했으며 10pt 하한, 공식양식·휴먼명조, 3쪽과 대표수치 5개 계약을 유지했다.
+
+상세화는 원고·HWPX·PDF 생성 코드에 함께 반영되어 재생성 가능하다. 판정은 **`PASS_PRE_COMMIT_ATTACHMENT2_READY_PENDING_USER_SIGNATURES`**로 유지한다.

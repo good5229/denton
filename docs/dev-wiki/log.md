@@ -75,3 +75,4 @@
 - Guardrails: `EXISTING_BASELINE_ONLY`; no new data, experiment, model fit, performance recalculation, final-cube change, or email transmission. Four original SVG/PNG figures contain no external assets.
 - Terminal: `SUBMISSION_READY_PENDING_USER_SIGNATURES`; official-form and official embedded 휴먼명조 glyph-outline QA passed. Attachments 1, 3, and 4 remain explicitly watermarked and filename-marked for personal fields, consent, date, and signature.
 - Status source: `submission/2026_pohang_data_idea/final/submission_manifest.json`.
+- Content revision: expanded policy timing, data-quality controls, update provenance, and department-specific user/action flows while preserving the three-page, five-number, EXISTING_BASELINE_ONLY and signature-pending contracts.

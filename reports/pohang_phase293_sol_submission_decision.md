@@ -108,3 +108,7 @@ Title, 핵심 메시지, 3페이지 layout, 활용사례 3개, 대표수치 5개
 ## Post-Sol official-form/font closure
 
 최신 붙임 2 SHA-256은 `a6ea09d6ef706706f8866c105feb1bc0c40c72aee9569b0dcd8a9b69b2df2061`이다. 공식 PDF 양식 배경과 그 PDF에 내장된 휴먼명조 subset 글리프를 사용해 exact-font/form review를 기계·시각적으로 닫았다. 별도 공식 HWPX 편집본과 kordoc receipt도 보존한다. 따라서 terminal state는 `SUBMISSION_READY_PENDING_USER_SIGNATURES`로 갱신한다. 대표수치 5개, 3페이지 구조, 활용사례, claim ceiling과 82점 판정은 변경하지 않는다. 이메일은 여전히 `EMAIL_NOT_SENT_USER_ACTION_REQUIRED`다.
+
+## Detailed-content revision decision
+
+최신 PDF SHA-256 `6aef25b5f55c249f6fc594fe07119c01d885b4c42f224cff24e947bf50a2a243`을 권위본으로 갱신한다. 사용자 요청에 따라 목적·방법·데이터 관리·부서별 활용 절차를 상세화했으나 새로운 데이터·실험·성능 수치·후보 선택은 추가하지 않았다. 3쪽과 10pt 하한, 대표수치 5개, claim ceiling 및 `SUBMISSION_READY_PENDING_USER_SIGNATURES` 상태를 유지한다.

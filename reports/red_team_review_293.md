@@ -182,3 +182,7 @@ Verifier는 render PNG의 pixel dimensions만 확인한다. 크기가 200dpi라�
 - targeted 4 tests 및 full 306 tests가 통과했다.
 
 따라서 최종 verdict는 **`APPROVE_WITH_LIMITS_ATTACHMENT2_READY`**로 갱신한다. 제한은 붙임 1·3·4의 사용자 입력·동의·서명이 미완료이고 이메일을 보내지 않았다는 점이다. 이는 Attachment2 제출 적합성 승인이지 분석 성능·정책효과의 추가 승인이나 전체 제출 완료가 아니다.
+
+## Detailed-content revision red-team delta
+
+최신 PDF `6aef25b5f55c249f6fc594fe07119c01d885b4c42f224cff24e947bf50a2a243`은 설명을 확장했지만 새로운 성능 주장이나 수치를 추가하지 않았다. 분석 목적, 데이터 품질관리, 부서별 사용 시점·확인·후속 행동이 구체화됐고 자동결정 금지와 직접 실제값 부재 한계가 유지됐다. 200dpi 3쪽 직접 검수에서 잘림·겹침·빈 본문·한글 깨짐 0, full suite 306 PASS다. verdict는 **`APPROVE_WITH_LIMITS_ATTACHMENT2_READY`**로 유지한다.

@@ -106,6 +106,18 @@ FIG-01~04의 SVG/PNG와 개별 hashes는 figure/submission manifest에 기록됐
 - Terminal state: **`SUBMISSION_READY_PENDING_USER_SIGNATURE_AND_EXACT_FONT_REVIEW`**.
 - Email state: **`EMAIL_NOT_SENT_USER_ACTION_REQUIRED`**.
 
+## Detailed-content revision
+
+사용자 피드백에 따라 ①~⑥의 설명 밀도를 높였다. 최종 PDF SHA-256은 `6aef25b5f55c249f6fc594fe07119c01d885b4c42f224cff24e947bf50a2a243`, 공식 HWPX 편집본 SHA-256은 `d6dbc37a766a7f1879775c099e7184fcd703e5614a7753997595de00b11759da`다.
+
+- 분석 목적에 정책 시점의 정보 공백, 월별 후보 선별, 행정자료·기업간담회·현지 재확인 절차를 구체화했다.
+- 핵심 내용에 지도·월별 변화·대조표·기여 산업·확인등급의 사용자 화면을 명시했다.
+- 분석 방법에 출처·기준시점·공표일, 경계·분류·결측, 상위합 검사, 동일 조건 기준선 대조와 안전 반환을 명시했다.
+- 필요 데이터에 부서별 대상·집행·성과, 개인정보 배제, 정기 품질검사와 공식통계 발표 후 차이 기록을 추가했다.
+- 활용방안은 경제, 기업·고용지원, 기획·평가 담당자별 사용 시점·신호·행동으로 구체화했다.
+
+대표수치 5개, `EXISTING_BASELINE_ONLY`, 3쪽, 공식양식, 휴먼명조, 자동결정 금지와 사용자 서명 대기 상태는 변경하지 않았다.
+
 ## Final official-form/font closure
 
 - 최신 붙임 2 PDF SHA-256: `a6ea09d6ef706706f8866c105feb1bc0c40c72aee9569b0dcd8a9b69b2df2061`.
