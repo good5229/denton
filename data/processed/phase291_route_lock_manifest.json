@@ -1,0 +1,197 @@
+{
+  "phase": 291,
+  "stage": "SOL_CHECKPOINT_A_ROUTE_LOCK",
+  "created_at_utc": "2026-08-12T02:46:36Z",
+  "verdict": "BLOCK_ALL_NUMERIC_ROUTES",
+  "numeric_target_open_authorized": false,
+  "model_fit_authorized": false,
+  "prediction_authorized": false,
+  "performance_metric_authorized": false,
+  "selected_schema_route": "S_GB37",
+  "selected_numeric_route": null,
+  "industry_fallback_authorized": false,
+  "stop_reason": "S0A_FEATURES_UNAVAILABLE_AND_S0B_HAS_ONLY_TWO_POTENTIAL_OUTERS_WITH_UNKNOWN_AVAILABLE_FROM",
+  "independent_receipts": {
+    "contract_rows": 68,
+    "eligible_schema_blocks": 48,
+    "eligible_blocks_by_year": {
+      "2020": 16,
+      "2021": 16,
+      "2022": 16
+    },
+    "eligible_schema_outer_count": 3,
+    "dash_excluded_blocks": 4,
+    "boundary_2023_excluded_blocks": 17,
+    "s0a_common_outer_count": 0,
+    "s0b_latest_revised_potential_outer_years": [
+      2021,
+      2022
+    ],
+    "s0b_latest_revised_potential_outer_count": 2,
+    "s0b_valid_common_outer_count": 0,
+    "schema_test_result": "8 passed",
+    "manifest_output_hash_mismatch_count": 0,
+    "raw_receipt_hash_mismatch_count": 0
+  },
+  "semantic_lock": {
+    "verdict": "BLOCK_ALL_NUMERIC_ROUTES",
+    "route": {
+      "route_id": "S_GB37",
+      "provider": "KOSIS",
+      "org_id": "216",
+      "table_id": "DT_GRDP202037_02",
+      "item_id": "A3",
+      "unit": "백만원",
+      "price_basis": "CURRENT_PRICE",
+      "physical_family_id": "PF_GB_GRDP_CURRENT_SNAPSHOT",
+      "vintage_class": "LATEST_CURRENT_SNAPSHOT",
+      "claim_ceiling": "SCHEMA_RECOVERED_FEATURE_BLOCKED",
+      "explicit_parent_code": "15216A12A1100A37",
+      "expected_child_count": 23,
+      "geography_key_sha256": "a19b02329cad93463937ab5c5a3834b59b378484c160f3990b487679002d88be",
+      "activity_count": 17,
+      "activity_key_sha256": "ce137a6b58028351ba046e0d02f58d576dcc8443df251d9da02530eb182941cb",
+      "eligible_years": [
+        2020,
+        2021,
+        2022
+      ],
+      "excluded_years": {
+        "2023": "UNRESOLVED_GUNWI_TRANSFER_EFFECTIVE_2023"
+      },
+      "symbol_policy": "EXCLUDE_WHOLE_BLOCK_NO_ZERO_FILL_NO_RESIDUAL_RECOVERY",
+      "crosswalk_policy": "TABLE_LOCAL_DIRECT_IDENTITY_WEIGHT_ONE_UNRESOLVED_ZERO",
+      "additivity_policy": "CURRENT_PRICE_COMPLETE_BLOCK_ACROSS_REGION_ONLY_NOT_ACROSS_TIME"
+    },
+    "features": {
+      "cutoff_rule": "AVAILABLE_FROM_MUST_BE_KNOWN_AND_LE_OUTER_CUTOFF",
+      "retrieval_or_renewal_as_available_from": false,
+      "s0a": {
+        "features": [
+          "historical_population_share",
+          "historical_establishment_share",
+          "historical_employee_share"
+        ],
+        "status": "BLOCKED_FEATURE_CUTOFF",
+        "required_sibling_completeness": 1.0
+      },
+      "s0b": {
+        "feature": "lagged_child_share_1",
+        "status": "BLOCKED_FOLD_FEASIBILITY",
+        "vintage_ceiling": "LATEST_REVISED_WITHIN_TARGET_FAMILY_BASELINE_ONLY",
+        "lag": 1,
+        "descendant_purge": true,
+        "potential_years": [
+          2021,
+          2022
+        ],
+        "available_from_known": false
+      },
+      "static_identity_features_not_sufficient_for_baseline": [
+        "region_type_code",
+        "industry_family_code"
+      ]
+    },
+    "candidates": {
+      "enabled_baseline_count": 0,
+      "max_challenger_count": 1,
+      "enabled_challenger_count": 0,
+      "canonical_challenger": "C1_OFFSET_SOFTMAX_RIDGE_V1",
+      "config_count": 3,
+      "seed_count": 1,
+      "lambda_grid": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "objective": "BLOCK_WEIGHTED_COMPOSITIONAL_CROSS_ENTROPY_PLUS_L2",
+      "pooling_mode": "RIDGE_SHRUNK_CHILD_INTERCEPT_SUM_ZERO",
+      "raw_output": "NATIVE_SOFTMAX_SHARE_AND_PARENT_ALLOCATION",
+      "reconciled_output": "FIXED_HIERARCHY_PROJECTION_ONLY",
+      "alias_rule": "MERGE_CANONICAL_RAW_HASH_OR_STRICT_EQUALITY_BEFORE_METRIC",
+      "budget_reuse_after_failure": false
+    },
+    "folds": {
+      "outer_design": "S_OUTER_PROVINCE_YEAR",
+      "cluster_unit": "PROVINCE_YEAR_ALL_ACTIVITIES_AND_CHILDREN",
+      "minimum_outer_for_baseline_parity": 3,
+      "minimum_total_parent_blocks": 30,
+      "minimum_blocks_per_outer": 5,
+      "minimum_inner_clusters": 2,
+      "minimum_outer_for_promotion": 5,
+      "common_fold_policy": "VALUE_BLIND_INTERSECTION_BASELINE_AND_ENABLED_CANDIDATE",
+      "post_metric_fold_deletion": false
+    },
+    "metrics": {
+      "primary": "RAW_POOLED_WMAPE",
+      "co_gate": "MACRO_PARENT_BLOCK_WMAPE",
+      "raw_non_worse_required": true,
+      "reconciliation_only_gain_rejected": true,
+      "outer_win_unit": "FROZEN_OUTER_CLUSTER",
+      "size_bins": "OUTER_TRAIN_Q10_Q25_Q75_NEAR_ZERO_SMALL_MEDIUM_LARGE",
+      "size_metrics": [
+        "WMAPE",
+        "ABSOLUTE_MAE",
+        "SHARE_MAE",
+        "ELIGIBLE_CELL_COUNT",
+        "ELIGIBLE_BLOCK_COUNT"
+      ],
+      "large_bin_rule": "WMAPE_AND_ABSOLUTE_MAE_STRICT_NON_WORSE",
+      "primary_bootstrap": "FIXED_SEED_EQUAL_WEIGHT_OUTER_CLUSTER_PAIRED_GAIN",
+      "secondary_bootstrap": "HIERARCHICAL_PARENT_BLOCK_WITHIN_OUTER",
+      "flat_child_bootstrap_allowed": false
+    },
+    "promotion": {
+      "allowed": false,
+      "outer_three_or_four_ceiling": "BASELINE_PARITY_OR_DESCRIPTIVE_ONLY",
+      "physical_family_count": 1,
+      "maximum_future_claim": "RETROSPECTIVE_AXIS_DEVELOPMENT_CANDIDATE",
+      "forbidden_claims": [
+        "CLEAN_CONFIRMATION",
+        "PSEUDO_REAL_TIME",
+        "CROSS_FAMILY_TRANSFER",
+        "PRODUCTION_READINESS",
+        "FINE_EMD_ACCURACY",
+        "FINAL_CUBE_REPLACEMENT"
+      ]
+    },
+    "stop": {
+      "numeric_routes_blocked": true,
+      "s0b_rescue_with_postselected_2019_or_2023": false,
+      "automatic_industry_pivot": false,
+      "next_route_requires_new_checkpoint": true,
+      "phase290_protected_paths_mutable": false,
+      "frozen_nationwide_staged_eleven_may_mix": false
+    }
+  },
+  "semantic_sha256": "595b0ae76f32ba7751ba11a6b1e7282c6fbe0ee94c3cfa7e0f8e9d5c38b98e2e",
+  "upstream_files": {
+    "scripts/run_phase291_schema_acquisition.py": "4fa05e04c32a35c9bfff93f75dcefaeb83a971d42f96d468f387f9d4ba4545e0",
+    "tests/test_phase291_schema_acquisition.py": "a67864fe7545283d767c6c7b7761c5d0d15b8965c86cfe81c61ea31bd27d3862",
+    "data/raw/phase291_schema_acquisition/S_GB37/data_receipt.json": "0947c538ae9cb191d344d29462f4f57275f696842b007d3812a7949fedf30218",
+    "data/raw/phase291_schema_acquisition/S_GB37/metadata_receipt.json": "3e6817883dfad7077a66ed5a8f3b83d825069ce58d0ab164f6158cd092803f19",
+    "data/raw/phase291_schema_acquisition/S_GB37/current_price_response.json": "cc077d3a58633e484edca10a5b0f7471f8400006d8d73c91d93d460c537c6f63",
+    "data/raw/phase291_schema_acquisition/S_GB37/metadata_statHtmlContent.html": "76f10d7f166c76aff5d6835dbc3e211a087c06826c2616bc5f061ff3b0a28e86",
+    "data/processed/phase291_upper_panel_registry.csv": "42d2101087e8f14b8d0e3087b0bd6bab941f94d89f4568788d49670d3f9080fe",
+    "data/processed/phase291_additivity_registry.csv": "7408f44810e60d9ed3ac3623d8ab8fab2eeacd2085cb0c4cb78526f17ab7ac6d",
+    "data/processed/phase291_parent_child_contract.csv": "113ac7b29c52e668ab02ee6f7e2e3dd97e3e7a674f7ed874497f9b3ae3e452c8",
+    "data/processed/phase291_geography_crosswalk.csv": "9a0eb19789b56c11d29661b6850e3bdaadc3d7482d7aca51a5eecf13f145b96d",
+    "data/processed/phase291_industry_crosswalk.csv": "5aad77b14b5b86f310e5aca9769e5d23e8ca75e27ce9aecc11efd0f8bbf0ff84",
+    "data/processed/phase291_feature_availability.csv": "aea1fb9accb7cf2c9c762f1aac959e4289c110e387f0923c0f315e39d0fba2dd",
+    "data/processed/phase291_schema_acquisition_manifest.json": "3fe8896cad688367acc3000bf96eb3103406e752a48e251bfef5b37a9534fb05",
+    "reports/pohang_phase291_additivity_schema_audit.md": "3f74061ccf6b0d4795fab4f5659cb4b44cf79a179dfefbfa99ac3538a698bdb4"
+  },
+  "outputs": {
+    "reports/pohang_phase291_sol_route_lock.md": {
+      "sha256": "1b8932477310ad17c1090df9a47403b33fea1da5da141aa0c1bf25360ef83dc5"
+    },
+    "data/processed/phase291_fold_registry.csv": {
+      "sha256": "2286410ab5ec92705df9f21beeae6d9ec650040e7ed74250bd3335841d8cb89c",
+      "row_count": 4
+    },
+    "data/processed/phase291_candidate_registry.csv": {
+      "sha256": "2e7f9b916313f335a7e79f6f4aaf00e62bad32301fc0b6faf5f941e093e99b3b",
+      "row_count": 3
+    }
+  }
+}
