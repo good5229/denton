@@ -1,0 +1,124 @@
+{
+  "email_sent": false,
+  "external_font_license_dependency": false,
+  "files": [
+    {
+      "bytes": 3293,
+      "path": "submission/2026_pohang_data_idea/source/attachment2_idea_plan_content.md",
+      "sha256": "07afbf9ba74e9dda216fdc87f32894ffd6cfd99a62bd13c268811cf1d3427ee8"
+    },
+    {
+      "bytes": 1043,
+      "path": "submission/2026_pohang_data_idea/source/figure_spec.md",
+      "sha256": "373a9c928f5b14aad455fd4eb28ed491736c16cc81e5332b6af4ce5c9f561f1f"
+    },
+    {
+      "bytes": 2801,
+      "path": "submission/2026_pohang_data_idea/source/figure_manifest.csv",
+      "sha256": "04d8cac2f57c9eab5f966575c2fa4823470fa22a5d6209da4aa74c678fb5838c"
+    },
+    {
+      "bytes": 13655,
+      "path": "submission/2026_pohang_data_idea/source/official_form_parsed_kordoc.md",
+      "sha256": "4364f22ba31255d872c6277b6095fd61955f5be0a3c8b84e9acef7d7a6c53b86"
+    },
+    {
+      "bytes": 832,
+      "path": "submission/2026_pohang_data_idea/source/official_source_receipt.json",
+      "sha256": "0082d996eeab1c99f7c33a998347bbeebd4085383435d7afae80c0bf435a0104"
+    },
+    {
+      "bytes": 1138,
+      "path": "submission/2026_pohang_data_idea/source/official_pdf_overlay_receipt.json",
+      "sha256": "935dcf3ca00b47044d0bcd03ca8365f87bc18ce384b8669d4436c15017669417"
+    },
+    {
+      "bytes": 89958,
+      "path": "submission/2026_pohang_data_idea/source/figures/FIG-01_problem_solution_flowchart.png",
+      "sha256": "53f49ba105efaa333bda5b98baea1a6c7273fe5e5a5f74ca2593c3a583936b2e"
+    },
+    {
+      "bytes": 77847,
+      "path": "submission/2026_pohang_data_idea/source/figures/FIG-01_problem_solution_flowchart.svg",
+      "sha256": "b5eae7417b57239de5adc1f3e0ce59160bc8baa6f58140ceaa59c761aaa9e376"
+    },
+    {
+      "bytes": 85890,
+      "path": "submission/2026_pohang_data_idea/source/figures/FIG-02_data_relationship_multiresolution_cube.png",
+      "sha256": "9bfd4751a3838e4d7e3ffb41722690faecfbd40e497cac434711f65f1d514962"
+    },
+    {
+      "bytes": 61819,
+      "path": "submission/2026_pohang_data_idea/source/figures/FIG-02_data_relationship_multiresolution_cube.svg",
+      "sha256": "d6230d1a8206cd2a0d2ce7e0fa43444d905ebff9ef15a3d2425fdb49065b368f"
+    },
+    {
+      "bytes": 60206,
+      "path": "submission/2026_pohang_data_idea/source/figures/FIG-03_analysis_build_process_sequence.png",
+      "sha256": "dfb3aff6067602a8ab98fdb58f30001891f77de57b0b4dd179f5255fd885ef7a"
+    },
+    {
+      "bytes": 52834,
+      "path": "submission/2026_pohang_data_idea/source/figures/FIG-03_analysis_build_process_sequence.svg",
+      "sha256": "9ae72af8f64cec28a35776e4b9d5a901f104c791a7dc69ec94cf95f5aa53a922"
+    },
+    {
+      "bytes": 88872,
+      "path": "submission/2026_pohang_data_idea/source/figures/FIG-04_policy_utilization_as_is_to_be.png",
+      "sha256": "a7dc045b2371ebb6cc434e2e1e617d26412aceab88174fc7ea34ce875c63568a"
+    },
+    {
+      "bytes": 81031,
+      "path": "submission/2026_pohang_data_idea/source/figures/FIG-04_policy_utilization_as_is_to_be.svg",
+      "sha256": "22a0d57d6f31e13000a582167cc1700bad5e347e4b64b7f24344d5fd6a55e994"
+    },
+    {
+      "bytes": 153509,
+      "path": "submission/2026_pohang_data_idea/final/붙임1_참가신청서_USER_INPUT_REQUIRED_SIGNATURE_REQUIRED.pdf",
+      "sha256": "9ff45c9be25ae3d2b45c3239009c91f4fbf92458b7e747104eb3f45a5af1163e"
+    },
+    {
+      "bytes": 4387335,
+      "path": "submission/2026_pohang_data_idea/final/붙임2_아이디어계획서.pdf",
+      "sha256": "a6ea09d6ef706706f8866c105feb1bc0c40c72aee9569b0dcd8a9b69b2df2061"
+    },
+    {
+      "bytes": 187567,
+      "path": "submission/2026_pohang_data_idea/final/붙임3_개인정보동의서_USER_INPUT_REQUIRED_SIGNATURE_REQUIRED.pdf",
+      "sha256": "b3293276bee4146460b84d79c563ae3ef29a9d299d8d33a5075319c19beb1f36"
+    },
+    {
+      "bytes": 143532,
+      "path": "submission/2026_pohang_data_idea/final/붙임4_참가서약서_USER_INPUT_REQUIRED_SIGNATURE_REQUIRED.pdf",
+      "sha256": "861606dcc2ed1fd2c932c4e73f1146428a5a15ec3798b144d745d670cfd1c5eb"
+    },
+    {
+      "bytes": 4871435,
+      "path": "submission/2026_pohang_data_idea/review/제출서류_붙임1-4_검토용통합본.pdf",
+      "sha256": "69da9a3ace921e4038ef83f478e6bbd4552c2b4757942da75018940f60008af9"
+    }
+  ],
+  "final_cube_modified": false,
+  "font_contract": {
+    "authoring_font_resource": "EXTRACTED_FROM_OFFICIAL_AUTHORITY_PDF_PAGE_5_FONT_F6_1",
+    "embedded_pdf_font_name": "휴먼명조",
+    "official_requirement": "휴먼명조 10~13pt",
+    "status": "PASS_OFFICIAL_EMBEDDED_SUBSET_10_TO_13PT"
+  },
+  "new_data_collection": false,
+  "new_experiments_run": false,
+  "new_model_fit": false,
+  "new_shadow_cube_created": false,
+  "official_attachment2_pages": 3,
+  "official_form_background_preserved": true,
+  "phase": 293,
+  "phase279_modified": false,
+  "submission_policy": "EXISTING_BASELINE_ONLY",
+  "terminal_state": "SUBMISSION_READY_PENDING_USER_SIGNATURES",
+  "user_action_required": [
+    "attachment1 personal fields and signature",
+    "attachment3 consent checkboxes/date/signature",
+    "attachment4 personal fields/date/signature",
+    "email attachment review and send"
+  ]
+}

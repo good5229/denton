@@ -66,3 +66,12 @@
 - Experiment result: no source acquisition, actual parsing, model fit, prediction, metric, bootstrap, negative control, or panel-family expansion was run. Existing T0, Phase217 submission metric, Phase45 final cube, Phase279, protected paths, and nationwide staged 11 remain authoritative.
 - Submission result: the idea-plan and optional poster PDFs are frozen; participant application, privacy consent, and pledge require the user's personal information and signature before email submission by 2026-08-14 18:00 KST.
 - Status source: `reports/pohang_phase292_goal_status.md`.
+
+## 2026-08-12 — Pohang Phase293 official Attachment 2 submission package
+
+- Objective: finalize the official 2026 Pohang data-idea contest Attachment 2 from the supplied PDF/HWPX, preserving the exact ①–⑥ structure and a three-page ceiling.
+- Branch: `codex/pohang-phase293-official-attachment2-finalization` from pushed Phase292 closure `b0395f4`.
+- Source handling: parsed the official HWPX with kordoc 2.8.0, cross-checked the eight-page official PDF, and retained both authority hashes in the source receipt.
+- Guardrails: `EXISTING_BASELINE_ONLY`; no new data, experiment, model fit, performance recalculation, final-cube change, or email transmission. Four original SVG/PNG figures contain no external assets.
+- Terminal: `SUBMISSION_READY_PENDING_USER_SIGNATURES`; official-form and official embedded 휴먼명조 glyph-outline QA passed. Attachments 1, 3, and 4 remain explicitly watermarked and filename-marked for personal fields, consent, date, and signature.
+- Status source: `submission/2026_pohang_data_idea/final/submission_manifest.json`.

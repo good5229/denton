@@ -1,0 +1,24 @@
+{
+  "official_pdf_path": "/Users/bellhundred/Desktop/공고문(2026 포항시 데이터 분석 아이디어 공모전) (1).pdf",
+  "official_pdf_sha256": "a55d82e5626dec989e8c69490c5faa3f673781bd28cc9f196d0b6de78228f955",
+  "official_source_pages_one_based": [
+    5,
+    6,
+    5
+  ],
+  "output_path": "/Users/bellhundred/git-repo/denton/submission/2026_pohang_data_idea/final/붙임2_아이디어계획서.pdf",
+  "output_sha256": "a6ea09d6ef706706f8866c105feb1bc0c40c72aee9569b0dcd8a9b69b2df2061",
+  "pages": 3,
+  "official_form_background_preserved": true,
+  "official_form_background_mode": "AUTHORITY_PAGE_RASTER_288_DPI_PLUS_VECTOR_TEXT",
+  "visible_text_mode": "OFFICIAL_FONT_GLYPH_OUTLINES",
+  "search_text_mode": "INVISIBLE_EMBEDDED_OFFICIAL_FONT_SUBSET",
+  "official_embedded_font_source": "/f-6-1 ZPZUHY+휴먼명조",
+  "official_font_glyph_count": 309,
+  "external_font_files_used": 0,
+  "font_license_dependency": "NONE_EXTRACTED_FROM_OFFICIAL_AUTHORITY_PDF",
+  "pdf_font_names": [
+    "/AAAAAA+HumanMyeongjoOfficialSubset",
+    "/Helvetica"
+  ]
+}

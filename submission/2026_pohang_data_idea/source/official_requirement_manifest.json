@@ -1,0 +1,299 @@
+{
+  "schema_version": "phase293.official_requirements.v1",
+  "phase": 293,
+  "role": "official_form_compliance_agent",
+  "audit_date": "2026-08-12",
+  "verdict": "CONDITIONAL_GO_ATTACHMENT2_AUTHORING",
+  "submission_status": "NOT_SUBMISSION_READY",
+  "privacy_policy": {
+    "personal_values_copied": false,
+    "personal_values_autofilled": false,
+    "consent_autoselected": false,
+    "signature_autofilled": false
+  },
+  "experiment_policy": {
+    "mode": "EXISTING_BASELINE_ONLY",
+    "new_data_collection": false,
+    "new_model_fit": false,
+    "new_experiment": false,
+    "performance_recalculation": false
+  },
+  "authorities": {
+    "official_pdf": {
+      "path": "/Users/bellhundred/Desktop/공고문(2026 포항시 데이터 분석 아이디어 공모전) (1).pdf",
+      "bytes": 549046,
+      "sha256": "a55d82e5626dec989e8c69490c5faa3f673781bd28cc9f196d0b6de78228f955",
+      "page_count": 8
+    },
+    "official_editable_hwpx": {
+      "path": "/Users/bellhundred/Desktop/공고문(2026 포항시 데이터 분석 아이디어 공모전) (1).hwpx",
+      "bytes": 83787,
+      "sha256": "71cfeec8e45dd603cd575e1d3bf18f621dc5fc279af16b807b8dda542cef1fe9",
+      "preferred_editable_authority": true
+    },
+    "parsed_hwpx": {
+      "path": "/private/tmp/phase293-official-render/official_hwpx.md",
+      "sha256": "4364f22ba31255d872c6277b6095fd61955f5be0a3c8b84e9acef7d7a6c53b86"
+    },
+    "rendered_pages": {
+      "2": "4a966f9750e9be0b84e06940bfe135cb2081a4703471c1da79c8d43298d4f1e1",
+      "3": "798a1f9c201c79738108798bbe53886ac81029aac2466421eb190778acedf0a8",
+      "4": "1002bd9610d07d59dc9d2bdf32900c440c3f24ada41b126ea991d47ab2c7d159",
+      "5": "b3700949a5ee0c9de5fb9e95df4ed6b7c19ab5aace363283a946a702e621c061",
+      "6": "faa8fc7ce6201eee02ff2de70c67e344661f5f40c34f45f7fdd85f95fa921147",
+      "7": "a90b9ee83d3f3789d6424fb7b3b4d98e8ab60172b7f50e40b55fdbf092cc8554",
+      "8": "bb82d36941f45c87471a9a1f742cc7fd3f7b234e9296075d6c91eea0c36518c0"
+    }
+  },
+  "contest": {
+    "official_notice_number": "포항시 공고 제2026-1866호",
+    "name": "2026년 포항시 데이터 분석 아이디어 공모전",
+    "participant_scope": "데이터에 관심있는 국민 누구나(개인)",
+    "submission_method": "EMAIL",
+    "submission_email": "support@sppartners.co.kr",
+    "submission_deadline_local": "2026-08-14T18:00:00+09:00",
+    "required_attachment_count": 4,
+    "required_file_format": "PDF",
+    "missing_attachment_consequence": "DISQUALIFICATION_WITHOUT_SEPARATE_NOTICE",
+    "email_sent": false,
+    "email_status": "EMAIL_NOT_SENT_USER_ACTION_REQUIRED"
+  },
+  "evaluation": {
+    "blind_fields": [
+      "성명",
+      "소속"
+    ],
+    "stages": [
+      "서면평가",
+      "외부 전문가·내부 현업부서 평가"
+    ],
+    "scores": [
+      {
+        "priority": 1,
+        "criterion": "창의성",
+        "points": 10,
+        "focus": "아이디어가 창의적인가"
+      },
+      {
+        "priority": 2,
+        "criterion": "필요성",
+        "points": 20,
+        "focus": "데이터 분석이 현안해결에 필요한가"
+      },
+      {
+        "priority": 3,
+        "criterion": "시급성",
+        "points": 20,
+        "focus": "현안문제가 시급한가"
+      },
+      {
+        "priority": 4,
+        "criterion": "적절성",
+        "points": 25,
+        "focus": "데이터 분석 방법 및 활용 데이터가 적절한가"
+      },
+      {
+        "priority": 5,
+        "criterion": "활용성",
+        "points": 25,
+        "focus": "결과의 활용 방안 및 기대효과"
+      }
+    ],
+    "total_points": 100
+  },
+  "attachments": [
+    {
+      "attachment_id": 1,
+      "official_name": "참가 신청서",
+      "official_pdf_page": 4,
+      "required": true,
+      "required_output_format": "PDF",
+      "nonpersonal_fields": [
+        "아이디어명",
+        "아이디어 한줄요약"
+      ],
+      "user_action_categories": [
+        "신청자 정보 확인",
+        "날짜 입력",
+        "서명"
+      ],
+      "status_before_user_action": "USER_INPUT_REQUIRED_SIGNATURE_REQUIRED"
+    },
+    {
+      "attachment_id": 2,
+      "official_name": "아이디어 계획서",
+      "official_pdf_pages": [
+        5,
+        6
+      ],
+      "required": true,
+      "required_output_format": "PDF",
+      "required_sections_exact_order": [
+        "① 아이디어 명칭",
+        "② 분석 목적",
+        "③ 핵심 내용",
+        "④ 분석 방법",
+        "⑤ 필요 데이터",
+        "⑥ 활용방안(계획)"
+      ],
+      "page_limit_including_other_materials": 3,
+      "remove_authoring_instructions": true,
+      "official_form_modification_allowed": false,
+      "body_font": "휴먼명조",
+      "body_font_size_pt_min": 10,
+      "body_font_size_pt_max": 13,
+      "heading_hierarchy": [
+        "1.",
+        "가.",
+        "1)",
+        "가)",
+        "○",
+        "-",
+        "·"
+      ],
+      "required_content": {
+        "summary": "온라인 평가자가 ①~⑥ 전체를 독립적으로 파악",
+        "analysis_purpose": [
+          "배경",
+          "목적",
+          "해소하려는 문제",
+          "중요성",
+          "타당성",
+          "시급성"
+        ],
+        "core_content": [
+          "차별성",
+          "독창성"
+        ],
+        "analysis_method": [
+          "구체적 분석방법",
+          "이해하기 쉬운 예상 결과 도표·이미지"
+        ],
+        "needed_data": [
+          "활용 가능 데이터 목록",
+          "파악 중인 데이터",
+          "필요 데이터 항목",
+          "미보유·비공개 데이터 확보 아이디어"
+        ],
+        "utilization": [
+          "실제 정책·업무 활용",
+          "as-is",
+          "to-be",
+          "기대효과"
+        ]
+      },
+      "status_before_authoring": "AUTHORING_AND_RENDER_QA_REQUIRED"
+    },
+    {
+      "attachment_id": 3,
+      "official_name": "개인정보 수집·이용·제3자 제공 동의서",
+      "official_pdf_page": 7,
+      "required": true,
+      "required_output_format": "PDF",
+      "user_action_categories": [
+        "개인정보 수집·이용 동의 선택",
+        "개인정보 제3자 제공 동의 선택",
+        "날짜 입력",
+        "서명"
+      ],
+      "status_before_user_action": "CONSENT_SELECTION_REQUIRED_SIGNATURE_REQUIRED"
+    },
+    {
+      "attachment_id": 4,
+      "official_name": "참가 서약서",
+      "official_pdf_page": 8,
+      "required": true,
+      "required_output_format": "PDF",
+      "performer_only_field": "접수번호",
+      "user_action_categories": [
+        "신청자 정보 확인",
+        "날짜 입력",
+        "서명"
+      ],
+      "status_before_user_action": "USER_INPUT_REQUIRED_SIGNATURE_REQUIRED"
+    }
+  ],
+  "attachment2_hard_gates": [
+    {
+      "gate_id": "A2_EXACT_STRUCTURE",
+      "condition": "six exact headings in official order",
+      "failure": "VETO_FORM_MODIFICATION"
+    },
+    {
+      "gate_id": "A2_PAGE_LIMIT",
+      "condition": "page_count <= 3 including other attached material",
+      "failure": "VETO_PAGE_LIMIT"
+    },
+    {
+      "gate_id": "A2_REMOVE_GUIDANCE",
+      "condition": "authoring guidance occurrence == 0 in final attachment 2",
+      "failure": "VETO_GUIDANCE_REMAINS"
+    },
+    {
+      "gate_id": "A2_FONT",
+      "condition": "body font Human Myeongjo and size 10-13pt",
+      "failure": "VETO_FONT_CONTRACT"
+    },
+    {
+      "gate_id": "A2_RENDER",
+      "condition": "clipping, broken Korean, blank pages, placeholders and TODO all equal 0",
+      "failure": "VETO_RENDER_QA"
+    },
+    {
+      "gate_id": "A2_BLINDING",
+      "condition": "applicant identifiers in attachment 2 body, figures and metadata == 0",
+      "failure": "VETO_BLINDING"
+    }
+  ],
+  "copyright_contract": {
+    "entrant_owns_copyright": true,
+    "entrant_bears_civil_and_criminal_responsibility": true,
+    "source_usage_right_must_be_confirmed_before_submission": true,
+    "same_or_other_contest_winner_prohibited": true,
+    "infringement_plagiarism_imitation_falsehood_prohibited": true,
+    "post_publication_legal_protection_not_automatic": true,
+    "organizer_public_interest_reuse_allowed": true,
+    "unverified_external_asset_count_required": 0,
+    "preferred_assets": [
+      "directly authored SVG",
+      "directly rendered PNG",
+      "Mermaid",
+      "Graphviz",
+      "reproducible code-generated diagram"
+    ],
+    "required_figure_receipts": [
+      "source_file",
+      "generation_command",
+      "font",
+      "external_asset_used",
+      "license_status",
+      "sha256"
+    ]
+  },
+  "submission_hard_gates": {
+    "four_individual_pdf_files_present_expected": true,
+    "all_pdf_openable_expected": true,
+    "all_file_sha256_recorded_expected": true,
+    "attachment2_page_count_max_expected": 3,
+    "attachment2_missing_required_heading_count_expected": 0,
+    "attachment2_authoring_guidance_occurrence_expected": 0,
+    "attachment2_body_under_10pt_count_expected": 0,
+    "attachment2_form_mismatch_count_expected": 0,
+    "attachment2_applicant_identifier_count_expected": 0,
+    "unverified_external_asset_count_expected": 0,
+    "placeholder_todo_blank_or_clipped_count_expected": 0,
+    "user_confirmed_personal_inputs_expected": true,
+    "required_consent_selections_complete_expected": true,
+    "required_signatures_complete_expected": true,
+    "email_user_approval_required": true,
+    "current_gate_evaluation": "NOT_RUN_FINAL_PACKAGE_NOT_AVAILABLE"
+  },
+  "current_blockers": [
+    "ATTACHMENT2_CONTENT_AND_RENDER_NOT_YET_AUDITED",
+    "ATTACHMENT1_USER_INPUT_AND_SIGNATURE_REQUIRED",
+    "ATTACHMENT3_CONSENT_SELECTION_AND_SIGNATURE_REQUIRED",
+    "ATTACHMENT4_USER_INPUT_AND_SIGNATURE_REQUIRED",
+    "FINAL_FOUR_PDF_INVENTORY_NOT_YET_AUDITED",
+    "USER_EMAIL_APPROVAL_NOT_GIVEN"
+  ]
+}
