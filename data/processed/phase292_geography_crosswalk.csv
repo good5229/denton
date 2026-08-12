@@ -1,0 +1,2 @@
+route,source_geography,target_geography,valid_from,valid_to,status,note
+S_GB37,PHASE291_23_CHILD_CONTRACT,SAME,2020,2022,REUSED_SCHEMA_ONLY,2023 Gunwi remains excluded; no Phase292 feature join

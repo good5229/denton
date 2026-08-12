@@ -1,0 +1,2 @@
+route,parent_type,child_universe,eligible_years,eligible_blocks,status,scope
+S_GB37,EXPLICIT_OFFICIAL_CURRENT_PRICE,23,2020|2021|2022,48,PHASE291_SCHEMA_RECEIPT_REUSED,SPATIAL_PARENT_TO_CHILD_CLOSURE_ONLY

@@ -1,0 +1,5 @@
+feature_family,mode_p_eligible,mode_e_eligible,child_coverage,activity_coverage,status
+population,false,false,NOT_EVALUATED,NOT_EVALUATED,NOT_EVALUATED_TOKEN_LATCH
+establishment,false,false,NOT_EVALUATED,NOT_EVALUATED,NOT_EVALUATED_TOKEN_LATCH
+employee,false,false,NOT_EVALUATED,NOT_EVALUATED,NOT_EVALUATED_TOKEN_LATCH
+lagged_gva,false,false,NOT_EVALUATED,NOT_EVALUATED,NOT_EVALUATED_TOKEN_LATCH

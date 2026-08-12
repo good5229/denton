@@ -1,0 +1,2 @@
+route,feature_family,source_activity,target_activity,mapping_type,status
+S_GB37,all,NOT_OPENED,17_ACTIVITY_CONTRACT,NOT_EVALUATED,BLOCKED_TOKEN_SOFT_STOP

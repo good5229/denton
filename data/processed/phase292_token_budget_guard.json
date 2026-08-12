@@ -1,0 +1,33 @@
+{
+  "events": [
+    {
+      "active_atomic_checkpoint": "C0_AUTHORITY_TOKEN_GIT_REPRODUCTION",
+      "checked_at": "2026-08-12T04:22:30Z",
+      "next_planned_action": "SUBMISSION_REQUIREMENTS_AND_AUTHORITY_FREEZE",
+      "remaining_pct": "UNKNOWN",
+      "signal_source": "UNAVAILABLE",
+      "submission_transition_latched": true,
+      "threshold_state": "SOFT_STOP_PENDING_CONFIRMATION"
+    },
+    {
+      "active_atomic_checkpoint": "C10_SUBMISSION_PROCESS",
+      "checked_at": "2026-08-12T04:22:30Z",
+      "next_planned_action": "USER_COMPLETES_AND_EMAILS_PERSONAL_FORMS",
+      "remaining_pct": "UNKNOWN",
+      "signal_source": "UNAVAILABLE",
+      "submission_transition_latched": true,
+      "threshold_state": "SOFT_STOP_PENDING_CONFIRMATION"
+    }
+  ],
+  "experiment_terminal_state": "TOKEN_SOFT_STOP_TO_SUBMISSION",
+  "no_more_experiments": true,
+  "phase": 292,
+  "resume_rule": "No experiment resumes inside Phase292 after latch; a separate user-approved Goal is required.",
+  "submission_terminal_state": "SUBMISSION_BLOCKED_USER_ACTION_REQUIRED",
+  "submission_transition_latched": true,
+  "terminal_reason": "TOKEN_SIGNAL_UNAVAILABLE_CONSERVATIVE_SOFT_STOP",
+  "threshold_state": "SOFT_STOP_PENDING_CONFIRMATION",
+  "token_remaining_pct": "UNKNOWN",
+  "token_signal_source": "UNAVAILABLE",
+  "user_confirmation_required": "Codex UI remaining percentage"
+}

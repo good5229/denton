@@ -1,0 +1,2 @@
+source_id,route,feature_family,status,reason,value_opened,raw_acquired
+NO_NEW_SOURCE_PHASE292,S_GB37,historical_population_establishment_employee,NOT_ACQUIRED_TOKEN_SOFT_STOP,authoritative token percentage unavailable; no-more-experiments latch,false,false

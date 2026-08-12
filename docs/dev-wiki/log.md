@@ -57,3 +57,12 @@
 - Issue/backlog: none supplied; this entry is the minimum record required by `AGENTS.md`. The repository still has no `docs/index.md`.
 - Guardrails: no T4 rescue tuning, no target-result-driven route or threshold changes, no suppression reconstruction, no fine/production claim, and no final-cube or protected-artifact changes.
 - Status source: `reports/pohang_phase291_goal_status.md`.
+
+## 2026-08-12 — Pohang Phase292 token guard and contest submission transition
+
+- Objective: recover historical feature evidence and spatial baseline parity only when an authoritative token percentage exceeds 20%; otherwise latch no-more-experiments and transition to contest submission.
+- Branch: `codex/pohang-phase292-token-guard-submission` from Phase291 closure `f8b4834a4667ea0ddf89120de52dbbcc94d2f9e5`.
+- Token signal: `UNKNOWN / UNAVAILABLE`; the Goal therefore applied `SOFT_STOP_PENDING_CONFIRMATION` and an irreversible submission transition latch.
+- Experiment result: no source acquisition, actual parsing, model fit, prediction, metric, bootstrap, negative control, or panel-family expansion was run. Existing T0, Phase217 submission metric, Phase45 final cube, Phase279, protected paths, and nationwide staged 11 remain authoritative.
+- Submission result: the idea-plan and optional poster PDFs are frozen; participant application, privacy consent, and pledge require the user's personal information and signature before email submission by 2026-08-14 18:00 KST.
+- Status source: `reports/pohang_phase292_goal_status.md`.

@@ -1,0 +1,4 @@
+panel_id,route,physical_family,schema_status,feature_status,numeric_authorized,decision
+S_GB37,spatial,KOSIS_GB_CURRENT_PRICE_GRVA,PHASE291_SCHEMA_RECOVERED,BLOCKED_FEATURE_EVIDENCE,false,STOP_NO_FALLBACK_ACQUISITION
+S_JN36,spatial_family_expansion,NOT_ACQUIRED,NOT_ATTEMPTED,NOT_ATTEMPTED,false,BLOCKED_TOKEN_LATCH
+S_CB33,spatial_family_expansion,NOT_ACQUIRED,NOT_ATTEMPTED,NOT_ATTEMPTED,false,BLOCKED_TOKEN_LATCH

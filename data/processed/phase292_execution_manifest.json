@@ -1,0 +1,188 @@
+{
+  "actual_rows_read": 0,
+  "baseline_head": "f8b4834a4667ea0ddf89120de52dbbcc94d2f9e5",
+  "bootstrap_rows": 0,
+  "branch": "codex/pohang-phase292-token-guard-submission",
+  "final_cube_expected_sha256": "372abf8ac70386fdc6e17eaedf51ed1a2785c8191d58fbf957751461e5399f63",
+  "final_cube_sha256": "372abf8ac70386fdc6e17eaedf51ed1a2785c8191d58fbf957751461e5399f63",
+  "metric_rows": 0,
+  "model_fit_count": 0,
+  "negative_control_rows": 0,
+  "new_source_count": 0,
+  "no_more_experiments": true,
+  "outputs": [
+    {
+      "bytes": 1376,
+      "path": "data/processed/phase292_token_budget_guard.json",
+      "sha256": "05e9f243c34e9e64e095da9a01cf8ca011e6cb5d4f2aa4c1b72b2918a8d488ea"
+    },
+    {
+      "bytes": 257,
+      "path": "data/processed/phase292_feature_source_registry.csv",
+      "sha256": "0b96fd4bbb8b599274dc71e1405fcea7b2a6add25cde907b478eb6df953f8e7a"
+    },
+    {
+      "bytes": 378,
+      "path": "data/processed/phase292_feature_release_ledger.csv",
+      "sha256": "f78903957350ed6c6567e0b7fed797e0143b9425f5ad89d2920412c0ee9582aa"
+    },
+    {
+      "bytes": 396,
+      "path": "data/processed/phase292_feature_availability.csv",
+      "sha256": "306ced617909c167f7cf9ee62a68390dfacc0b8abb2fbbc59e3b652bc37937c3"
+    },
+    {
+      "bytes": 154,
+      "path": "data/processed/phase292_activity_feature_crosswalk.csv",
+      "sha256": "c1311f3221eb23708dff5274eda684034eec2a76f82f961c14df16891de4c45a"
+    },
+    {
+      "bytes": 194,
+      "path": "data/processed/phase292_geography_crosswalk.csv",
+      "sha256": "282bf868585ceaf322a173dee65bbcfa39117d515be7f15c1fe454c04dfc8de4"
+    },
+    {
+      "bytes": 415,
+      "path": "data/processed/phase292_panel_registry.csv",
+      "sha256": "0c7cdfb85108f9baf8678986156a765edb2bf50fa8617072e8d9175c7d151248"
+    },
+    {
+      "bytes": 205,
+      "path": "data/processed/phase292_parent_child_contract.csv",
+      "sha256": "f09ea20c98e98d61680ab7224556ed5859f87d37309830771a93be9d825d72ad"
+    },
+    {
+      "bytes": 49,
+      "path": "data/processed/phase292_baseline_predictions.csv",
+      "sha256": "83bbbe8f8c739c6d081aa01335f1c1aefcccf1d38267b9814102a6e7e308329b"
+    },
+    {
+      "bytes": 454,
+      "path": "data/processed/phase292_candidate_registry.csv",
+      "sha256": "72523e493c3e4de261c74af743885dad85efd3ec158b5c1a889093996305611a"
+    },
+    {
+      "bytes": 219,
+      "path": "data/processed/phase292_fold_registry.csv",
+      "sha256": "17386e718ed75bbf541c5d3abefee026f7e5ace55eedc0c2b3e9de754133a7d8"
+    },
+    {
+      "bytes": 62,
+      "path": "data/processed/phase292_candidate_predictions.csv",
+      "sha256": "919bea3b44c4707841fe39c0f28b159924abb508d7b698844d8697651b8279c1"
+    },
+    {
+      "bytes": 39,
+      "path": "data/processed/phase292_metrics.csv",
+      "sha256": "2ef111d4e290009b6ba042db5bb7c1296001cbafe3dc411cf2df2c346a1aad99"
+    },
+    {
+      "bytes": 37,
+      "path": "data/processed/phase292_negative_controls.csv",
+      "sha256": "486f582719cb40e8b8229bef5cea90095e9ad4bffc7f755de191f385537551a2"
+    },
+    {
+      "bytes": 3588,
+      "path": "data/processed/contest_submission_manifest.json",
+      "sha256": "f2bb0293bf71ff822b988fa07850cbec1efb40fe9cb5a10c21562391ed6baeff"
+    },
+    {
+      "bytes": 1606,
+      "path": "data/processed/contest_submission_artifact_inventory.csv",
+      "sha256": "b1838991a348973a71afcb2afd71478303a6dd30bde405cb7717cd0eba7d579b"
+    },
+    {
+      "bytes": 2438,
+      "path": "reports/pohang_phase292_goal_status.md",
+      "sha256": "66f07853e73208ee57b23154a044614414e302012e5966f008ab090ea90adfad"
+    },
+    {
+      "bytes": 658,
+      "path": "reports/pohang_phase292_token_budget_guard.md",
+      "sha256": "9859fbb033a31bf7a74fee9caaee538b931aebfae83a91475efda6ee46d71b17"
+    },
+    {
+      "bytes": 509,
+      "path": "reports/pohang_phase292_historical_feature_evidence.md",
+      "sha256": "321ef607a59d9f460a5d5adabb0aaccdfe731a2c1c637947050075d68c1dafdc"
+    },
+    {
+      "bytes": 295,
+      "path": "reports/pohang_phase292_feature_cutoff_and_vintage.md",
+      "sha256": "0699ea60dea278686b9986b08420e7d0bacf5329ab5a81647384e27a79034b64"
+    },
+    {
+      "bytes": 298,
+      "path": "reports/pohang_phase292_activity_geography_crosswalk.md",
+      "sha256": "3eb36fa28b5b18290de1430b27f4762dac831bb426bba8e6955ef516f8841b1a"
+    },
+    {
+      "bytes": 263,
+      "path": "reports/pohang_phase292_baseline_parity.md",
+      "sha256": "eb1d3957f26e0dcb5e465b458c5bf8ad8e479854c2b2c438b92e1b27bee25f40"
+    },
+    {
+      "bytes": 237,
+      "path": "reports/pohang_phase292_panel_family_expansion.md",
+      "sha256": "5c719281c0b14ab87a249cbc4efe259584f687f487dde14ba306cda9c0632080"
+    },
+    {
+      "bytes": 244,
+      "path": "reports/pohang_phase292_spatial_operator_benchmark.md",
+      "sha256": "f5c5969d14f6d1af2c3184f5a596163730a1a7ba04df88d6031acfdb87d46074"
+    },
+    {
+      "bytes": 487,
+      "path": "reports/pohang_phase292_sol_council_decision.md",
+      "sha256": "62d97e35e99133da10c880c8405e2513fbac74299297ea86fee9ab80a93125db"
+    },
+    {
+      "bytes": 468,
+      "path": "reports/red_team_review_292.md",
+      "sha256": "4a0aedefc82912b4cd9f1eb134c14197540f6d9250a174a2f3e6fda694429353"
+    },
+    {
+      "bytes": 1117,
+      "path": "reports/reproducibility_git_audit_292.md",
+      "sha256": "f815a73d4d542572b3b1e1fd568f857cb1a28b75442d46b96547ce144455fa77"
+    },
+    {
+      "bytes": 744,
+      "path": "reports/pohang_phase292_final_handoff.md",
+      "sha256": "774a58312391c0743e9803eb1a33c8c01078580ff334f25347e20c917111132c"
+    },
+    {
+      "bytes": 1079,
+      "path": "reports/contest_submission_readiness.md",
+      "sha256": "1bb73c1e25c7e8080a5390018b72b2b2fd27947c3101260a894ac5c1105fc4b8"
+    },
+    {
+      "bytes": 1364,
+      "path": "reports/contest_claim_ledger.md",
+      "sha256": "8d40f15ecb0abd8a4a4f980df619d54881662cf0516b19f1c37398ef2fd76704"
+    },
+    {
+      "bytes": 1046,
+      "path": "reports/contest_methodology_and_limitations.md",
+      "sha256": "1fd6449e927f130e2d9b1702d331dd6e9a31b91236d360e29bfae26c6a8ab353"
+    },
+    {
+      "bytes": 788,
+      "path": "reports/contest_ai_usage_log.md",
+      "sha256": "c391dcfabd50f03633a9ffb65daf49c7346f0550886b0434eb3f1bd90eaab11a"
+    },
+    {
+      "bytes": 727,
+      "path": "reports/contest_final_checklist.md",
+      "sha256": "1b3b684c25a3d2caea4aa1dfac17e7d2e4f6f33d7f9093e72318f1f26d3c8b6b"
+    }
+  ],
+  "phase": 292,
+  "phase279_expected_sha256": "b46500343d8fd4a48fc09842c69a0acc16b20999c2cf72b04cda8b794bdd21c3",
+  "prediction_rows": 0,
+  "protected26_expected_map_sha256": "f2045e9c7b91362aed5ba630838eb2187c241edf3274d201dd3eb5606d8e15d7",
+  "staged11_patch_expected_sha256": "be602f7ef2b3ee787e5063c8db02f4917f9177266bf5aab5d5174cb9af4be9b4",
+  "status": "TOKEN_SOFT_STOP_TO_SUBMISSION",
+  "submission_terminal_state": "SUBMISSION_BLOCKED_USER_ACTION_REQUIRED",
+  "token_guard_sha256": "05e9f243c34e9e64e095da9a01cf8ca011e6cb5d4f2aa4c1b72b2918a8d488ea"
+}

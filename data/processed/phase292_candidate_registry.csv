@@ -1,0 +1,5 @@
+candidate_id,role,enabled,status,reason
+B0_STATIC_SHARE,baseline,false,BLOCKED_FEATURE_EVIDENCE,historical feature bytes/release ledger absent
+B1_EMPLOYEE_SHARE,baseline,false,BLOCKED_FEATURE_EVIDENCE,historical employee source/crosswalk absent
+B2_LAGGED_GVA_SHARE,baseline,false,BLOCKED_INSUFFICIENT_OUTER,Phase291 found only two potential outer years
+C1_OFFSET_SOFTMAX_RIDGE_V1,challenger,false,DISABLED_BEFORE_BASELINE_PARITY,candidate fit prohibited

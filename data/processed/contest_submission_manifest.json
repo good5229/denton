@@ -1,0 +1,97 @@
+{
+  "artifacts": [
+    {
+      "bytes": 3366216,
+      "path": "data/processed/partial_stats_phase45_pohang_final_multiresolution_cube.parquet",
+      "role": "final_cube",
+      "sha256": "372abf8ac70386fdc6e17eaedf51ed1a2785c8191d58fbf957751461e5399f63",
+      "status": "FROZEN_EXISTING"
+    },
+    {
+      "bytes": 117790,
+      "path": "data/processed/phase217_public_safe_candidate_rerank_audit/phase217_reranked_guarded_registry.csv",
+      "role": "submission_metric_registry",
+      "sha256": "c90c585cc229d0718877777e7bf4eeb241d1821df2384ebf67e61521f9dffbfe",
+      "status": "FROZEN_EXISTING"
+    },
+    {
+      "bytes": 559737,
+      "path": "pohang/pohang_data_analysis_idea_plan_submission.pdf",
+      "role": "required_idea_plan",
+      "sha256": "a3eb990e5fe51ad80237370142327383d603bf4e183bb0742d7bc35ce65877fa",
+      "status": "FROZEN_EXISTING"
+    },
+    {
+      "bytes": 2667645,
+      "path": "pohang/poster_pohang_industrial_vitality_a1_submission.pdf",
+      "role": "optional_poster",
+      "sha256": "e5e02d027021ff457b36576a12367323fd2b894070dc9875400a03dd55c8d9d7",
+      "status": "FROZEN_EXISTING"
+    },
+    {
+      "bytes": 106205,
+      "path": "pohang/poster_pohang_industrial_vitality_a1_editable.pptx",
+      "role": "editable_poster",
+      "sha256": "e8e08733c4618160e2d673b26c57bb7a5739f84efde6980b4759a682688b6ca8",
+      "status": "FROZEN_EXISTING"
+    },
+    {
+      "bytes": 5706,
+      "path": "pohang/pohang_data_analysis_idea_plan_submission.md",
+      "role": "methodology_submission_source",
+      "sha256": "0591ff9440021a3d51ba83f01d5d2e202611f439a8b8b3b96eaa9b35aae011b6",
+      "status": "FROZEN_EXISTING"
+    },
+    {
+      "bytes": 8923,
+      "path": "pohang/proposal.md",
+      "role": "methodology_detail",
+      "sha256": "af9966e4b7dea05967f728d3e42edeac87f816e2481089ab54ac2b4bd5ab3305",
+      "status": "FROZEN_EXISTING"
+    },
+    {
+      "bytes": 5977,
+      "path": "dashboard/index.html",
+      "role": "dashboard_entry",
+      "sha256": "b58bf438fe457bb9df4c4928c26307ed4772e530083d3f4d139d61b50b5b7c55",
+      "status": "FROZEN_EXISTING"
+    },
+    {
+      "bytes": 745,
+      "path": "dashboard/data/manifest.json",
+      "role": "dashboard_data_revision",
+      "sha256": "87c37c788b774cc8c9570378ee9381e307cbcc40971e969de30613f9edb1a48c",
+      "status": "FROZEN_EXISTING"
+    },
+    {
+      "bytes": 12147,
+      "path": "reports/pohang_phase291_final_handoff.md",
+      "role": "baseline_handoff",
+      "sha256": "fb17a5d3608facfa2abe1d247c5a9a15fea4572e40370c1d06515e7df04a7d8f",
+      "status": "FROZEN_EXISTING"
+    }
+  ],
+  "baseline_git_commit": "f8b4834a4667ea0ddf89120de52dbbcc94d2f9e5",
+  "baseline_policy": "EXISTING_PHASE217_PUBLIC_SAFE_PLUS_PHASE45_CUBE",
+  "contest": "2026 포항시 데이터 분석 아이디어 공모전",
+  "dashboard_revision": {
+    "bytes": 745,
+    "path": "dashboard/data/manifest.json",
+    "role": "dashboard_data_revision",
+    "sha256": "87c37c788b774cc8c9570378ee9381e307cbcc40971e969de30613f9edb1a48c",
+    "status": "FROZEN_EXISTING"
+  },
+  "deadline_kst": "2026-08-14T18:00:00+09:00",
+  "git_branch": "codex/pohang-phase292-token-guard-submission",
+  "no_more_experiments": true,
+  "packaging_script": "NOT_FOUND_NO_ZIP_CREATED",
+  "platform": "macOS-14.5-arm64-arm-64bit",
+  "python": "3.10.2",
+  "required_user_documents": [
+    "participant_application_signed_pdf",
+    "privacy_consent_signed_pdf",
+    "participant_pledge_signed_pdf"
+  ],
+  "submission_email": "support@sppartners.co.kr",
+  "submission_terminal_state": "SUBMISSION_BLOCKED_USER_ACTION_REQUIRED"
+}

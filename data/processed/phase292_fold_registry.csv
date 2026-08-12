@@ -1,0 +1,4 @@
+route,outer_key,baseline_feasible,candidate_feasible,status
+S_GB37,2020,false,false,NOT_MATERIALIZED_TOKEN_LATCH
+S_GB37,2021,false,false,NOT_MATERIALIZED_TOKEN_LATCH
+S_GB37,2022,false,false,NOT_MATERIALIZED_TOKEN_LATCH
