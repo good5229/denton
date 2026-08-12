@@ -49,3 +49,11 @@
 - Issue/backlog: none supplied; this entry is the minimum record required by `AGENTS.md`. The repository still has no `docs/index.md`.
 - Guardrails: no clean-confirmation or fine-accuracy claim, no pseudo-actual, no final-cube change, no outcome-driven candidate expansion, and preserve the pre-existing nationwide staged 11.
 - Status source: `reports/pohang_phase290_goal_status.md`.
+
+## 2026-08-12 — Pohang Phase291 additive axis recovery
+
+- Objective: preserve Phase290 temporal baseline retention and recover one spatial-first, industry-fallback upper-resolution allocation axis with current-price additive, suppression-safe parent-child evidence.
+- Branch: `codex/pohang-phase291-additive-axis-recovery` from Phase290 closure `4bf1029`.
+- Issue/backlog: none supplied; this entry is the minimum record required by `AGENTS.md`. The repository still has no `docs/index.md`.
+- Guardrails: no T4 rescue tuning, no target-result-driven route or threshold changes, no suppression reconstruction, no fine/production claim, and no final-cube or protected-artifact changes.
+- Status source: `reports/pohang_phase291_goal_status.md`.
