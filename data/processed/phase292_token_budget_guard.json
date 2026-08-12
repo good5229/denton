@@ -17,6 +17,15 @@
       "signal_source": "UNAVAILABLE",
       "submission_transition_latched": true,
       "threshold_state": "SOFT_STOP_PENDING_CONFIRMATION"
+    },
+    {
+      "active_atomic_checkpoint": "C10_PRE_GIT_COMMIT_PUSH",
+      "checked_at": "2026-08-12T04:26:39Z",
+      "next_planned_action": "SCOPED_PHASE292_PUSH_THEN_USER_SUBMISSION",
+      "remaining_pct": "UNKNOWN",
+      "signal_source": "UNAVAILABLE",
+      "submission_transition_latched": true,
+      "threshold_state": "SOFT_STOP_PENDING_CONFIRMATION"
     }
   ],
   "experiment_terminal_state": "TOKEN_SOFT_STOP_TO_SUBMISSION",

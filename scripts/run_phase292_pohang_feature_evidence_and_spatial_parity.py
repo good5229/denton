@@ -91,6 +91,15 @@ def main() -> int:
             "threshold_state": "SOFT_STOP_PENDING_CONFIRMATION",
             "submission_transition_latched": True,
         },
+        {
+            "checked_at": "2026-08-12T04:26:39Z",
+            "remaining_pct": "UNKNOWN",
+            "signal_source": "UNAVAILABLE",
+            "active_atomic_checkpoint": "C10_PRE_GIT_COMMIT_PUSH",
+            "next_planned_action": "SCOPED_PHASE292_PUSH_THEN_USER_SUBMISSION",
+            "threshold_state": "SOFT_STOP_PENDING_CONFIRMATION",
+            "submission_transition_latched": True,
+        },
     ]
     token_guard = {
         "phase": 292,
