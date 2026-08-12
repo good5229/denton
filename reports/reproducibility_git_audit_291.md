@@ -336,3 +336,26 @@ Real index hash는 audit 값과 같아야 하고 staged 목록은 nationwide11�
 ## 13. 최종 판단
 
 Phase291은 공간 schema 일부를 회계적으로 복구했지만 feature evidence 부족 때문에 수치 경로를 열지 않은 fail-closed closure다. 모든 검증과 Git guard가 green이므로 **PASS_PRE_COMMIT**이다. Stage, commit과 push는 이 audit에서 수행하지 않았다.
+
+## 14. Post-push completion correction
+
+최초 5개 scoped commit과 push 후 attachment §18.1을 requirement-by-requirement로 다시 대조하면서
+필수 사람이 읽는 산출물 `reports/pohang_phase291_panel_inventory.md`가 누락된 것을 발견했다.
+기계판독 `phase291_upper_panel_registry.csv`가 존재한다는 사실만으로 별도 named report 요구를
+충족한 것으로 간주하지 않고 fail-closed로 보정했다.
+
+보정 내용은 다음 두 경로로만 제한한다.
+
+1. `reports/pohang_phase291_panel_inventory.md` — 기존 raw/schema/feature/Sol receipt의 사람이 읽는
+   inventory. 신규 모델·prediction·metric·route 선택은 없다.
+2. `reports/reproducibility_git_audit_291.md` — 이 post-push addendum.
+
+따라서 최종 Phase291 allowlist는 기존 62개에 panel inventory 1개를 더한 **63 paths**이며,
+Git 이력은 기존 5개 scoped commit 뒤 completion correction 1개를 추가한 **6 commits**다.
+Attachment의 5개 commit 구성은 `권장` 사항이고, 이미 push된 history를 force-rewrite하지 않고
+명시 누락을 투명한 보정 commit으로 추가하는 편이 provenance와 사용자 변경 보존에 더 안전하다.
+
+이 보정은 terminal state `BLOCKED_FEATURE_CUTOFF`, numeric row `0`, raw·schema bytes,
+protected26/P0/P1, nationwide staged11 또는 기존 5개 commit을 변경하지 않는다. 보정 commit 전후
+Phase291 verifier, targeted tests, 전체 suite와 remote-tip 검사를 다시 수행해야 한다. 최종 verdict는
+그 검사가 통과하는 경우에만 `PASS_POST_PUSH_COMPLETION_CORRECTED`로 승격한다.
