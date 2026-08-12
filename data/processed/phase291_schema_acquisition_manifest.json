@@ -1,0 +1,179 @@
+{
+  "phase": 291,
+  "stage": "CHECKPOINT1_SCHEMA_ACQUISITION",
+  "created_at_utc": "2026-08-12T02:43:42+00:00",
+  "fixed_route_order": [
+    "S_GB37",
+    "S_JN36",
+    "S_CB33"
+  ],
+  "attempted_routes": [
+    "S_GB37"
+  ],
+  "stop_reason": "S_GB37_SCHEMA_GATE_PASS_STOP_BEFORE_FALLBACK",
+  "selected_schema_route_pending_sol_lock": "S_GB37",
+  "numeric_model_opened": false,
+  "prediction_created": false,
+  "performance_metric_computed": false,
+  "raw_actual_access_scope": "ACCOUNTING_CLOSURE_ONLY",
+  "routes": [
+    {
+      "source_id": "S_GB37",
+      "row_count": 1632,
+      "status_counts": {
+        "DASH_MISSING": 4,
+        "NUMERIC_OBSERVED": 1628
+      },
+      "eligible_block_count": 48,
+      "eligible_outer_years": [
+        2020,
+        2021,
+        2022
+      ],
+      "eligible_blocks_per_year": {
+        "2020": 16,
+        "2021": 16,
+        "2022": 16
+      },
+      "coverage_pass": true,
+      "hard_fail_reasons": [],
+      "data_raw_sha256": "cc077d3a58633e484edca10a5b0f7471f8400006d8d73c91d93d460c537c6f63",
+      "metadata_raw_sha256": "76f10d7f166c76aff5d6835dbc3e211a087c06826c2616bc5f061ff3b0a28e86",
+      "contract_key_hash": "c18a4d4757ba9f720b1cfd788546abe343b1910e3d8786c50be325bde307ff25"
+    }
+  ],
+  "outputs": {
+    "data/processed/phase291_upper_panel_registry.csv": {
+      "sha256": "42d2101087e8f14b8d0e3087b0bd6bab941f94d89f4568788d49670d3f9080fe",
+      "row_count": 3,
+      "columns": [
+        "route_order",
+        "source_id",
+        "physical_family_id",
+        "org_id",
+        "table_id",
+        "item_code",
+        "unit_code",
+        "price_basis",
+        "reference_period",
+        "release_date",
+        "revision_date",
+        "latest_or_first_release",
+        "raw_path",
+        "raw_sha256",
+        "raw_bytes",
+        "row_count",
+        "geography_key_hash",
+        "activity_key_hash",
+        "route_status",
+        "hard_fail_reasons"
+      ]
+    },
+    "data/processed/phase291_additivity_registry.csv": {
+      "sha256": "7408f44810e60d9ed3ac3623d8ab8fab2eeacd2085cb0c4cb78526f17ab7ac6d",
+      "row_count": 1,
+      "columns": [
+        "source_id",
+        "item_code",
+        "unit_code",
+        "price_basis",
+        "seasonal_adjustment",
+        "additivity_class",
+        "additive_across_region",
+        "additive_across_industry",
+        "additive_across_time",
+        "provider_method_note",
+        "item_identity_pass",
+        "unit_pass",
+        "coverage_pass",
+        "status_counts",
+        "modifier_counts"
+      ]
+    },
+    "data/processed/phase291_parent_child_contract.csv": {
+      "sha256": "113ac7b29c52e668ab02ee6f7e2e3dd97e3e7a674f7ed874497f9b3ae3e452c8",
+      "row_count": 68,
+      "columns": [
+        "source_id",
+        "reference_year",
+        "activity_code",
+        "activity_name",
+        "explicit_parent_code",
+        "explicit_official_parent",
+        "expected_children_count",
+        "observed_children_count",
+        "missing_children_count",
+        "unexpected_children_count",
+        "duplicate_key_count",
+        "suppressed_or_unknown_count",
+        "complete_official_children",
+        "derived_complete_parent",
+        "other_unclassified_status",
+        "closure_error_million_krw",
+        "closure_tolerance_million_krw",
+        "closure_pass",
+        "crosswalk_status",
+        "boundary_reason",
+        "eligible_schema_block"
+      ]
+    },
+    "data/processed/phase291_geography_crosswalk.csv": {
+      "sha256": "9a0eb19789b56c11d29661b6850e3bdaadc3d7482d7aca51a5eecf13f145b96d",
+      "row_count": 96,
+      "columns": [
+        "source_id",
+        "reference_year",
+        "table_local_region_code",
+        "region_name",
+        "region_role",
+        "parent_region_code",
+        "mapping_type",
+        "mapping_weight",
+        "boundary_status",
+        "boundary_reason",
+        "valid_from",
+        "valid_to",
+        "crosswalk_resolved"
+      ]
+    },
+    "data/processed/phase291_industry_crosswalk.csv": {
+      "sha256": "5aad77b14b5b86f310e5aca9769e5d23e8ca75e27ce9aecc11efd0f8bbf0ff84",
+      "row_count": 17,
+      "columns": [
+        "source_id",
+        "table_local_activity_code",
+        "activity_name",
+        "activity_role",
+        "official_hierarchy_level",
+        "crosswalk_type",
+        "crosswalk_weight",
+        "crosswalk_resolved",
+        "industry_key_hash"
+      ]
+    },
+    "data/processed/phase291_feature_availability.csv": {
+      "sha256": "aea1fb9accb7cf2c9c762f1aac959e4289c110e387f0923c0f315e39d0fba2dd",
+      "row_count": 6,
+      "columns": [
+        "source_id",
+        "feature_id",
+        "physical_family_id",
+        "reference_period",
+        "release_date",
+        "available_from",
+        "vintage_class",
+        "source_sha256",
+        "geography_version",
+        "industry_version",
+        "target_derived",
+        "sibling_complete",
+        "cutoff_status",
+        "feature_status"
+      ]
+    }
+  },
+  "report": {
+    "path": "reports/pohang_phase291_additivity_schema_audit.md",
+    "sha256": "3f74061ccf6b0d4795fab4f5659cb4b44cf79a179dfefbfa99ac3538a698bdb4"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "endpoint": "https://kosis.kr/statHtml/statHtmlContent.do",
+  "http_method": "GET",
+  "params": {
+    "conn_path": "C1",
+    "orgId": "216",
+    "tblId": "DT_GRDP202037_02"
+  },
+  "request_semantic_sha256": "decab26e5af303293e0b17ed98ca438844c0485021063728275570e4fb21ff68",
+  "requested_at_utc": "2026-08-12T02:42:12+00:00",
+  "completed_at_utc": "2026-08-12T02:42:12+00:00",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "content_length_header": "",
+  "etag": "",
+  "last_modified": "",
+  "raw_path": "data/raw/phase291_schema_acquisition/S_GB37/metadata_statHtmlContent.html",
+  "raw_bytes": 273230,
+  "raw_sha256": "76f10d7f166c76aff5d6835dbc3e211a087c06826c2616bc5f061ff3b0a28e86",
+  "api_key_persisted": false
+}

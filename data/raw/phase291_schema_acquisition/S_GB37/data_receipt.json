@@ -1,0 +1,30 @@
+{
+  "endpoint": "https://kosis.kr/openapi/Param/statisticsParameterData.do",
+  "http_method": "GET",
+  "params": {
+    "apiKey": "<REDACTED>",
+    "endPrdDe": "2023",
+    "format": "json",
+    "itmId": "A3",
+    "jsonVD": "Y",
+    "method": "getList",
+    "objL1": "ALL",
+    "objL2": "ALL",
+    "orgId": "216",
+    "prdSe": "Y",
+    "startPrdDe": "2020",
+    "tblId": "DT_GRDP202037_02"
+  },
+  "request_semantic_sha256": "bffa2bb53d783303444737ffce3538889779b3af0715f9e5262efdd30806d67e",
+  "requested_at_utc": "2026-08-12T02:42:12+00:00",
+  "completed_at_utc": "2026-08-12T02:42:13+00:00",
+  "http_status": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "content_length_header": "",
+  "etag": "",
+  "last_modified": "",
+  "raw_path": "data/raw/phase291_schema_acquisition/S_GB37/current_price_response.json",
+  "raw_bytes": 754183,
+  "raw_sha256": "cc077d3a58633e484edca10a5b0f7471f8400006d8d73c91d93d460c537c6f63",
+  "api_key_persisted": false
+}

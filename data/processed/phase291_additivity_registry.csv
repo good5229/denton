@@ -1,0 +1,2 @@
+﻿source_id,item_code,unit_code,price_basis,seasonal_adjustment,additivity_class,additive_across_region,additive_across_industry,additive_across_time,provider_method_note,item_identity_pass,unit_pass,coverage_pass,status_counts,modifier_counts
+S_GB37,A3,백만원,CURRENT_PRICE,NOT_APPLICABLE_ANNUAL,CURRENT_PRICE_ADDITIVE_COMPLETE_BLOCK,CONDITIONAL_COMPLETE_BLOCK_ONLY,CONDITIONAL_COMPLETE_BLOCK_ONLY,False,current/latest provider snapshot; closure is audited per parent-year-activity,True,True,True,"{""DASH_MISSING"": 4, ""NUMERIC_OBSERVED"": 1628}",{}
